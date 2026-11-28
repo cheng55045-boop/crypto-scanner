@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-28 21:01:02",
+    "updated_at": "2026-11-28 21:10:49",
     "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -16,28 +16,10 @@
                 "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 1.2425,
-            "change_24h": 6.92,
-            "volume_24h": 13303654,
+            "current_price": 1.2651,
+            "change_24h": 8.94,
+            "volume_24h": 13450743,
             "backtest_avg": -3.91
-        },
-        {
-            "code": "BLUR",
-            "symbol": "BLURUSDT",
-            "score": 4,
-            "score_1h": 3,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.00565,
-            "change_24h": -20.27,
-            "volume_24h": 3438871,
-            "backtest_avg": -1.53
         },
         {
             "code": "TRUMP",
@@ -47,14 +29,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "RSI超賣",
+                "RSI背離",
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 0.759,
-            "change_24h": -12.25,
-            "volume_24h": 11459964,
+            "current_price": 0.758,
+            "change_24h": -12.67,
+            "volume_24h": 11472851,
             "backtest_avg": -0.05
         },
         {
@@ -65,13 +47,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "RSI背離",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 419.96,
-            "change_24h": 3.7,
-            "volume_24h": 9028462,
+            "current_price": 418.61,
+            "change_24h": 3.13,
+            "volume_24h": 9038887,
             "backtest_avg": 2.2
         },
         {
@@ -82,15 +64,33 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "RSI超賣",
+                "RSI背離",
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 2.937,
-            "change_24h": -3.74,
-            "volume_24h": 7248004,
+            "current_price": 2.944,
+            "change_24h": -3.54,
+            "volume_24h": 7283156,
             "backtest_avg": -0.35
+        },
+        {
+            "code": "PIEVERSE",
+            "symbol": "PIEVERSEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 3.9048,
+            "change_24h": -3.46,
+            "volume_24h": 4208856,
+            "backtest_avg": -3.35
         }
     ]
 }
