@@ -1,24 +1,24 @@
 {
-    "updated_at": "2026-11-29 06:50:50",
+    "updated_at": "2026-11-29 07:01:01",
     "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
+            "code": "BLESS",
+            "symbol": "BLESSUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
+            "score_1h": 2,
+            "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 1.518,
-            "change_24h": -6.22,
-            "volume_24h": 45895006,
-            "backtest_avg": -2.74
+            "current_price": 0.013547,
+            "change_24h": -9.58,
+            "volume_24h": 4178874,
+            "backtest_avg": 0.28
         }
     ]
 }
