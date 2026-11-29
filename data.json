@@ -1,26 +1,41 @@
 {
-    "updated_at": "2026-11-29 14:50:46",
-    "total_count": 1,
+    "updated_at": "2026-11-29 15:01:03",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
             "score": 4,
-            "score_1h": 6,
+            "score_1h": 5,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "MACD向上",
+                "RSI背離",
                 "KD低檔",
-                "RSI超賣",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 1.3985,
-            "change_24h": -7.4,
-            "volume_24h": 7327876,
-            "backtest_avg": 0.16
+            "current_price": 1.4047,
+            "change_24h": -5.64,
+            "volume_24h": 7157008,
+            "backtest_avg": -0.55
+        },
+        {
+            "code": "ELSA",
+            "symbol": "ELSAUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.10913,
+            "change_24h": 5.32,
+            "volume_24h": 4911844,
+            "backtest_avg": -2.45
         }
     ]
 }
