@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-11-29 16:54:07",
-    "total_count": 2,
+    "updated_at": "2026-11-29 17:01:05",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -12,12 +12,13 @@
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "MACD向上",
-                "KD金叉"
+                "RSI超賣",
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 0.7244,
-            "change_24h": -38.07,
-            "volume_24h": 15820629,
+            "current_price": 0.7292,
+            "change_24h": -37.99,
+            "volume_24h": 15639132,
             "backtest_avg": 4.42
         },
         {
@@ -30,13 +31,30 @@
             "indicators": [
                 "KD低檔",
                 "RSI超賣",
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.11156,
+            "change_24h": 2.39,
+            "volume_24h": 4866481,
+            "backtest_avg": -1.96
+        },
+        {
+            "code": "LAB",
+            "symbol": "LABUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
                 "RSI背離",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 0.1119,
-            "change_24h": 2.92,
-            "volume_24h": 4870642,
-            "backtest_avg": -2.45
+            "current_price": 0.03416,
+            "change_24h": -15.63,
+            "volume_24h": 6343619,
+            "backtest_avg": -2.05
         }
     ]
 }
