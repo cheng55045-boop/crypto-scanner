@@ -1,60 +1,190 @@
 {
-    "updated_at": "2026-11-29 17:50:47",
-    "total_count": 3,
+    "updated_at": "2026-11-29 18:01:05",
+    "total_count": 11,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "O",
-            "symbol": "OUSDT",
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
             "score": 4,
-            "score_1h": 3,
-            "score_4h": 6,
+            "score_1h": 6,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.6929,
-            "change_24h": -32.67,
-            "volume_24h": 14523547,
-            "backtest_avg": 4.42
+            "current_price": 65.88,
+            "change_24h": 6.05,
+            "volume_24h": 21460839,
+            "backtest_avg": -0.76
         },
         {
-            "code": "ELSA",
-            "symbol": "ELSAUSDT",
+            "code": "BCH",
+            "symbol": "BCHUSDT",
             "score": 4,
-            "score_1h": 3,
-            "score_4h": 7,
+            "score_1h": 6,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.11284,
-            "change_24h": 4.54,
-            "volume_24h": 4820568,
-            "backtest_avg": -1.96
+            "current_price": 211.17,
+            "change_24h": 2.66,
+            "volume_24h": 5742132,
+            "backtest_avg": 1.17
         },
         {
-            "code": "LAB",
-            "symbol": "LABUSDT",
+            "code": "XRP",
+            "symbol": "XRPUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.9436,
+            "change_24h": 0.8,
+            "volume_24h": 40260301,
+            "backtest_avg": 0.88
+        },
+        {
+            "code": "O",
+            "symbol": "OUSDT",
+            "score": 3,
+            "score_1h": 1,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
                 "KD低檔",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.03419,
-            "change_24h": -11.72,
-            "volume_24h": 6072022,
-            "backtest_avg": -2.05
+            "current_price": 0.6982,
+            "change_24h": -31.56,
+            "volume_24h": 14227754,
+            "backtest_avg": 6.27
+        },
+        {
+            "code": "BNB",
+            "symbol": "BNBUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 554.32,
+            "change_24h": 0.42,
+            "volume_24h": 11139656,
+            "backtest_avg": 0.22
+        },
+        {
+            "code": "SUI",
+            "symbol": "SUIUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.6628,
+            "change_24h": 0.94,
+            "volume_24h": 9036146,
+            "backtest_avg": 0.16
+        },
+        {
+            "code": "LINK",
+            "symbol": "LINKUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 9.235,
+            "change_24h": 1.28,
+            "volume_24h": 8164600,
+            "backtest_avg": 0.17
+        },
+        {
+            "code": "ONDO",
+            "symbol": "ONDOUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.2801,
+            "change_24h": 0.61,
+            "volume_24h": 6128589,
+            "backtest_avg": 0.41
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 1,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣",
+                "RSI背離"
+            ],
+            "current_price": 1.4618,
+            "change_24h": 13.09,
+            "volume_24h": 4879632,
+            "backtest_avg": -0.55
+        },
+        {
+            "code": "ELSA",
+            "symbol": "ELSAUSDT",
+            "score": 3,
+            "score_1h": 1,
+            "score_4h": 7,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離"
+            ],
+            "current_price": 0.11262,
+            "change_24h": 3.68,
+            "volume_24h": 4815610,
+            "backtest_avg": -2.16
+        },
+        {
+            "code": "AVAX",
+            "symbol": "AVAXUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 6.471,
+            "change_24h": 0.56,
+            "volume_24h": 3901680,
+            "backtest_avg": 0.15
         }
     ]
 }
