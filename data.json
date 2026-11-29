@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-11-29 19:20:46",
-    "total_count": 3,
+    "updated_at": "2026-11-29 19:30:56",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -14,9 +14,9 @@
                 "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 72.47,
-            "change_24h": 3.03,
-            "volume_24h": 265443342,
+            "current_price": 72.21,
+            "change_24h": 2.54,
+            "volume_24h": 265560505,
             "backtest_avg": 0.27
         },
         {
@@ -27,30 +27,14 @@
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 0.6781,
-            "change_24h": -25.5,
-            "volume_24h": 11786794,
+            "current_price": 0.6809,
+            "change_24h": -26.25,
+            "volume_24h": 11487330,
             "backtest_avg": 4.25
-        },
-        {
-            "code": "BCH",
-            "symbol": "BCHUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 214.63,
-            "change_24h": 3.01,
-            "volume_24h": 5573127,
-            "backtest_avg": 1.62
         }
     ]
 }
