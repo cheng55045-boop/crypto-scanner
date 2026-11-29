@@ -1,8 +1,24 @@
 {
-    "updated_at": "2026-11-29 04:10:52",
-    "total_count": 3,
+    "updated_at": "2026-11-29 04:20:46",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 1.5646,
+            "change_24h": 4.82,
+            "volume_24h": 41519963,
+            "backtest_avg": -2.74
+        },
         {
             "code": "LINK",
             "symbol": "LINKUSDT",
@@ -14,9 +30,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 9.125,
-            "change_24h": -1.31,
-            "volume_24h": 6350368,
+            "current_price": 9.13,
+            "change_24h": -1.23,
+            "volume_24h": 6373758,
             "backtest_avg": 0.09
         },
         {
@@ -31,9 +47,9 @@
                 "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 0.013755,
-            "change_24h": 3.98,
-            "volume_24h": 5269893,
+            "current_price": 0.013922,
+            "change_24h": 6.1,
+            "volume_24h": 5266771,
             "backtest_avg": 0.19
         },
         {
@@ -47,9 +63,9 @@
                 "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 3.83,
-            "change_24h": -1.87,
-            "volume_24h": 3605678,
+            "current_price": 3.807,
+            "change_24h": -2.8,
+            "volume_24h": 3611897,
             "backtest_avg": -1.5
         }
     ]
