@@ -1,27 +1,45 @@
 {
-    "updated_at": "2026-11-29 11:50:46",
-    "total_count": 2,
+    "updated_at": "2026-11-29 12:01:10",
+    "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "LAB",
             "symbol": "LABUSDT",
-            "score": 3,
-            "score_1h": 4,
+            "score": 4,
+            "score_1h": 6,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.03525,
-            "change_24h": 4.54,
-            "volume_24h": 8355911,
+            "current_price": 0.03554,
+            "change_24h": 4.87,
+            "volume_24h": 8371191,
             "backtest_avg": -0.15
         },
         {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
+            "code": "SOL",
+            "symbol": "SOLUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 70.4,
+            "change_24h": -0.75,
+            "volume_24h": 259396252,
+            "backtest_avg": 0.32
+        },
+        {
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 2,
@@ -30,10 +48,77 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.09831,
-            "change_24h": -2.91,
-            "volume_24h": 5515918,
-            "backtest_avg": 0.47
+            "current_price": 0.00337,
+            "change_24h": -1.74,
+            "volume_24h": 10577019,
+            "backtest_avg": 0.3
+        },
+        {
+            "code": "DOGE",
+            "symbol": "DOGEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.05608,
+            "change_24h": -1.11,
+            "volume_24h": 9497315,
+            "backtest_avg": 0.32
+        },
+        {
+            "code": "LINK",
+            "symbol": "LINKUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 9.14,
+            "change_24h": 0.0,
+            "volume_24h": 7573967,
+            "backtest_avg": 0.56
+        },
+        {
+            "code": "TRUMP",
+            "symbol": "TRUMPUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.727,
+            "change_24h": -3.84,
+            "volume_24h": 6975706,
+            "backtest_avg": -0.13
+        },
+        {
+            "code": "ONDO",
+            "symbol": "ONDOUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.2738,
+            "change_24h": -2.77,
+            "volume_24h": 5625484,
+            "backtest_avg": -0.35
         }
     ]
 }
