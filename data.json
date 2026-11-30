@@ -1,25 +1,58 @@
 {
-    "updated_at": "2026-11-30 17:50:49",
-    "total_count": 4,
+    "updated_at": "2026-11-30 18:01:09",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
+            "code": "SKHY",
+            "symbol": "SKHYUSDT",
             "score": 4,
-            "score_1h": 7,
-            "score_4h": 1,
+            "score_1h": 3,
+            "score_4h": 6,
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
                 "MACD向上",
                 "RSI背離",
-                "KD低檔"
+                "MACD翻正"
             ],
-            "current_price": 101.36,
-            "change_24h": 9.08,
-            "volume_24h": 34918400,
-            "backtest_avg": -1.39
+            "current_price": 130.38,
+            "change_24h": 4.33,
+            "volume_24h": 15126953,
+            "backtest_avg": -1.13
+        },
+        {
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 64.823,
+            "change_24h": -1.78,
+            "volume_24h": 40126914,
+            "backtest_avg": -0.28
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正",
+                "KD金叉"
+            ],
+            "current_price": 7.34,
+            "change_24h": 9.39,
+            "volume_24h": 25120976,
+            "backtest_avg": -1.61
         },
         {
             "code": "SNXX",
@@ -29,29 +62,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上"
-            ],
-            "current_price": 2.094,
-            "change_24h": -0.9,
-            "volume_24h": 18327350,
-            "backtest_avg": -2.97
-        },
-        {
-            "code": "SKHY",
-            "symbol": "SKHYUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "RSI背離"
+                "KD金叉"
             ],
-            "current_price": 129.64,
-            "change_24h": 3.76,
-            "volume_24h": 14957868,
-            "backtest_avg": -0.71
+            "current_price": 2.12,
+            "change_24h": 0.38,
+            "volume_24h": 18433857,
+            "backtest_avg": -2.97
         },
         {
             "code": "PIEVERSE",
@@ -61,14 +78,31 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 3.8171,
-            "change_24h": 0.21,
-            "volume_24h": 5836393,
+            "current_price": 3.7652,
+            "change_24h": -1.09,
+            "volume_24h": 5867880,
             "backtest_avg": -1.99
+        },
+        {
+            "code": "SAMSUNG",
+            "symbol": "SAMSUNGUSDT",
+            "score": 3,
+            "score_1h": 1,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "RSI背離",
+                "MACD翻正"
+            ],
+            "current_price": 146.08,
+            "change_24h": 4.05,
+            "volume_24h": 5160452,
+            "backtest_avg": -0.16
         }
     ]
 }
