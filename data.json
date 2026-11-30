@@ -1,40 +1,23 @@
 {
-    "updated_at": "2026-11-30 14:50:55",
-    "total_count": 2,
+    "updated_at": "2026-11-30 15:01:07",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "MACD翻正"
-            ],
-            "current_price": 98.72,
-            "change_24h": 6.69,
-            "volume_24h": 22151299,
-            "backtest_avg": -1.39
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
-            "score": 3,
             "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 2.222,
-            "change_24h": 7.08,
-            "volume_24h": 13363732,
-            "backtest_avg": -2.97
+            "current_price": 98.18,
+            "change_24h": 6.05,
+            "volume_24h": 24161021,
+            "backtest_avg": -1.39
         }
     ]
 }
