@@ -1,8 +1,24 @@
 {
-    "updated_at": "2026-11-30 16:01:15",
+    "updated_at": "2026-11-30 16:10:51",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "SNXX",
+            "symbol": "SNXXUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 2.092,
+            "change_24h": 1.65,
+            "volume_24h": 16968112,
+            "backtest_avg": -2.97
+        },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
@@ -14,26 +30,10 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 99.02,
-            "change_24h": 7.0,
-            "volume_24h": 29214597,
+            "current_price": 99.22,
+            "change_24h": 7.14,
+            "volume_24h": 29617437,
             "backtest_avg": -1.39
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上"
-            ],
-            "current_price": 2.098,
-            "change_24h": 1.65,
-            "volume_24h": 16822576,
-            "backtest_avg": -2.97
         },
         {
             "code": "SKHY",
@@ -44,12 +44,12 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 128.1,
-            "change_24h": 3.21,
-            "volume_24h": 14387355,
+            "current_price": 128.58,
+            "change_24h": 3.58,
+            "volume_24h": 14440063,
             "backtest_avg": -0.56
         }
     ]
