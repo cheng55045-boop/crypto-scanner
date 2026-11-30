@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-11-30 06:50:45",
-    "total_count": 2,
+    "updated_at": "2026-11-30 07:01:09",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "MACD向上",
+                "KD低檔",
                 "MACD翻正",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 96.32,
-            "change_24h": 3.69,
-            "volume_24h": 7486598,
+            "current_price": 96.25,
+            "change_24h": 3.86,
+            "volume_24h": 7554087,
             "backtest_avg": -1.69
         },
         {
@@ -29,15 +29,33 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
+                "KD低檔",
                 "MACD翻正",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 4.682,
-            "change_24h": 0.19,
-            "volume_24h": 6161955,
-            "backtest_avg": 0.28
+            "current_price": 4.683,
+            "change_24h": 0.28,
+            "volume_24h": 6153324,
+            "backtest_avg": 0.29
+        },
+        {
+            "code": "TRUMP",
+            "symbol": "TRUMPUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "MACD翻正",
+                "RSI超賣"
+            ],
+            "current_price": 0.71,
+            "change_24h": -3.92,
+            "volume_24h": 5385351,
+            "backtest_avg": -0.02
         }
     ]
 }
