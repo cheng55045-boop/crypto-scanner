@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-11-30 08:01:04",
-    "total_count": 2,
+    "updated_at": "2026-11-30 08:10:51",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -12,14 +12,32 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI背離",
+                "MACD翻正",
                 "KD低檔",
-                "MACD翻正"
+                "RSI背離"
             ],
-            "current_price": 0.6569,
-            "change_24h": 0.91,
-            "volume_24h": 14455281,
+            "current_price": 0.6572,
+            "change_24h": 0.92,
+            "volume_24h": 14438651,
             "backtest_avg": 0.38
+        },
+        {
+            "code": "LINK",
+            "symbol": "LINKUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 9.096,
+            "change_24h": -1.91,
+            "volume_24h": 9572484,
+            "backtest_avg": 0.13
         },
         {
             "code": "ADA",
@@ -30,13 +48,13 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI背離",
+                "MACD翻正",
                 "KD低檔",
-                "MACD翻正"
+                "RSI背離"
             ],
-            "current_price": 0.1443,
+            "current_price": 0.1445,
             "change_24h": 0.77,
-            "volume_24h": 6365611,
+            "volume_24h": 6364957,
             "backtest_avg": 0.33
         }
     ]
