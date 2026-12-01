@@ -1,24 +1,26 @@
 {
-    "updated_at": "2026-12-01 02:50:51",
+    "updated_at": "2026-12-01 03:01:15",
     "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "XMR",
-            "symbol": "XMRUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 4,
+            "score_1h": 8,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "KD金叉",
                 "KD低檔",
-                "RSI超賣",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 392.62,
-            "change_24h": -4.2,
-            "volume_24h": 5459042,
-            "backtest_avg": 1.86
+            "current_price": 2.0996,
+            "change_24h": 23.19,
+            "volume_24h": 6291017,
+            "backtest_avg": 1.35
         }
     ]
 }
