@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-01 21:10:58",
+    "updated_at": "2026-12-01 21:20:50",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,13 +11,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 7.8,
-            "change_24h": 8.18,
-            "volume_24h": 33839339,
+            "current_price": 7.79,
+            "change_24h": 7.01,
+            "volume_24h": 33957989,
             "backtest_avg": -1.65
         },
         {
@@ -28,13 +28,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 2.25,
-            "change_24h": 7.5,
-            "volume_24h": 18473681,
+            "current_price": 2.232,
+            "change_24h": 5.83,
+            "volume_24h": 18599674,
             "backtest_avg": -0.69
         },
         {
@@ -45,12 +45,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 133.42,
-            "change_24h": 4.6,
-            "volume_24h": 13685214,
+            "current_price": 133.14,
+            "change_24h": 3.93,
+            "volume_24h": 13684030,
             "backtest_avg": -1.53
         },
         {
@@ -65,9 +65,9 @@
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 0.10712,
-            "change_24h": 6.81,
-            "volume_24h": 9028293,
+            "current_price": 0.10739,
+            "change_24h": 7.67,
+            "volume_24h": 9013307,
             "backtest_avg": -0.94
         }
     ]
