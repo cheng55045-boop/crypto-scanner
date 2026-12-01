@@ -1,26 +1,42 @@
 {
-    "updated_at": "2026-12-01 03:50:51",
-    "total_count": 1,
+    "updated_at": "2026-12-01 04:01:06",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 8,
-            "score_4h": 0,
+            "code": "XMR",
+            "symbol": "XMRUSDT",
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI背離",
-                "RSI超賣",
                 "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "RSI超賣"
             ],
-            "current_price": 2.0295,
-            "change_24h": 19.8,
-            "volume_24h": 6603258,
-            "backtest_avg": 1.35
+            "current_price": 390.4,
+            "change_24h": -3.9,
+            "volume_24h": 5465085,
+            "backtest_avg": 1.98
+        },
+        {
+            "code": "SKHY",
+            "symbol": "SKHYUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 134.76,
+            "change_24h": 7.96,
+            "volume_24h": 15345679,
+            "backtest_avg": -1.49
         }
     ]
 }
