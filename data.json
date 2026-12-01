@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-01 05:20:44",
-    "total_count": 2,
+    "updated_at": "2026-12-01 05:30:58",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 12.6384,
+            "change_24h": 3.16,
+            "volume_24h": 156589373,
+            "backtest_avg": 17.02
+        },
         {
             "code": "SKHY",
             "symbol": "SKHYUSDT",
@@ -11,14 +28,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "KD金叉",
-                "KD低檔",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 133.5,
-            "change_24h": 5.9,
-            "volume_24h": 15227658,
+            "current_price": 132.92,
+            "change_24h": 5.96,
+            "volume_24h": 15107089,
             "backtest_avg": -1.49
         },
         {
@@ -29,13 +46,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 392.24,
-            "change_24h": -5.48,
-            "volume_24h": 5285403,
+            "current_price": 391.8,
+            "change_24h": -4.73,
+            "volume_24h": 5269184,
             "backtest_avg": 1.98
         }
     ]
