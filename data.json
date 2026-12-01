@@ -1,26 +1,8 @@
 {
-    "updated_at": "2026-12-01 04:50:50",
+    "updated_at": "2026-12-01 05:01:08",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "XMR",
-            "symbol": "XMRUSDT",
-            "score": 5,
-            "score_1h": 7,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 389.59,
-            "change_24h": -5.86,
-            "volume_24h": 5337809,
-            "backtest_avg": 1.98
-        },
         {
             "code": "SKHY",
             "symbol": "SKHYUSDT",
@@ -30,13 +12,31 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 134.49,
-            "change_24h": 7.32,
-            "volume_24h": 15308664,
+            "current_price": 134.13,
+            "change_24h": 7.06,
+            "volume_24h": 15300683,
             "backtest_avg": -1.49
+        },
+        {
+            "code": "XMR",
+            "symbol": "XMRUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 390.51,
+            "change_24h": -5.47,
+            "volume_24h": 5337201,
+            "backtest_avg": 1.98
         }
     ]
 }
