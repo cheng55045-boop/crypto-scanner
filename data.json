@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-01 17:40:48",
-    "total_count": 5,
+    "updated_at": "2026-12-01 17:50:48",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
-                "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 7.77,
-            "change_24h": 7.32,
-            "volume_24h": 33555917,
+            "current_price": 7.78,
+            "change_24h": 7.46,
+            "volume_24h": 33565232,
             "backtest_avg": -1.36
         },
         {
@@ -29,14 +29,31 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "KD金叉",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 86.29,
-            "change_24h": 7.19,
-            "volume_24h": 21809660,
+            "current_price": 85.78,
+            "change_24h": 7.2,
+            "volume_24h": 21863080,
             "backtest_avg": -1.37
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 111.14,
+            "change_24h": 9.61,
+            "volume_24h": 49087200,
+            "backtest_avg": -0.82
         },
         {
             "code": "SKHY",
@@ -46,13 +63,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 133.32,
-            "change_24h": 2.85,
-            "volume_24h": 14105315,
+            "current_price": 133.64,
+            "change_24h": 3.2,
+            "volume_24h": 14095222,
             "backtest_avg": -1.67
         },
         {
@@ -63,13 +80,13 @@
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "KD金叉",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 9.161,
-            "change_24h": 0.48,
-            "volume_24h": 13782077,
+            "current_price": 9.147,
+            "change_24h": 0.56,
+            "volume_24h": 13791522,
             "backtest_avg": -0.19
         },
         {
@@ -80,14 +97,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "KD金叉",
                 "MACD翻正",
+                "KD金叉",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 50.03,
-            "change_24h": 3.5,
-            "volume_24h": 8639310,
+            "current_price": 49.56,
+            "change_24h": 2.91,
+            "volume_24h": 8683286,
             "backtest_avg": 0.36
         }
     ]
