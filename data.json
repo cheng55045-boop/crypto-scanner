@@ -1,14 +1,14 @@
 {
-    "updated_at": "2026-12-01 16:50:51",
-    "total_count": 3,
+    "updated_at": "2026-12-01 17:01:12",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "KORU",
             "symbol": "KORUUSDT",
-            "score": 3,
-            "score_1h": 1,
-            "score_4h": 6,
+            "score": 4,
+            "score_1h": 3,
+            "score_4h": 7,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
@@ -16,10 +16,27 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 7.83,
-            "change_24h": 10.13,
-            "volume_24h": 33710473,
+            "current_price": 7.74,
+            "change_24h": 7.95,
+            "volume_24h": 33729063,
             "backtest_avg": -1.36
+        },
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "KD低檔"
+            ],
+            "current_price": 86.04,
+            "change_24h": 6.37,
+            "volume_24h": 22284012,
+            "backtest_avg": -1.37
         },
         {
             "code": "LINK",
@@ -33,16 +50,16 @@
                 "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 9.133,
-            "change_24h": 1.14,
-            "volume_24h": 14224408,
+            "current_price": 9.128,
+            "change_24h": 0.71,
+            "volume_24h": 14264341,
             "backtest_avg": -0.19
         },
         {
             "code": "SKHY",
             "symbol": "SKHYUSDT",
             "score": 3,
-            "score_1h": 2,
+            "score_1h": 3,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
@@ -50,10 +67,28 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 133.94,
-            "change_24h": 4.18,
-            "volume_24h": 14136022,
+            "current_price": 133.58,
+            "change_24h": 3.68,
+            "volume_24h": 14152433,
             "backtest_avg": -1.67
+        },
+        {
+            "code": "CRCL",
+            "symbol": "CRCLUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正",
+                "KD金叉",
+                "KD低檔"
+            ],
+            "current_price": 50.03,
+            "change_24h": 3.78,
+            "volume_24h": 8742546,
+            "backtest_avg": 0.36
         }
     ]
 }
