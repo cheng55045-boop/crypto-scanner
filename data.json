@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-01 20:50:47",
-    "total_count": 3,
+    "updated_at": "2026-12-01 21:01:09",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,48 +11,64 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "RSI超賣",
-                "MACD向上",
-                "KD低檔"
+                "MACD向上"
             ],
-            "current_price": 7.89,
-            "change_24h": 8.23,
-            "volume_24h": 34013016,
+            "current_price": 7.9,
+            "change_24h": 8.82,
+            "volume_24h": 33783725,
             "backtest_avg": -1.65
         },
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
+            "code": "SNXX",
+            "symbol": "SNXXUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
+            "score_1h": 4,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "KD低檔",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 2.29,
+            "change_24h": 8.17,
+            "volume_24h": 18384231,
+            "backtest_avg": -0.69
+        },
+        {
+            "code": "SKHY",
+            "symbol": "SKHYUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 111.46,
-            "change_24h": 6.31,
-            "volume_24h": 48495936,
-            "backtest_avg": -0.92
+            "current_price": 134.04,
+            "change_24h": 5.0,
+            "volume_24h": 13809989,
+            "backtest_avg": -1.53
         },
         {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
+            "code": "ENA",
+            "symbol": "ENAUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
+            "score_1h": 5,
+            "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "KD金叉",
-                "KD低檔"
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 49.89,
-            "change_24h": 3.21,
-            "volume_24h": 8389974,
-            "backtest_avg": 0.36
+            "current_price": 0.10768,
+            "change_24h": 8.24,
+            "volume_24h": 9025397,
+            "backtest_avg": -0.94
         }
     ]
 }
