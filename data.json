@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-02 20:41:52",
-    "total_count": 2,
+    "updated_at": "2026-12-02 20:50:47",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -14,10 +14,26 @@
                 "RSI背離",
                 "KD低檔"
             ],
-            "current_price": 112.84,
-            "change_24h": 0.73,
-            "volume_24h": 45658928,
+            "current_price": 112.5,
+            "change_24h": 0.79,
+            "volume_24h": 45770491,
             "backtest_avg": -0.85
+        },
+        {
+            "code": "FIGHT",
+            "symbol": "FIGHTUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 0.025986,
+            "change_24h": 7.64,
+            "volume_24h": 32005795,
+            "backtest_avg": -10.49
         },
         {
             "code": "BTW",
@@ -27,13 +43,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
+                "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 2.3808,
-            "change_24h": 2.28,
-            "volume_24h": 6401173,
+            "current_price": 2.3833,
+            "change_24h": 2.22,
+            "volume_24h": 6388652,
             "backtest_avg": -4.36
         }
     ]
