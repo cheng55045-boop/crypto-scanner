@@ -1,40 +1,56 @@
 {
-    "updated_at": "2026-12-02 21:50:46",
-    "total_count": 2,
+    "updated_at": "2026-12-02 22:01:07",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "BE",
-            "symbol": "BEUSDT",
+            "code": "BTW",
+            "symbol": "BTWUSDT",
             "score": 4,
-            "score_1h": 5,
+            "score_1h": 4,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 2.4095,
+            "change_24h": 2.22,
+            "volume_24h": 6235050,
+            "backtest_avg": -3.35
+        },
+        {
+            "code": "FIGHT",
+            "symbol": "FIGHTUSDT",
+            "score": 3,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "KD低檔",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 224.64,
-            "change_24h": -1.71,
-            "volume_24h": 5211936,
-            "backtest_avg": 0.37
+            "current_price": 0.025471,
+            "change_24h": 8.24,
+            "volume_24h": 31471651,
+            "backtest_avg": -8.49
         },
         {
             "code": "VANA",
             "symbol": "VANAUSDT",
             "score": 3,
-            "score_1h": 5,
+            "score_1h": 4,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI背離",
-                "MACD向上"
+                "RSI超賣"
             ],
-            "current_price": 0.669,
-            "change_24h": -10.04,
-            "volume_24h": 6476677,
-            "backtest_avg": -2.36
+            "current_price": 0.6722,
+            "change_24h": -9.75,
+            "volume_24h": 6474701,
+            "backtest_avg": -2.94
         }
     ]
 }
