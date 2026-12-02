@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-02 18:31:09",
+    "updated_at": "2026-12-02 18:40:49",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,14 +11,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "RSI超賣",
                 "KD低檔",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 2.5006,
-            "change_24h": 3.36,
-            "volume_24h": 7456856,
+            "current_price": 2.5013,
+            "change_24h": 1.91,
+            "volume_24h": 7436951,
             "backtest_avg": -4.75
         },
         {
@@ -29,13 +29,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 15.675,
-            "change_24h": -2.34,
-            "volume_24h": 90311789,
+            "current_price": 16.2338,
+            "change_24h": 0.32,
+            "volume_24h": 90260473,
             "backtest_avg": 6.89
         },
         {
@@ -46,13 +46,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.023127,
-            "change_24h": 31.05,
-            "volume_24h": 33329287,
+            "current_price": 0.023295,
+            "change_24h": 30.57,
+            "volume_24h": 33253286,
             "backtest_avg": -10.49
         }
     ]
