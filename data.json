@@ -1,25 +1,8 @@
 {
-    "updated_at": "2026-12-02 21:10:44",
+    "updated_at": "2026-12-02 21:20:51",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BE",
-            "symbol": "BEUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD低檔",
-                "KD金叉"
-            ],
-            "current_price": 225.14,
-            "change_24h": -1.35,
-            "volume_24h": 5301295,
-            "backtest_avg": 0.37
-        },
         {
             "code": "VANA",
             "symbol": "VANAUSDT",
@@ -28,13 +11,29 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 0.6734,
-            "change_24h": -8.11,
-            "volume_24h": 6448315,
+            "current_price": 0.675,
+            "change_24h": -8.09,
+            "volume_24h": 6442447,
             "backtest_avg": -2.36
+        },
+        {
+            "code": "BE",
+            "symbol": "BEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI背離"
+            ],
+            "current_price": 223.6,
+            "change_24h": -2.26,
+            "volume_24h": 5291599,
+            "backtest_avg": 0.37
         }
     ]
 }
