@@ -1,77 +1,43 @@
 {
-    "updated_at": "2026-12-02 15:50:48",
-    "total_count": 8,
+    "updated_at": "2026-12-02 16:01:17",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
-            "score": 5,
-            "score_1h": 7,
+            "score": 6,
+            "score_1h": 8,
             "score_4h": 3,
-            "status": "觀察中",
+            "status": "蓄勢待發",
             "indicators": [
-                "RSI超賣",
+                "RSI背離",
+                "MACD翻正",
                 "KD低檔",
                 "MACD向上",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 2.2314,
-            "change_24h": -1.23,
-            "volume_24h": 9924883,
-            "backtest_avg": -5.36
+            "current_price": 2.2472,
+            "change_24h": -0.57,
+            "volume_24h": 9870226,
+            "backtest_avg": -4.75
         },
         {
             "code": "EVAA",
             "symbol": "EVAAUSDT",
             "score": 3,
             "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "RSI超賣",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 16.2878,
-            "change_24h": 5.86,
-            "volume_24h": 86538827,
-            "backtest_avg": 8.37
-        },
-        {
-            "code": "ZEC",
-            "symbol": "ZECUSDT",
-            "score": 3,
-            "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "MACD向上",
-                "KD金叉"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 782.06,
-            "change_24h": -7.58,
-            "volume_24h": 64643454,
-            "backtest_avg": -1.48
-        },
-        {
-            "code": "HYPE",
-            "symbol": "HYPEUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 66.068,
-            "change_24h": -5.12,
-            "volume_24h": 33623448,
-            "backtest_avg": -0.77
+            "current_price": 15.9746,
+            "change_24h": 6.71,
+            "volume_24h": 86756731,
+            "backtest_avg": 6.89
         },
         {
             "code": "FIGHT",
@@ -81,63 +47,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 0.022922,
-            "change_24h": 55.76,
-            "volume_24h": 32337066,
+            "current_price": 0.022343,
+            "change_24h": 56.12,
+            "volume_24h": 32418290,
             "backtest_avg": -10.49
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 181.72,
-            "change_24h": -2.19,
-            "volume_24h": 8456138,
-            "backtest_avg": -0.25
-        },
-        {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 49.8,
-            "change_24h": -1.09,
-            "volume_24h": 7002617,
-            "backtest_avg": 1.69
-        },
-        {
-            "code": "BE",
-            "symbol": "BEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "KD金叉"
-            ],
-            "current_price": 222.16,
-            "change_24h": -1.1,
-            "volume_24h": 6640115,
-            "backtest_avg": -0.43
         }
     ]
 }
