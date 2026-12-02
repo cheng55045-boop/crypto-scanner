@@ -1,25 +1,8 @@
 {
-    "updated_at": "2026-12-02 17:50:46",
+    "updated_at": "2026-12-02 18:01:11",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 2.4572,
-            "change_24h": 8.25,
-            "volume_24h": 8333275,
-            "backtest_avg": -4.41
-        },
         {
             "code": "EVAA",
             "symbol": "EVAAUSDT",
@@ -28,13 +11,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 14.825,
-            "change_24h": -2.99,
-            "volume_24h": 89305787,
+            "current_price": 15.2222,
+            "change_24h": -0.28,
+            "volume_24h": 89586401,
             "backtest_avg": 6.89
         },
         {
@@ -45,14 +28,32 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.023657,
-            "change_24h": 33.2,
-            "volume_24h": 33216519,
+            "current_price": 0.023975,
+            "change_24h": 37.31,
+            "volume_24h": 33223955,
             "backtest_avg": -10.49
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 2.4297,
+            "change_24h": 15.35,
+            "volume_24h": 8068337,
+            "backtest_avg": -4.75
         }
     ]
 }
