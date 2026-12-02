@@ -1,43 +1,8 @@
 {
-    "updated_at": "2026-12-02 18:50:52",
+    "updated_at": "2026-12-02 19:01:13",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 2.4834,
-            "change_24h": 1.86,
-            "volume_24h": 7382772,
-            "backtest_avg": -4.75
-        },
-        {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 16.4345,
-            "change_24h": 2.76,
-            "volume_24h": 90478135,
-            "backtest_avg": 6.89
-        },
         {
             "code": "FIGHT",
             "symbol": "FIGHTUSDT",
@@ -46,14 +11,47 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 0.024571,
-            "change_24h": 31.21,
-            "volume_24h": 33254410,
+            "current_price": 0.025569,
+            "change_24h": 24.13,
+            "volume_24h": 33412711,
             "backtest_avg": -10.49
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 2.4908,
+            "change_24h": 2.46,
+            "volume_24h": 7348780,
+            "backtest_avg": -4.36
+        },
+        {
+            "code": "VANA",
+            "symbol": "VANAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI背離"
+            ],
+            "current_price": 0.6786,
+            "change_24h": -9.31,
+            "volume_24h": 6640604,
+            "backtest_avg": -4.83
         }
     ]
 }
