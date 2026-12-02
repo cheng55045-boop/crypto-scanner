@@ -1,75 +1,91 @@
 {
-    "updated_at": "2026-12-02 04:50:46",
-    "total_count": 4,
+    "updated_at": "2026-12-02 05:01:09",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "SKHY",
-            "symbol": "SKHYUSDT",
-            "score": 4,
-            "score_1h": 6,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 132.36,
-            "change_24h": -1.67,
-            "volume_24h": 11373265,
-            "backtest_avg": -1.71
-        },
-        {
             "code": "KORU",
             "symbol": "KORUUSDT",
-            "score": 3,
-            "score_1h": 6,
+            "score": 4,
+            "score_1h": 7,
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "KD低檔",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 7.68,
-            "change_24h": -0.26,
-            "volume_24h": 31389940,
+            "current_price": 7.66,
+            "change_24h": -0.52,
+            "volume_24h": 31425239,
             "backtest_avg": -1.66
         },
         {
             "code": "SNXX",
             "symbol": "SNXXUSDT",
             "score": 3,
-            "score_1h": 5,
+            "score_1h": 6,
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "MACD向上",
                 "KD低檔",
-                "MACD向上"
+                "RSI背離"
             ],
-            "current_price": 2.093,
-            "change_24h": -4.3,
-            "volume_24h": 16362702,
+            "current_price": 2.087,
+            "change_24h": -4.35,
+            "volume_24h": 16357812,
             "backtest_avg": -1.21
         },
         {
             "code": "LINK",
             "symbol": "LINKUSDT",
             "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 8.966,
+            "change_24h": -4.28,
+            "volume_24h": 12576284,
+            "backtest_avg": -0.17
+        },
+        {
+            "code": "SKHY",
+            "symbol": "SKHYUSDT",
+            "score": 3,
             "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "KD低檔",
-                "MACD向上"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 8.97,
-            "change_24h": -4.11,
-            "volume_24h": 12559458,
-            "backtest_avg": -0.35
+            "current_price": 132.34,
+            "change_24h": -1.52,
+            "volume_24h": 11366217,
+            "backtest_avg": -1.47
+        },
+        {
+            "code": "BE",
+            "symbol": "BEUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 217.32,
+            "change_24h": 6.76,
+            "volume_24h": 9558375,
+            "backtest_avg": -0.43
         }
     ]
 }
