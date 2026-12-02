@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-02 01:40:46",
-    "total_count": 3,
+    "updated_at": "2026-12-02 01:50:45",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -15,9 +15,9 @@
                 "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 8.903,
-            "change_24h": -2.81,
-            "volume_24h": 14079825,
+            "current_price": 8.912,
+            "change_24h": -2.66,
+            "volume_24h": 14031756,
             "backtest_avg": -0.5
         },
         {
@@ -28,29 +28,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 133.8,
-            "change_24h": 0.97,
-            "volume_24h": 12955460,
+            "current_price": 134.36,
+            "change_24h": 1.1,
+            "volume_24h": 12988776,
             "backtest_avg": -1.6
-        },
-        {
-            "code": "BE",
-            "symbol": "BEUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 222.06,
-            "change_24h": 9.56,
-            "volume_24h": 9656340,
-            "backtest_avg": -1.72
         }
     ]
 }
