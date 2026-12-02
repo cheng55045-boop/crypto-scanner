@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-02 12:20:54",
+    "updated_at": "2026-12-02 12:30:55",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,16 +11,16 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "MACD翻正",
+                "RSI背離",
                 "KD金叉",
                 "KD低檔",
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣",
+                "MACD翻正"
             ],
-            "current_price": 20.3512,
-            "change_24h": 48.57,
-            "volume_24h": 75552748,
+            "current_price": 20.1906,
+            "change_24h": 47.36,
+            "volume_24h": 76095825,
             "backtest_avg": 6.89
         },
         {
@@ -31,33 +31,15 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "MACD向上",
                 "RSI背離",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD翻正"
             ],
-            "current_price": 2.3562,
-            "change_24h": 12.78,
-            "volume_24h": 11445468,
+            "current_price": 2.3511,
+            "change_24h": 13.46,
+            "volume_24h": 11385165,
             "backtest_avg": -5.36
-        },
-        {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD翻正",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 7.57,
-            "change_24h": -1.94,
-            "volume_24h": 28851216,
-            "backtest_avg": -1.29
         },
         {
             "code": "FIGHT",
@@ -67,15 +49,33 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "MACD翻正",
                 "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD翻正",
+                "KD低檔"
             ],
-            "current_price": 0.025881,
-            "change_24h": 104.12,
-            "volume_24h": 28839737,
+            "current_price": 0.025744,
+            "change_24h": 102.41,
+            "volume_24h": 28986478,
             "backtest_avg": -9.55
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 1,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "MACD翻正",
+                "KD低檔"
+            ],
+            "current_price": 7.6,
+            "change_24h": -1.17,
+            "volume_24h": 28785774,
+            "backtest_avg": -1.29
         }
     ]
 }
