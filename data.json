@@ -1,41 +1,24 @@
 {
-    "updated_at": "2026-12-03 04:50:49",
-    "total_count": 2,
+    "updated_at": "2026-12-03 05:01:12",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 6,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "RSI超賣"
+                "MACD翻正",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 113.84,
-            "change_24h": 5.16,
-            "volume_24h": 44995772,
+            "current_price": 114.12,
+            "change_24h": 6.01,
+            "volume_24h": 44977681,
             "backtest_avg": -1.59
-        },
-        {
-            "code": "DOGE",
-            "symbol": "DOGEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD金叉",
-                "MACD翻正"
-            ],
-            "current_price": 0.05761,
-            "change_24h": -2.74,
-            "volume_24h": 13970679,
-            "backtest_avg": -0.81
         }
     ]
 }
