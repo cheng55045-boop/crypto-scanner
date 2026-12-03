@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-03 03:01:09",
-    "total_count": 3,
+    "updated_at": "2026-12-03 03:10:44",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,13 +11,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
+                "KD金叉",
                 "MACD翻正"
             ],
-            "current_price": 779.84,
-            "change_24h": -3.32,
-            "volume_24h": 58976644,
+            "current_price": 782.8,
+            "change_24h": -3.12,
+            "volume_24h": 58956856,
             "backtest_avg": -1.0
         },
         {
@@ -28,14 +28,48 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "RSI超賣",
                 "RSI背離"
             ],
-            "current_price": 0.025995,
-            "change_24h": 2.66,
-            "volume_24h": 25583158,
+            "current_price": 0.027556,
+            "change_24h": 9.44,
+            "volume_24h": 25703957,
             "backtest_avg": -2.85
+        },
+        {
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "MACD翻正"
+            ],
+            "current_price": 0.003379,
+            "change_24h": -1.48,
+            "volume_24h": 15111000,
+            "backtest_avg": -0.51
+        },
+        {
+            "code": "VANA",
+            "symbol": "VANAUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 0.6879,
+            "change_24h": -3.44,
+            "volume_24h": 6474539,
+            "backtest_avg": -2.36
         },
         {
             "code": "BTW",
@@ -45,13 +79,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "RSI超賣",
                 "RSI背離"
             ],
-            "current_price": 2.4675,
-            "change_24h": 6.8,
-            "volume_24h": 5590299,
+            "current_price": 2.4638,
+            "change_24h": 6.41,
+            "volume_24h": 5609186,
             "backtest_avg": -3.35
         }
     ]
