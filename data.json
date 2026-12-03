@@ -1,60 +1,75 @@
 {
-    "updated_at": "2026-12-03 07:50:54",
-    "total_count": 3,
+    "updated_at": "2026-12-03 08:01:04",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
             "score": 4,
-            "score_1h": 8,
+            "score_1h": 6,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 116.21,
+            "change_24h": 7.84,
+            "volume_24h": 50763201,
+            "backtest_avg": -1.45
+        },
+        {
+            "code": "FIGHT",
+            "symbol": "FIGHTUSDT",
+            "score": 3,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上",
                 "RSI背離",
-                "KD低檔",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 1.0086,
-            "change_24h": 39.46,
-            "volume_24h": 19048160,
-            "backtest_avg": -2.35
+            "current_price": 0.027213,
+            "change_24h": 2.55,
+            "volume_24h": 23548627,
+            "backtest_avg": 2.53
         },
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
+            "code": "RIVER",
+            "symbol": "RIVERUSDT",
             "score": 3,
             "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "KD低檔",
                 "MACD向上",
-                "RSI背離"
+                "RSI超賣"
             ],
-            "current_price": 116.2,
-            "change_24h": 7.9,
-            "volume_24h": 50523873,
-            "backtest_avg": -1.59
+            "current_price": 0.9976,
+            "change_24h": 37.64,
+            "volume_24h": 19109695,
+            "backtest_avg": -2.35
         },
         {
-            "code": "DOGE",
-            "symbol": "DOGEUSDT",
+            "code": "BE",
+            "symbol": "BEUSDT",
             "score": 3,
             "score_1h": 5,
-            "score_4h": 2,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
-                "MACD向上",
-                "RSI背離"
+                "MACD向上"
             ],
-            "current_price": 0.05564,
-            "change_24h": -6.66,
-            "volume_24h": 18499227,
-            "backtest_avg": -0.52
+            "current_price": 234.28,
+            "change_24h": 8.91,
+            "volume_24h": 5230705,
+            "backtest_avg": -0.45
         }
     ]
 }
