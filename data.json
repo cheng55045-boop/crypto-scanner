@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-04 19:20:48",
-    "total_count": 5,
+    "updated_at": "2026-12-04 19:31:04",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -16,9 +16,9 @@
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 38.34,
-            "change_24h": -4.03,
-            "volume_24h": 9125252,
+            "current_price": 38.31,
+            "change_24h": -3.98,
+            "volume_24h": 9087712,
             "backtest_avg": 0.4
         },
         {
@@ -31,9 +31,9 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 7.68,
-            "change_24h": -12.33,
-            "volume_24h": 54855446,
+            "current_price": 7.67,
+            "change_24h": -12.64,
+            "volume_24h": 54871775,
             "backtest_avg": 2.86
         },
         {
@@ -47,9 +47,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 64.96,
-            "change_24h": -7.12,
-            "volume_24h": 31144980,
+            "current_price": 64.83,
+            "change_24h": -7.32,
+            "volume_24h": 31350486,
             "backtest_avg": 2.41
         },
         {
@@ -63,9 +63,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 13.95,
-            "change_24h": -5.17,
-            "volume_24h": 8086565,
+            "current_price": 13.88,
+            "change_24h": -4.6,
+            "volume_24h": 8082171,
             "backtest_avg": 1.12
         },
         {
@@ -80,10 +80,26 @@
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 0.02112,
-            "change_24h": -1.95,
-            "volume_24h": 7908643,
+            "current_price": 0.020963,
+            "change_24h": -4.02,
+            "volume_24h": 7956054,
             "backtest_avg": -4.09
+        },
+        {
+            "code": "EWY",
+            "symbol": "EWYUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 148.62,
+            "change_24h": -3.8,
+            "volume_24h": 7748006,
+            "backtest_avg": 0.8
         }
     ]
 }
