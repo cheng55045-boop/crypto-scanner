@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-04 02:50:45",
-    "total_count": 8,
+    "updated_at": "2026-12-04 03:01:12",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "TRUMP",
+            "symbol": "TRUMPUSDT",
+            "score": 4,
+            "score_1h": 6,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 0.834,
+            "change_24h": 7.89,
+            "volume_24h": 12290932,
+            "backtest_avg": -0.05
+        },
         {
             "code": "XRP",
             "symbol": "XRPUSDT",
@@ -11,14 +28,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "MACD翻正",
                 "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔",
+                "MACD翻正"
             ],
-            "current_price": 0.8521,
-            "change_24h": -8.39,
-            "volume_24h": 144436099,
+            "current_price": 0.8508,
+            "change_24h": -8.35,
+            "volume_24h": 144729180,
             "backtest_avg": 0.14
         },
         {
@@ -29,14 +46,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 3.405,
-            "change_24h": 6.81,
-            "volume_24h": 52842181,
-            "backtest_avg": -3.63
+            "current_price": 3.402,
+            "change_24h": 7.28,
+            "volume_24h": 52938269,
+            "backtest_avg": -3.24
         },
         {
             "code": "KORU",
@@ -46,101 +63,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "KD低檔",
-                "RSI背離",
-                "MACD向上"
+                "RSI背離"
             ],
-            "current_price": 8.43,
-            "change_24h": 0.96,
-            "volume_24h": 42350411,
-            "backtest_avg": -1.54
-        },
-        {
-            "code": "LINK",
-            "symbol": "LINKUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD翻正",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 8.587,
-            "change_24h": -3.4,
-            "volume_24h": 27550807,
-            "backtest_avg": 0.7
-        },
-        {
-            "code": "MEME",
-            "symbol": "MEMEUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.000412,
-            "change_24h": -31.29,
-            "volume_24h": 15936421,
-            "backtest_avg": 5.44
-        },
-        {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.10022,
-            "change_24h": -7.07,
-            "volume_24h": 15493220,
-            "backtest_avg": 0.93
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "MACD向上"
-            ],
-            "current_price": 174.42,
-            "change_24h": -5.04,
-            "volume_24h": 14784372,
-            "backtest_avg": 1.02
-        },
-        {
-            "code": "TRUMP",
-            "symbol": "TRUMPUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.831,
-            "change_24h": 7.5,
-            "volume_24h": 12269090,
-            "backtest_avg": -0.05
+            "current_price": 8.23,
+            "change_24h": -0.96,
+            "volume_24h": 42943089,
+            "backtest_avg": -1.37
         }
     ]
 }
