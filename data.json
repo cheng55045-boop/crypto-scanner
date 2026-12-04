@@ -1,40 +1,59 @@
 {
-    "updated_at": "2026-12-04 07:50:47",
-    "total_count": 2,
+    "updated_at": "2026-12-04 08:01:12",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離"
+                "KD金叉",
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 116.08,
-            "change_24h": -0.08,
-            "volume_24h": 67185180,
+            "current_price": 116.4,
+            "change_24h": 0.02,
+            "volume_24h": 67235611,
             "backtest_avg": -1.98
+        },
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD翻正",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 68.74,
+            "change_24h": -11.69,
+            "volume_24h": 49149002,
+            "backtest_avg": 1.09
         },
         {
             "code": "COIN",
             "symbol": "COINUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
+            "score_1h": 3,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "MACD翻正",
                 "MACD向上",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 94.87,
-            "change_24h": -7.34,
-            "volume_24h": 9011428,
+            "current_price": 94.78,
+            "change_24h": -7.17,
+            "volume_24h": 9222519,
             "backtest_avg": 1.11
         }
     ]
