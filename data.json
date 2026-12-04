@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-04 19:10:45",
-    "total_count": 6,
+    "updated_at": "2026-12-04 19:20:48",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "KD金叉",
-                "KD低檔",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
             "current_price": 38.34,
-            "change_24h": -4.58,
-            "volume_24h": 9145614,
+            "change_24h": -4.03,
+            "volume_24h": 9125252,
             "backtest_avg": 0.4
         },
         {
@@ -31,9 +31,9 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 7.61,
-            "change_24h": -13.13,
-            "volume_24h": 54848407,
+            "current_price": 7.68,
+            "change_24h": -12.33,
+            "volume_24h": 54855446,
             "backtest_avg": 2.86
         },
         {
@@ -47,9 +47,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 64.68,
-            "change_24h": -8.45,
-            "volume_24h": 31118686,
+            "current_price": 64.96,
+            "change_24h": -7.12,
+            "volume_24h": 31144980,
             "backtest_avg": 2.41
         },
         {
@@ -63,9 +63,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 13.74,
-            "change_24h": -6.34,
-            "volume_24h": 8097386,
+            "current_price": 13.95,
+            "change_24h": -5.17,
+            "volume_24h": 8086565,
             "backtest_avg": 1.12
         },
         {
@@ -76,30 +76,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.021365,
-            "change_24h": -2.34,
-            "volume_24h": 7896885,
+            "current_price": 0.02112,
+            "change_24h": -1.95,
+            "volume_24h": 7908643,
             "backtest_avg": -4.09
-        },
-        {
-            "code": "EWY",
-            "symbol": "EWYUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "MACD向上"
-            ],
-            "current_price": 148.23,
-            "change_24h": -4.24,
-            "volume_24h": 7743935,
-            "backtest_avg": 0.8
         }
     ]
 }
