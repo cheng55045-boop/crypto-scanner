@@ -1,23 +1,42 @@
 {
-    "updated_at": "2026-12-04 22:50:49",
-    "total_count": 1,
+    "updated_at": "2026-12-04 23:01:07",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BNB",
             "symbol": "BNBUSDT",
             "score": 3,
-            "score_1h": 3,
+            "score_1h": 2,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "KD低檔"
             ],
-            "current_price": 428.06,
-            "change_24h": -18.6,
-            "volume_24h": 57367578,
-            "backtest_avg": 0.63
+            "current_price": 431.94,
+            "change_24h": -17.71,
+            "volume_24h": 58840202,
+            "backtest_avg": 0.61
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 33.78,
+            "change_24h": -16.63,
+            "volume_24h": 9539662,
+            "backtest_avg": 0.06
         }
     ]
 }
