@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-04 11:40:52",
+    "updated_at": "2026-12-04 11:50:50",
     "total_count": 12,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -14,9 +14,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 3.263,
-            "change_24h": 4.52,
-            "volume_24h": 44052333,
+            "current_price": 3.241,
+            "change_24h": 2.5,
+            "volume_24h": 44090382,
             "backtest_avg": -2.87
         },
         {
@@ -30,9 +30,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 67.14,
-            "change_24h": 4.53,
-            "volume_24h": 485160990,
+            "current_price": 66.96,
+            "change_24h": 3.56,
+            "volume_24h": 484727432,
             "backtest_avg": 2.02
         },
         {
@@ -47,9 +47,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 119.1,
-            "change_24h": 4.43,
-            "volume_24h": 62117975,
+            "current_price": 118.32,
+            "change_24h": 2.71,
+            "volume_24h": 61571216,
             "backtest_avg": -2.75
         },
         {
@@ -60,13 +60,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "MACD翻正",
+                "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 69.88,
-            "change_24h": -1.77,
-            "volume_24h": 41386198,
+            "current_price": 69.78,
+            "change_24h": -1.83,
+            "volume_24h": 41203987,
             "backtest_avg": 1.09
         },
         {
@@ -80,9 +80,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 500.1,
-            "change_24h": -2.29,
-            "volume_24h": 31104329,
+            "current_price": 498.8,
+            "change_24h": -3.05,
+            "volume_24h": 31047420,
             "backtest_avg": 0.18
         },
         {
@@ -96,9 +96,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.6317,
-            "change_24h": 3.85,
-            "volume_24h": 21147834,
+            "current_price": 0.6284,
+            "change_24h": 2.13,
+            "volume_24h": 21091763,
             "backtest_avg": -0.01
         },
         {
@@ -112,9 +112,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.1383,
-            "change_24h": 1.92,
-            "volume_24h": 17164934,
+            "current_price": 0.1376,
+            "change_24h": 0.36,
+            "volume_24h": 17121808,
             "backtest_avg": 0.25
         },
         {
@@ -128,9 +128,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.09613,
-            "change_24h": 1.11,
-            "volume_24h": 13137772,
+            "current_price": 0.09567,
+            "change_24h": -0.61,
+            "volume_24h": 13085968,
             "backtest_avg": 1.02
         },
         {
@@ -144,9 +144,26 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.807,
-            "change_24h": 6.46,
-            "volume_24h": 9718404,
+            "current_price": 0.804,
+            "change_24h": 4.55,
+            "volume_24h": 9681434,
+            "backtest_avg": 0.09
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 39.06,
+            "change_24h": -1.46,
+            "volume_24h": 9197613,
             "backtest_avg": 0.09
         },
         {
@@ -157,31 +174,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "MACD翻正",
+                "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 6.066,
-            "change_24h": 1.78,
-            "volume_24h": 9185574,
+            "current_price": 6.048,
+            "change_24h": 0.58,
+            "volume_24h": 9156550,
             "backtest_avg": 0.19
-        },
-        {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "MACD翻正",
-                "KD金叉"
-            ],
-            "current_price": 39.17,
-            "change_24h": -0.41,
-            "volume_24h": 9171567,
-            "backtest_avg": 0.09
         },
         {
             "code": "COIN",
@@ -191,13 +191,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "MACD翻正",
+                "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 96.39,
-            "change_24h": 4.23,
-            "volume_24h": 8467008,
+            "current_price": 96.12,
+            "change_24h": 3.29,
+            "volume_24h": 8437147,
             "backtest_avg": 1.11
         }
     ]
