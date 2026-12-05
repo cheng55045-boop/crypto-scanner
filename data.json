@@ -1,59 +1,43 @@
 {
-    "updated_at": "2026-12-05 12:50:47",
+    "updated_at": "2026-12-05 13:01:03",
     "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "RSI背離"
-            ],
-            "current_price": 127.83,
-            "change_24h": 8.29,
-            "volume_24h": 67503687,
-            "backtest_avg": -3.0
-        },
-        {
-            "code": "LINK",
-            "symbol": "LINKUSDT",
+            "code": "KORU",
+            "symbol": "KORUUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣",
-                "KD金叉"
+                "MACD翻正"
             ],
-            "current_price": 7.108,
-            "change_24h": -16.94,
-            "volume_24h": 37988564,
-            "backtest_avg": 1.86
+            "current_price": 7.05,
+            "change_24h": -6.13,
+            "volume_24h": 28769768,
+            "backtest_avg": 4.57
         },
         {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
+            "code": "SNXX",
+            "symbol": "SNXXUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
+            "score_1h": 4,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 7.1,
-            "change_24h": -5.84,
-            "volume_24h": 28973848,
-            "backtest_avg": 4.57
+            "current_price": 2.669,
+            "change_24h": 10.02,
+            "volume_24h": 17417807,
+            "backtest_avg": 3.02
         },
         {
             "code": "BTW",
@@ -64,30 +48,47 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
-                "RSI背離"
+                "RSI背離",
+                "RSI超賣"
             ],
-            "current_price": 3.2286,
-            "change_24h": 28.92,
-            "volume_24h": 16992625,
+            "current_price": 3.2455,
+            "change_24h": 30.49,
+            "volume_24h": 17024716,
             "backtest_avg": -2.64
         },
         {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
+            "code": "CRCL",
+            "symbol": "CRCLUSDT",
             "score": 3,
             "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
-                "KD金叉"
+                "KD金叉",
+                "RSI超賣"
             ],
-            "current_price": 139.13,
-            "change_24h": -18.0,
-            "volume_24h": 11062716,
-            "backtest_avg": 3.85
+            "current_price": 40.66,
+            "change_24h": -10.68,
+            "volume_24h": 12855427,
+            "backtest_avg": 1.63
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 31.85,
+            "change_24h": -19.14,
+            "volume_24h": 9995458,
+            "backtest_avg": 0.62
         }
     ]
 }
