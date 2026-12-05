@@ -1,42 +1,41 @@
 {
-    "updated_at": "2026-12-05 22:50:43",
+    "updated_at": "2026-12-05 23:01:06",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
-            "score": 5,
-            "score_1h": 4,
+            "score": 3,
+            "score_1h": 1,
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
                 "KD金叉",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 128.67,
-            "change_24h": 2.18,
-            "volume_24h": 14225199,
+            "current_price": 128.5,
+            "change_24h": 2.55,
+            "volume_24h": 14023955,
             "backtest_avg": -2.98
         },
         {
             "code": "KORU",
             "symbol": "KORUUSDT",
-            "score": 4,
-            "score_1h": 4,
+            "score": 3,
+            "score_1h": 3,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 7.28,
-            "change_24h": -1.49,
-            "volume_24h": 10274919,
+            "current_price": 7.22,
+            "change_24h": 2.12,
+            "volume_24h": 9535955,
             "backtest_avg": 5.79
         }
     ]
