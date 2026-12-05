@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-05 03:10:50",
+    "updated_at": "2026-12-05 03:20:57",
     "total_count": 8,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -12,12 +12,12 @@
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.7186,
-            "change_24h": -15.74,
-            "volume_24h": 171258709,
+            "current_price": 0.7247,
+            "change_24h": -14.82,
+            "volume_24h": 171390887,
             "backtest_avg": 0.74
         },
         {
@@ -29,13 +29,30 @@
             "status": "觀察中",
             "indicators": [
                 "MACD翻正",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.546,
-            "change_24h": -16.03,
-            "volume_24h": 67415645,
+            "current_price": 0.5522,
+            "change_24h": -14.86,
+            "volume_24h": 67542475,
             "backtest_avg": 0.03
+        },
+        {
+            "code": "LINK",
+            "symbol": "LINKUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 7.344,
+            "change_24h": -14.36,
+            "volume_24h": 36703832,
+            "backtest_avg": 0.05
         },
         {
             "code": "MSTR",
@@ -48,27 +65,10 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 58.42,
-            "change_24h": -17.81,
-            "volume_24h": 36763721,
+            "current_price": 59.48,
+            "change_24h": -15.93,
+            "volume_24h": 36694626,
             "backtest_avg": 1.69
-        },
-        {
-            "code": "LINK",
-            "symbol": "LINKUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 7.285,
-            "change_24h": -15.12,
-            "volume_24h": 36670183,
-            "backtest_avg": 0.05
         },
         {
             "code": "AVAX",
@@ -81,9 +81,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 5.336,
-            "change_24h": -13.59,
-            "volume_24h": 21390863,
+            "current_price": 5.388,
+            "change_24h": -12.73,
+            "volume_24h": 21394656,
             "backtest_avg": 0.64
         },
         {
@@ -95,12 +95,12 @@
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.08398,
-            "change_24h": -16.32,
-            "volume_24h": 16416076,
+            "current_price": 0.08508,
+            "change_24h": -15.14,
+            "volume_24h": 16426135,
             "backtest_avg": 0.88
         },
         {
@@ -115,9 +115,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 3.704,
-            "change_24h": -17.17,
-            "volume_24h": 15538261,
+            "current_price": 3.744,
+            "change_24h": -16.0,
+            "volume_24h": 15545866,
             "backtest_avg": 1.17
         },
         {
@@ -131,9 +131,9 @@
                 "MACD翻正",
                 "MACD向上"
             ],
-            "current_price": 42.54,
-            "change_24h": -6.13,
-            "volume_24h": 12059373,
+            "current_price": 43.13,
+            "change_24h": -4.58,
+            "volume_24h": 12059971,
             "backtest_avg": 1.51
         }
     ]
