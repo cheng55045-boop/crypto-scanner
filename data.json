@@ -1,57 +1,24 @@
 {
-    "updated_at": "2026-12-05 16:50:46",
-    "total_count": 4,
+    "updated_at": "2026-12-05 17:01:02",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 128.46,
-            "change_24h": 8.74,
-            "volume_24h": 39053492,
-            "backtest_avg": -2.98
-        },
-        {
-            "code": "MSTR",
-            "symbol": "MSTRUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "RSI背離",
-                "KD低檔"
-            ],
-            "current_price": 55.55,
-            "change_24h": -16.49,
-            "volume_24h": 32421172,
-            "backtest_avg": 1.81
-        },
-        {
             "code": "KORU",
             "symbol": "KORUUSDT",
-            "score": 3,
-            "score_1h": 3,
+            "score": 4,
+            "score_1h": 4,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "RSI超賣",
                 "KD低檔",
-                "MACD向上"
+                "RSI背離",
+                "KD金叉"
             ],
-            "current_price": 7.14,
-            "change_24h": -7.39,
-            "volume_24h": 19954696,
+            "current_price": 7.22,
+            "change_24h": -7.2,
+            "volume_24h": 19793945,
             "backtest_avg": 4.57
         },
         {
@@ -62,13 +29,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "KD低檔",
-                "MACD向上"
+                "RSI背離",
+                "KD金叉"
             ],
-            "current_price": 40.75,
-            "change_24h": -9.34,
-            "volume_24h": 11432037,
+            "current_price": 41.22,
+            "change_24h": -8.11,
+            "volume_24h": 11454059,
             "backtest_avg": 1.63
         }
     ]
