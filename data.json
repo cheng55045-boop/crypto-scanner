@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-05 08:20:46",
-    "total_count": 2,
+    "updated_at": "2026-12-05 08:30:58",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -13,29 +13,46 @@
             "indicators": [
                 "RSI背離",
                 "MACD向上",
-                "KD金叉",
                 "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "KD金叉"
             ],
             "current_price": 7.37,
-            "change_24h": 1.94,
-            "volume_24h": 32321976,
+            "change_24h": 1.66,
+            "volume_24h": 32091808,
             "backtest_avg": 4.08
+        },
+        {
+            "code": "CRCL",
+            "symbol": "CRCLUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 43.68,
+            "change_24h": -1.42,
+            "volume_24h": 11502405,
+            "backtest_avg": 1.51
         },
         {
             "code": "TAO",
             "symbol": "TAOUSDT",
             "score": 3,
             "score_1h": 5,
-            "score_4h": 0,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
+                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 147.86,
-            "change_24h": -11.8,
-            "volume_24h": 10483482,
+            "current_price": 147.1,
+            "change_24h": -11.67,
+            "volume_24h": 10457675,
             "backtest_avg": 0.93
         }
     ]
