@@ -1,42 +1,56 @@
 {
-    "updated_at": "2026-12-05 05:50:53",
-    "total_count": 2,
+    "updated_at": "2026-12-05 06:01:02",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
             "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "RSI背離"
+                "KD金叉"
             ],
-            "current_price": 7.31,
-            "change_24h": 1.39,
-            "volume_24h": 36900889,
-            "backtest_avg": 4.08
+            "current_price": 0.6408,
+            "change_24h": -91.18,
+            "volume_24h": 109121931,
+            "backtest_avg": 66.0
         },
         {
             "code": "LINK",
             "symbol": "LINKUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "KD金叉",
+                "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 7.479,
-            "change_24h": -12.03,
-            "volume_24h": 36804944,
+            "current_price": 7.427,
+            "change_24h": -12.18,
+            "volume_24h": 36771351,
             "backtest_avg": 0.05
+        },
+        {
+            "code": "ADA",
+            "symbol": "ADAUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 0.1209,
+            "change_24h": -12.58,
+            "volume_24h": 21196247,
+            "backtest_avg": 0.42
         }
     ]
 }
