@@ -1,42 +1,24 @@
 {
-    "updated_at": "2026-12-06 07:55:03",
+    "updated_at": "2026-12-06 08:01:00",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ZEC",
-            "symbol": "ZECUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 817.84,
-            "change_24h": -3.56,
-            "volume_24h": 144980195,
-            "backtest_avg": 3.98
-        },
-        {
-            "code": "STRK",
-            "symbol": "STRKUSDT",
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
             "score": 3,
-            "score_1h": 6,
-            "score_4h": 0,
+            "score_1h": 4,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
                 "MACD向上",
-                "KD金叉",
-                "RSI超賣"
+                "RSI背離"
             ],
-            "current_price": 0.06422,
-            "change_24h": 66.24,
-            "volume_24h": 55807670,
-            "backtest_avg": -3.3
+            "current_price": 60.474,
+            "change_24h": 1.0,
+            "volume_24h": 38502905,
+            "backtest_avg": -0.31
         },
         {
             "code": "ANTHROPIC",
@@ -49,10 +31,27 @@
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 127.65,
-            "change_24h": 0.5,
-            "volume_24h": 8704979,
+            "current_price": 127.52,
+            "change_24h": 0.28,
+            "volume_24h": 8685483,
             "backtest_avg": -2.7
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 2.9251,
+            "change_24h": -2.29,
+            "volume_24h": 8322254,
+            "backtest_avg": 2.2
         }
     ]
 }
