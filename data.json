@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-06 23:40:46",
+    "updated_at": "2026-12-06 23:50:51",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,15 +11,15 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "MACD翻正",
                 "KD金叉",
+                "RSI背離",
                 "KD低檔",
-                "MACD向上"
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 2.579,
-            "change_24h": -0.64,
-            "volume_24h": 5205560,
+            "current_price": 2.643,
+            "change_24h": 1.4,
+            "volume_24h": 5183290,
             "backtest_avg": -0.94
         },
         {
@@ -30,13 +30,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "MACD向上",
-                "MACD翻正",
-                "KD金叉"
+                "MACD翻正"
             ],
-            "current_price": 0.04971,
-            "change_24h": -5.22,
-            "volume_24h": 8743648,
+            "current_price": 0.04992,
+            "change_24h": -5.79,
+            "volume_24h": 8644672,
             "backtest_avg": 2.78
         },
         {
@@ -48,13 +48,13 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
+                "KD金叉",
                 "KD低檔",
-                "RSI超賣",
-                "KD金叉"
+                "RSI超賣"
             ],
-            "current_price": 125.1,
-            "change_24h": -2.66,
-            "volume_24h": 8398457,
+            "current_price": 125.34,
+            "change_24h": -2.8,
+            "volume_24h": 8427978,
             "backtest_avg": -1.83
         },
         {
@@ -65,13 +65,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI背離",
-                "KD金叉"
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 154.84,
-            "change_24h": 8.92,
-            "volume_24h": 4564556,
+            "current_price": 155.38,
+            "change_24h": 8.54,
+            "volume_24h": 4513733,
             "backtest_avg": 1.55
         }
     ]
