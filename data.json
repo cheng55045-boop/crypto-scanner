@@ -1,24 +1,24 @@
 {
-    "updated_at": "2026-12-06 16:50:46",
-    "total_count": 3,
+    "updated_at": "2026-12-06 17:01:04",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
             "score": 4,
             "score_1h": 5,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
-                "KD金叉"
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 7.82,
-            "change_24h": 9.22,
-            "volume_24h": 5512656,
-            "backtest_avg": 3.92
+            "current_price": 127.29,
+            "change_24h": -0.76,
+            "volume_24h": 7461102,
+            "backtest_avg": -2.34
         },
         {
             "code": "ZEC",
@@ -28,31 +28,46 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 850.48,
-            "change_24h": 8.36,
-            "volume_24h": 123290476,
+            "current_price": 850.76,
+            "change_24h": 5.78,
+            "volume_24h": 122697203,
             "backtest_avg": 3.19
         },
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
+            "code": "KORU",
+            "symbol": "KORUUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 7.82,
+            "change_24h": 8.46,
+            "volume_24h": 5464215,
+            "backtest_avg": 3.89
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 127.36,
-            "change_24h": -0.84,
-            "volume_24h": 7489157,
-            "backtest_avg": -2.34
+            "current_price": 33.9,
+            "change_24h": 5.05,
+            "volume_24h": 5250755,
+            "backtest_avg": 0.07
         }
     ]
 }
