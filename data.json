@@ -1,6 +1,74 @@
 {
-    "updated_at": "2026-12-06 12:50:51",
-    "total_count": 0,
+    "updated_at": "2026-12-06 13:01:00",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 808.44,
+            "change_24h": 6.93,
+            "volume_24h": 129771649,
+            "backtest_avg": 3.58
+        },
+        {
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 2.945,
+            "change_24h": 14.86,
+            "volume_24h": 18812410,
+            "backtest_avg": -0.51
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 126.1,
+            "change_24h": -1.36,
+            "volume_24h": 8539149,
+            "backtest_avg": -2.34
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 7.53,
+            "change_24h": 6.96,
+            "volume_24h": 4998979,
+            "backtest_avg": 5.11
+        }
+    ]
 }
