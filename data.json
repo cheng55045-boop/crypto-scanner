@@ -1,41 +1,8 @@
 {
-    "updated_at": "2026-12-06 20:50:47",
-    "total_count": 3,
+    "updated_at": "2026-12-06 21:01:09",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.4684,
-            "change_24h": -20.91,
-            "volume_24h": 38163622,
-            "backtest_avg": 63.8
-        },
-        {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "RSI背離",
-                "KD低檔"
-            ],
-            "current_price": 125.32,
-            "change_24h": -2.54,
-            "volume_24h": 7541311,
-            "backtest_avg": -2.0
-        },
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
@@ -44,14 +11,14 @@
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "MACD翻正",
                 "RSI背離",
-                "KD低檔"
+                "MACD翻正"
             ],
-            "current_price": 2.7091,
-            "change_24h": 11.5,
-            "volume_24h": 5532337,
+            "current_price": 2.7068,
+            "change_24h": 11.54,
+            "volume_24h": 5516500,
             "backtest_avg": -0.69
         }
     ]
