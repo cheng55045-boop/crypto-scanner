@@ -1,60 +1,42 @@
 {
-    "updated_at": "2026-12-06 01:50:52",
-    "total_count": 3,
+    "updated_at": "2026-12-06 02:01:00",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "KORU",
             "symbol": "KORUUSDT",
-            "score": 5,
-            "score_1h": 5,
+            "score": 4,
+            "score_1h": 4,
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
                 "KD低檔",
                 "RSI超賣",
-                "MACD翻正",
-                "KD金叉"
+                "MACD翻正"
             ],
-            "current_price": 7.31,
-            "change_24h": 3.54,
-            "volume_24h": 6902798,
+            "current_price": 7.3,
+            "change_24h": 3.55,
+            "volume_24h": 6858810,
             "backtest_avg": 5.62
-        },
-        {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.125,
-            "change_24h": 28.92,
-            "volume_24h": 19235603,
-            "backtest_avg": -1.43
         },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 3,
+            "score_1h": 2,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "KD低檔",
-                "RSI超賣",
-                "MACD向上"
+                "RSI超賣"
             ],
-            "current_price": 127.36,
-            "change_24h": 0.38,
-            "volume_24h": 11203589,
-            "backtest_avg": -2.86
+            "current_price": 126.86,
+            "change_24h": -0.77,
+            "volume_24h": 10881921,
+            "backtest_avg": -2.99
         }
     ]
 }
