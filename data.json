@@ -1,23 +1,23 @@
 {
-    "updated_at": "2026-12-06 11:50:45",
+    "updated_at": "2026-12-06 12:01:04",
     "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣"
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 127.16,
-            "change_24h": -0.08,
-            "volume_24h": 8175937,
-            "backtest_avg": -2.34
+            "current_price": 2.908,
+            "change_24h": 7.27,
+            "volume_24h": 19816914,
+            "backtest_avg": -0.51
         }
     ]
 }
