@@ -1,26 +1,8 @@
 {
-    "updated_at": "2026-12-06 20:01:02",
+    "updated_at": "2026-12-06 20:10:44",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 2,
-            "score_4h": 7,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI背離",
-                "MACD翻正"
-            ],
-            "current_price": 2.7518,
-            "change_24h": 9.98,
-            "volume_24h": 5844573,
-            "backtest_avg": -0.69
-        },
         {
             "code": "EVAA",
             "symbol": "EVAAUSDT",
@@ -32,9 +14,9 @@
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 0.4816,
-            "change_24h": -5.01,
-            "volume_24h": 39626526,
+            "current_price": 0.4784,
+            "change_24h": -7.43,
+            "volume_24h": 39319788,
             "backtest_avg": 63.8
         },
         {
@@ -45,14 +27,32 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI背離",
                 "RSI超賣",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 126.83,
-            "change_24h": -1.1,
-            "volume_24h": 7314417,
+            "current_price": 126.24,
+            "change_24h": -1.77,
+            "volume_24h": 7371835,
             "backtest_avg": -2.0
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 1,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD翻正",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 2.7485,
+            "change_24h": 12.22,
+            "volume_24h": 5799240,
+            "backtest_avg": -0.69
         }
     ]
 }
