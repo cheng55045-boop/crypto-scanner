@@ -1,41 +1,57 @@
 {
-    "updated_at": "2026-12-06 06:50:53",
-    "total_count": 2,
+    "updated_at": "2026-12-06 07:01:02",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 810.64,
+            "change_24h": -2.77,
+            "volume_24h": 146030485,
+            "backtest_avg": 3.98
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
             "score": 3,
             "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.1199,
-            "change_24h": 13.88,
-            "volume_24h": 18812931,
-            "backtest_avg": -1.72
+            "current_price": 0.05876,
+            "change_24h": 49.33,
+            "volume_24h": 54134143,
+            "backtest_avg": -3.3
         },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "KD低檔",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 127.41,
-            "change_24h": 0.04,
-            "volume_24h": 8974381,
+            "current_price": 127.4,
+            "change_24h": 0.19,
+            "volume_24h": 8917540,
             "backtest_avg": -2.7
         }
     ]
