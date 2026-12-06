@@ -1,25 +1,24 @@
 {
-    "updated_at": "2026-12-06 00:50:43",
+    "updated_at": "2026-12-06 01:01:08",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 6,
+            "code": "ALGO",
+            "symbol": "ALGOUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "RSI超賣",
-                "MACD向上",
-                "KD低檔",
-                "MACD翻正"
+                "MACD向上"
             ],
-            "current_price": 7.25,
-            "change_24h": 3.72,
-            "volume_24h": 7307880,
-            "backtest_avg": 5.62
+            "current_price": 0.13056,
+            "change_24h": 32.55,
+            "volume_24h": 19251826,
+            "backtest_avg": -1.43
         },
         {
             "code": "ANTHROPIC",
@@ -29,14 +28,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "RSI超賣",
-                "MACD向上",
-                "KD低檔"
+                "MACD向上"
             ],
-            "current_price": 129.22,
-            "change_24h": 3.26,
-            "volume_24h": 12339703,
-            "backtest_avg": -2.8
+            "current_price": 129.26,
+            "change_24h": 3.28,
+            "volume_24h": 12258980,
+            "backtest_avg": -2.86
         }
     ]
 }
