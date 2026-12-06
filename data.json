@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-06 03:40:46",
-    "total_count": 2,
+    "updated_at": "2026-12-06 03:50:51",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,32 +11,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 127.29,
-            "change_24h": -0.04,
-            "volume_24h": 10145969,
+            "current_price": 127.3,
+            "change_24h": 0.63,
+            "volume_24h": 10109458,
             "backtest_avg": -2.99
-        },
-        {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "MACD翻正",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 7.3,
-            "change_24h": -0.54,
-            "volume_24h": 6158755,
-            "backtest_avg": 5.62
         }
     ]
 }
