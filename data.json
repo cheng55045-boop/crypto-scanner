@@ -1,41 +1,25 @@
 {
-    "updated_at": "2026-12-06 04:50:46",
-    "total_count": 2,
+    "updated_at": "2026-12-06 05:01:07",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 4,
-            "score_1h": 5,
+            "score_1h": 6,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD金叉",
+                "KD低檔"
             ],
-            "current_price": 127.3,
-            "change_24h": 0.49,
-            "volume_24h": 9679980,
-            "backtest_avg": -2.7
-        },
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 2.53,
-            "change_24h": -20.45,
-            "volume_24h": 8226460,
-            "backtest_avg": 0.04
+            "current_price": 126.92,
+            "change_24h": 0.15,
+            "volume_24h": 9588068,
+            "backtest_avg": -2.99
         }
     ]
 }
