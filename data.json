@@ -1,57 +1,39 @@
 {
-    "updated_at": "2026-12-06 17:50:43",
-    "total_count": 5,
+    "updated_at": "2026-12-06 18:01:00",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 127.79,
-            "change_24h": -0.58,
-            "volume_24h": 7422461,
-            "backtest_avg": -2.34
-        },
-        {
-            "code": "SOL",
-            "symbol": "SOLUSDT",
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
             "score": 3,
             "score_1h": 5,
-            "score_4h": 0,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 61.83,
-            "change_24h": 8.36,
-            "volume_24h": 226354284,
-            "backtest_avg": -0.19
+            "current_price": 0.4914,
+            "change_24h": 9.88,
+            "volume_24h": 45472321,
+            "backtest_avg": 63.8
         },
         {
-            "code": "ZEC",
-            "symbol": "ZECUSDT",
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
+            "score_1h": 3,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 822.91,
-            "change_24h": -0.74,
-            "volume_24h": 118071951,
-            "backtest_avg": 3.19
+            "current_price": 127.53,
+            "change_24h": -0.89,
+            "volume_24h": 7401579,
+            "backtest_avg": -2.34
         },
         {
             "code": "KORU",
@@ -64,26 +46,10 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 7.86,
-            "change_24h": 5.36,
-            "volume_24h": 5255143,
-            "backtest_avg": 3.89
-        },
-        {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 33.85,
-            "change_24h": 2.76,
-            "volume_24h": 4786518,
-            "backtest_avg": 0.07
+            "current_price": 7.85,
+            "change_24h": 5.65,
+            "volume_24h": 5218697,
+            "backtest_avg": 3.92
         }
     ]
 }
