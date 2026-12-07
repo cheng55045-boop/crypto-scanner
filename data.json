@@ -1,6 +1,23 @@
 {
-    "updated_at": "2026-12-07 00:50:52",
-    "total_count": 0,
+    "updated_at": "2026-12-07 01:01:10",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 2.4966,
+            "change_24h": -2.3,
+            "volume_24h": 5103925,
+            "backtest_avg": -0.71
+        }
+    ]
 }
