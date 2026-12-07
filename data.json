@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-07 10:01:08",
-    "total_count": 4,
+    "updated_at": "2026-12-07 10:10:47",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
                 "KD金叉",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 2.1231,
-            "change_24h": -24.76,
-            "volume_24h": 4969567,
+            "current_price": 2.1687,
+            "change_24h": -21.68,
+            "volume_24h": 5020717,
             "backtest_avg": 0.33
         },
         {
@@ -29,13 +29,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "MACD翻正",
-                "RSI超賣"
+                "MACD翻正"
             ],
             "current_price": 7.35,
-            "change_24h": 0.0,
-            "volume_24h": 19375470,
+            "change_24h": -0.27,
+            "volume_24h": 19623333,
             "backtest_avg": 0.93
         },
         {
@@ -46,13 +46,30 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 2.85,
-            "change_24h": -0.63,
-            "volume_24h": 16200110,
+            "current_price": 2.865,
+            "change_24h": 0.53,
+            "volume_24h": 16171384,
             "backtest_avg": 0.95
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 122.26,
+            "change_24h": -4.11,
+            "volume_24h": 15888122,
+            "backtest_avg": -1.46
         },
         {
             "code": "SNXX",
@@ -62,13 +79,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "MACD翻正",
-                "RSI超賣"
+                "MACD翻正"
             ],
-            "current_price": 2.503,
-            "change_24h": -11.12,
-            "volume_24h": 4876473,
+            "current_price": 2.468,
+            "change_24h": -12.88,
+            "volume_24h": 5045462,
             "backtest_avg": 0.31
         }
     ]
