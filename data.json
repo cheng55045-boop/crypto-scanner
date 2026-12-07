@@ -1,26 +1,8 @@
 {
-    "updated_at": "2026-12-07 18:50:49",
-    "total_count": 5,
+    "updated_at": "2026-12-07 19:01:04",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "ANTHROPIC",
-            "symbol": "ANTHROPICUSDT",
-            "score": 4,
-            "score_1h": 3,
-            "score_4h": 7,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 116.35,
-            "change_24h": -8.47,
-            "volume_24h": 35068491,
-            "backtest_avg": -1.45
-        },
         {
             "code": "KORU",
             "symbol": "KORUUSDT",
@@ -30,32 +12,14 @@
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI背離",
                 "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 7.08,
-            "change_24h": -11.06,
-            "volume_24h": 24423337,
-            "backtest_avg": 1.45
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 2.106,
-            "change_24h": -28.95,
-            "volume_24h": 12389119,
-            "backtest_avg": 0.66
+            "current_price": 7.03,
+            "change_24h": -11.57,
+            "volume_24h": 24450217,
+            "backtest_avg": 1.64
         },
         {
             "code": "BTW",
@@ -66,30 +30,13 @@
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 2.0783,
-            "change_24h": -28.39,
-            "volume_24h": 6447461,
-            "backtest_avg": 4.41
-        },
-        {
-            "code": "SKHY",
-            "symbol": "SKHYUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 125.2,
-            "change_24h": -7.94,
-            "volume_24h": 6159762,
-            "backtest_avg": 1.52
+            "current_price": 2.0556,
+            "change_24h": -27.86,
+            "volume_24h": 6426189,
+            "backtest_avg": 3.1
         }
     ]
 }
