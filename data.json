@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-08 03:20:52",
-    "total_count": 6,
+    "updated_at": "2026-12-08 03:30:55",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣",
                 "KD低檔",
-                "RSI背離"
+                "RSI背離",
+                "MACD向上",
+                "RSI超賣"
             ],
-            "current_price": 115.92,
-            "change_24h": -7.9,
-            "volume_24h": 38276568,
+            "current_price": 115.3,
+            "change_24h": -7.7,
+            "volume_24h": 38404641,
             "backtest_avg": -0.75
         },
         {
@@ -29,14 +29,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "KD低檔",
                 "RSI超賣",
                 "KD金叉",
-                "KD低檔"
+                "MACD向上"
             ],
-            "current_price": 7.32,
-            "change_24h": -2.66,
-            "volume_24h": 22788175,
+            "current_price": 7.29,
+            "change_24h": -1.22,
+            "volume_24h": 22778561,
             "backtest_avg": 1.77
         },
         {
@@ -47,34 +47,15 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "KD金叉",
-                "KD低檔"
-            ],
-            "current_price": 127.24,
-            "change_24h": -2.74,
-            "volume_24h": 6118064,
-            "backtest_avg": 1.59
-        },
-        {
-            "code": "ESP",
-            "symbol": "ESPUSDT",
-            "score": 4,
-            "score_1h": 2,
-            "score_4h": 8,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "KD金叉",
                 "KD低檔",
                 "RSI超賣",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.10536,
-            "change_24h": -2.95,
-            "volume_24h": 5970780,
-            "backtest_avg": -5.27
+            "current_price": 127.16,
+            "change_24h": -2.12,
+            "volume_24h": 6150634,
+            "backtest_avg": 1.59
         },
         {
             "code": "SNXX",
@@ -84,14 +65,14 @@
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "KD低檔",
                 "RSI超賣",
                 "KD金叉",
-                "KD低檔"
+                "MACD向上"
             ],
-            "current_price": 17.292,
-            "change_24h": 551.54,
-            "volume_24h": 11096436,
+            "current_price": 17.3,
+            "change_24h": 563.6,
+            "volume_24h": 11332830,
             "backtest_avg": 0.06
         },
         {
@@ -102,13 +83,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
-                "RSI背離"
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 2.2325,
-            "change_24h": -7.3,
-            "volume_24h": 6173286,
+            "current_price": 2.2429,
+            "change_24h": -5.69,
+            "volume_24h": 6158569,
             "backtest_avg": 4.3
         }
     ]
