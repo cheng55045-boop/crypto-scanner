@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-08 00:10:49",
-    "total_count": 4,
+    "updated_at": "2026-12-08 00:20:51",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI背離",
+                "MACD向上",
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 112.09,
-            "change_24h": -10.65,
-            "volume_24h": 38454701,
+            "current_price": 113.14,
+            "change_24h": -9.57,
+            "volume_24h": 38546625,
             "backtest_avg": -0.75
         },
         {
@@ -29,14 +29,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "MACD向上",
                 "RSI超賣",
-                "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 7.13,
-            "change_24h": -6.18,
-            "volume_24h": 25876290,
+            "current_price": 7.19,
+            "change_24h": -4.52,
+            "volume_24h": 25992211,
             "backtest_avg": 1.64
         },
         {
@@ -51,9 +51,9 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 0.431,
-            "change_24h": -9.03,
-            "volume_24h": 9218631,
+            "current_price": 0.424,
+            "change_24h": -10.3,
+            "volume_24h": 9181934,
             "backtest_avg": 4.42
         },
         {
@@ -64,13 +64,33 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "MACD翻正"
+                "MACD翻正",
+                "MACD向上"
             ],
-            "current_price": 0.11162,
-            "change_24h": -8.77,
-            "volume_24h": 7364185,
+            "current_price": 0.11026,
+            "change_24h": -9.76,
+            "volume_24h": 7331009,
             "backtest_avg": -0.77
+        },
+        {
+            "code": "ESP",
+            "symbol": "ESPUSDT",
+            "score": 3,
+            "score_1h": 0,
+            "score_4h": 8,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "KD金叉",
+                "MACD翻正",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 0.10646,
+            "change_24h": 7.99,
+            "volume_24h": 6186433,
+            "backtest_avg": -3.69
         }
     ]
 }
