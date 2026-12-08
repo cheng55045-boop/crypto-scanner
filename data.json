@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-08 10:01:13",
-    "total_count": 5,
+    "updated_at": "2026-12-08 10:10:49",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,15 +11,15 @@
             "score_4h": 5,
             "status": "蓄勢待發",
             "indicators": [
-                "RSI背離",
-                "RSI超賣",
                 "MACD向上",
+                "RSI超賣",
+                "KD低檔",
                 "KD金叉",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 0.12342,
-            "change_24h": -32.31,
-            "volume_24h": 19089864,
+            "current_price": 0.12285,
+            "change_24h": -32.41,
+            "volume_24h": 19045726,
             "backtest_avg": 0.32
         },
         {
@@ -31,12 +31,12 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI背離",
-                "KD低檔"
+                "KD低檔",
+                "RSI背離"
             ],
-            "current_price": 59.652,
-            "change_24h": -3.26,
-            "volume_24h": 39681351,
+            "current_price": 59.598,
+            "change_24h": -3.22,
+            "volume_24h": 39512146,
             "backtest_avg": -1.52
         },
         {
@@ -47,32 +47,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 116.08,
-            "change_24h": -5.23,
-            "volume_24h": 36302213,
+            "current_price": 116.45,
+            "change_24h": -4.74,
+            "volume_24h": 36280646,
             "backtest_avg": -0.45
-        },
-        {
-            "code": "BLESS",
-            "symbol": "BLESSUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.017191,
-            "change_24h": 8.91,
-            "volume_24h": 13200061,
-            "backtest_avg": -5.42
         },
         {
             "code": "ALGO",
@@ -86,8 +68,8 @@
                 "RSI超賣"
             ],
             "current_price": 0.10866,
-            "change_24h": -6.95,
-            "volume_24h": 6909948,
+            "change_24h": -7.14,
+            "volume_24h": 6903887,
             "backtest_avg": 1.04
         }
     ]
