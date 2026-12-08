@@ -1,76 +1,109 @@
 {
-    "updated_at": "2026-12-08 11:50:50",
-    "total_count": 4,
+    "updated_at": "2026-12-08 12:01:03",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
+            "code": "POWER",
+            "symbol": "POWERUSDT",
+            "score": 7,
+            "score_1h": 7,
+            "score_4h": 7,
+            "status": "蓄勢待發",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "KD金叉",
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.12129,
+            "change_24h": -29.74,
+            "volume_24h": 17058797,
+            "backtest_avg": 0.84
+        },
+        {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
-            "score": 5,
-            "score_1h": 5,
-            "score_4h": 5,
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "KD金叉",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD翻正",
+                "KD低檔"
             ],
-            "current_price": 116.81,
-            "change_24h": -4.92,
-            "volume_24h": 35733146,
+            "current_price": 116.39,
+            "change_24h": -5.36,
+            "volume_24h": 35722015,
             "backtest_avg": -0.45
         },
         {
-            "code": "POWER",
-            "symbol": "POWERUSDT",
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
             "score": 3,
             "score_1h": 3,
-            "score_4h": 5,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.12106,
-            "change_24h": -29.02,
-            "volume_24h": 17111341,
-            "backtest_avg": 0.84
+            "current_price": 0.003697,
+            "change_24h": 1.6,
+            "volume_24h": 14856419,
+            "backtest_avg": -2.09
         },
         {
             "code": "BLESS",
             "symbol": "BLESSUSDT",
             "score": 3,
             "score_1h": 3,
-            "score_4h": 4,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "MACD翻正",
-                "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 0.016645,
-            "change_24h": 5.49,
-            "volume_24h": 13468351,
+            "current_price": 0.016929,
+            "change_24h": 6.22,
+            "volume_24h": 13477652,
             "backtest_avg": -5.42
         },
         {
             "code": "ALGO",
             "symbol": "ALGOUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
+            "score_1h": 6,
+            "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 0.10726,
-            "change_24h": -8.43,
-            "volume_24h": 6722170,
+            "current_price": 0.10706,
+            "change_24h": -8.61,
+            "volume_24h": 6659592,
             "backtest_avg": 1.96
+        },
+        {
+            "code": "NATGAS",
+            "symbol": "NATGASUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 3.42,
+            "change_24h": -1.1,
+            "volume_24h": 6188158,
+            "backtest_avg": -0.05
         }
     ]
 }
