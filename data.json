@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-08 08:50:51",
-    "total_count": 4,
+    "updated_at": "2026-12-08 09:01:05",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,70 +11,49 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
                 "RSI背離",
+                "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.11725,
-            "change_24h": -32.11,
-            "volume_24h": 19768325,
+            "current_price": 0.11704,
+            "change_24h": -32.53,
+            "volume_24h": 19699861,
             "backtest_avg": -3.02
+        },
+        {
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 59.204,
+            "change_24h": -5.49,
+            "volume_24h": 40357670,
+            "backtest_avg": -1.64
         },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI背離",
-                "RSI超賣"
-            ],
-            "current_price": 116.74,
-            "change_24h": -4.55,
-            "volume_24h": 36617325,
-            "backtest_avg": -0.45
-        },
-        {
-            "code": "BLESS",
-            "symbol": "BLESSUSDT",
-            "score": 4,
-            "score_1h": 6,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上",
-                "MACD翻正",
-                "KD金叉",
-                "RSI背離"
-            ],
-            "current_price": 0.016662,
-            "change_24h": 18.77,
-            "volume_24h": 13473150,
-            "backtest_avg": -5.42
-        },
-        {
-            "code": "SKHY",
-            "symbol": "SKHYUSDT",
             "score": 3,
             "score_1h": 2,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 129.57,
-            "change_24h": 0.4,
-            "volume_24h": 6332668,
-            "backtest_avg": 1.73
+            "current_price": 117.3,
+            "change_24h": -4.07,
+            "volume_24h": 36658737,
+            "backtest_avg": -0.45
         }
     ]
 }
