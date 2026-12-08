@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-08 16:10:54",
+    "updated_at": "2026-12-08 16:20:53",
     "total_count": 11,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -12,14 +12,14 @@
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "KD金叉",
                 "RSI背離",
-                "MACD向上",
-                "KD低檔"
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 0.0516,
-            "change_24h": -9.52,
-            "volume_24h": 31174778,
+            "current_price": 0.05166,
+            "change_24h": -9.37,
+            "volume_24h": 30937630,
             "backtest_avg": -2.26
         },
         {
@@ -30,13 +30,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.12555,
-            "change_24h": -30.23,
-            "volume_24h": 11988327,
+            "current_price": 0.12503,
+            "change_24h": -36.9,
+            "volume_24h": 11604975,
             "backtest_avg": 0.67
         },
         {
@@ -47,13 +47,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
                 "MACD向上",
+                "MACD翻正",
                 "RSI超賣"
             ],
-            "current_price": 740.56,
-            "change_24h": -4.4,
-            "volume_24h": 89287589,
+            "current_price": 738.12,
+            "change_24h": -3.91,
+            "volume_24h": 88924671,
             "backtest_avg": 2.15
         },
         {
@@ -64,13 +64,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 113.96,
-            "change_24h": -2.93,
-            "volume_24h": 32096743,
+            "current_price": 113.89,
+            "change_24h": -3.04,
+            "volume_24h": 31811197,
             "backtest_avg": -0.45
         },
         {
@@ -81,14 +81,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "MACD翻正",
+                "RSI超賣"
             ],
-            "current_price": 58.118,
-            "change_24h": -2.53,
-            "volume_24h": 31792736,
+            "current_price": 58.09,
+            "change_24h": -2.09,
+            "volume_24h": 31591522,
             "backtest_avg": -2.92
         },
         {
@@ -99,14 +99,29 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 7.11,
-            "change_24h": 1.86,
-            "volume_24h": 17946640,
+            "current_price": 7.1,
+            "change_24h": 1.87,
+            "volume_24h": 17974155,
             "backtest_avg": 2.04
+        },
+        {
+            "code": "BLESS",
+            "symbol": "BLESSUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上"
+            ],
+            "current_price": 0.016663,
+            "change_24h": -11.95,
+            "volume_24h": 13378186,
+            "backtest_avg": -5.97
         },
         {
             "code": "1000PEPE",
@@ -119,25 +134,10 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.003696,
-            "change_24h": 0.35,
-            "volume_24h": 13533988,
+            "current_price": 0.003692,
+            "change_24h": 0.53,
+            "volume_24h": 13329144,
             "backtest_avg": -2.31
-        },
-        {
-            "code": "BLESS",
-            "symbol": "BLESSUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上"
-            ],
-            "current_price": 0.016706,
-            "change_24h": -9.74,
-            "volume_24h": 13424688,
-            "backtest_avg": -5.97
         },
         {
             "code": "EVAA",
@@ -147,13 +147,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.4614,
-            "change_24h": 4.63,
-            "volume_24h": 7894622,
+            "current_price": 0.459,
+            "change_24h": 2.34,
+            "volume_24h": 7881039,
             "backtest_avg": 3.54
         },
         {
@@ -164,14 +164,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "MACD翻正",
+                "RSI超賣"
             ],
-            "current_price": 126.65,
-            "change_24h": 1.45,
-            "volume_24h": 6546351,
+            "current_price": 126.02,
+            "change_24h": 0.93,
+            "volume_24h": 6564832,
             "backtest_avg": 1.98
         },
         {
@@ -182,13 +182,13 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.10144,
-            "change_24h": -9.19,
-            "volume_24h": 6038278,
+            "current_price": 0.1016,
+            "change_24h": -10.72,
+            "volume_24h": 5976162,
             "backtest_avg": 1.77
         }
     ]
