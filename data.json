@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-09 23:20:49",
+    "updated_at": "2026-12-09 23:30:57",
     "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,32 +11,15 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
                 "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣"
             ],
-            "current_price": 92.13,
-            "change_24h": 3.34,
-            "volume_24h": 6517099,
+            "current_price": 92.19,
+            "change_24h": 3.75,
+            "volume_24h": 6505669,
             "backtest_avg": -1.85
-        },
-        {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.0998,
-            "change_24h": -9.59,
-            "volume_24h": 19966277,
-            "backtest_avg": 1.11
         },
         {
             "code": "MSTR",
@@ -49,10 +32,27 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 70.28,
-            "change_24h": 9.25,
-            "volume_24h": 19959382,
+            "current_price": 70.36,
+            "change_24h": 9.8,
+            "volume_24h": 19936356,
             "backtest_avg": 0.51
+        },
+        {
+            "code": "ENA",
+            "symbol": "ENAUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.09988,
+            "change_24h": -9.33,
+            "volume_24h": 19909645,
+            "backtest_avg": 1.11
         },
         {
             "code": "BNB",
@@ -62,12 +62,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 456.9,
-            "change_24h": 1.88,
-            "volume_24h": 14515223,
+            "current_price": 457.24,
+            "change_24h": 2.05,
+            "volume_24h": 14507148,
             "backtest_avg": 0.16
         },
         {
@@ -83,8 +83,8 @@
                 "MACD向上"
             ],
             "current_price": 0.1297,
-            "change_24h": 1.01,
-            "volume_24h": 6359978,
+            "change_24h": 1.17,
+            "volume_24h": 6357568,
             "backtest_avg": 0.39
         }
     ]
