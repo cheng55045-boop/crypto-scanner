@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-09 21:51:00",
-    "total_count": 1,
+    "updated_at": "2026-12-09 22:01:03",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 69.8,
+            "change_24h": 8.76,
+            "volume_24h": 19945829,
+            "backtest_avg": 0.55
+        },
         {
             "code": "AAVE",
             "symbol": "AAVEUSDT",
@@ -14,9 +31,9 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 91.3,
-            "change_24h": 1.61,
-            "volume_24h": 6449954,
+            "current_price": 91.2,
+            "change_24h": 2.02,
+            "volume_24h": 6422293,
             "backtest_avg": -1.85
         }
     ]
