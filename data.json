@@ -1,40 +1,91 @@
 {
-    "updated_at": "2026-12-09 22:50:49",
-    "total_count": 2,
+    "updated_at": "2026-12-09 23:01:05",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
+            "code": "AAVE",
+            "symbol": "AAVEUSDT",
+            "score": 4,
+            "score_1h": 6,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 92.46,
+            "change_24h": 3.53,
+            "volume_24h": 6423847,
+            "backtest_avg": -1.85
+        },
+        {
+            "code": "ENA",
+            "symbol": "ENAUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 0.10003,
+            "change_24h": -10.48,
+            "volume_24h": 20060119,
+            "backtest_avg": 1.11
+        },
+        {
             "code": "MSTR",
             "symbol": "MSTRUSDT",
-            "score": 4,
-            "score_1h": 5,
+            "score": 3,
+            "score_1h": 3,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
-                "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 70.64,
-            "change_24h": 9.79,
-            "volume_24h": 19830187,
-            "backtest_avg": 0.55
+            "current_price": 70.57,
+            "change_24h": 9.73,
+            "volume_24h": 19947071,
+            "backtest_avg": 0.51
         },
         {
-            "code": "AAVE",
-            "symbol": "AAVEUSDT",
+            "code": "BNB",
+            "symbol": "BNBUSDT",
             "score": 3,
             "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣"
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 92.15,
-            "change_24h": 3.19,
-            "volume_24h": 6326318,
-            "backtest_avg": -1.85
+            "current_price": 457.26,
+            "change_24h": 1.84,
+            "volume_24h": 14768775,
+            "backtest_avg": 0.16
+        },
+        {
+            "code": "ADA",
+            "symbol": "ADAUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.1302,
+            "change_24h": 1.32,
+            "volume_24h": 6384639,
+            "backtest_avg": 0.39
         }
     ]
 }
