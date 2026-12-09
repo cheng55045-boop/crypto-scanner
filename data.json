@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-09 17:01:19",
-    "total_count": 4,
+    "updated_at": "2026-12-09 17:10:52",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -15,27 +15,10 @@
                 "KD金叉",
                 "RSI超賣"
             ],
-            "current_price": 0.07272,
-            "change_24h": 7.3,
-            "volume_24h": 8158271,
+            "current_price": 0.07485,
+            "change_24h": 7.22,
+            "volume_24h": 8136786,
             "backtest_avg": -6.5
-        },
-        {
-            "code": "AAVE",
-            "symbol": "AAVEUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "KD金叉",
-                "RSI超賣"
-            ],
-            "current_price": 92.55,
-            "change_24h": 3.2,
-            "volume_24h": 6981006,
-            "backtest_avg": -2.09
         },
         {
             "code": "ADA",
@@ -45,13 +28,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 0.1309,
-            "change_24h": 2.03,
-            "volume_24h": 5688842,
+            "current_price": 0.1307,
+            "change_24h": 1.95,
+            "volume_24h": 5680914,
             "backtest_avg": 0.38
         },
         {
@@ -62,14 +45,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "KD低檔",
                 "KD金叉",
-                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 187.77,
-            "change_24h": 2.23,
-            "volume_24h": 5449303,
+            "current_price": 187.71,
+            "change_24h": 1.9,
+            "volume_24h": 5450447,
             "backtest_avg": -0.75
         }
     ]
