@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-10 16:50:55",
-    "total_count": 1,
+    "updated_at": "2026-12-10 17:01:11",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 2.705,
+            "change_24h": -5.32,
+            "volume_24h": 18146169,
+            "backtest_avg": 0.2
+        },
         {
             "code": "ALLO",
             "symbol": "ALLOUSDT",
@@ -11,12 +28,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離"
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 0.13192,
-            "change_24h": -17.08,
-            "volume_24h": 7812542,
+            "current_price": 0.13158,
+            "change_24h": -19.91,
+            "volume_24h": 7673695,
             "backtest_avg": -3.86
         }
     ]
