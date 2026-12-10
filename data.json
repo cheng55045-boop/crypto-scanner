@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-10 05:50:48",
+    "updated_at": "2026-12-10 06:01:08",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,32 +11,31 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
+                "MACD向上",
                 "RSI背離",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 7.572,
-            "change_24h": 5.46,
-            "volume_24h": 24261434,
-            "backtest_avg": 1.41
+            "current_price": 7.632,
+            "change_24h": 5.71,
+            "volume_24h": 24242938,
+            "backtest_avg": 0.75
         },
         {
             "code": "ZETA",
             "symbol": "ZETAUSDT",
             "score": 3,
-            "score_1h": 6,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "KD低檔",
-                "MACD翻正",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 0.03172,
-            "change_24h": -43.96,
-            "volume_24h": 16489504,
+            "current_price": 0.03147,
+            "change_24h": -44.59,
+            "volume_24h": 16342460,
             "backtest_avg": 8.72
         }
     ]
