@@ -1,61 +1,8 @@
 {
-    "updated_at": "2026-12-10 04:50:51",
-    "total_count": 6,
+    "updated_at": "2026-12-10 05:01:02",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "ZETA",
-            "symbol": "ZETAUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 0.0329,
-            "change_24h": -52.88,
-            "volume_24h": 18649380,
-            "backtest_avg": 8.72
-        },
-        {
-            "code": "1000PEPE",
-            "symbol": "1000PEPEUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "RSI超賣",
-                "KD金叉"
-            ],
-            "current_price": 0.003606,
-            "change_24h": -2.96,
-            "volume_24h": 12564113,
-            "backtest_avg": -0.95
-        },
-        {
-            "code": "NATGAS",
-            "symbol": "NATGASUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 3.366,
-            "change_24h": -0.56,
-            "volume_24h": 10555218,
-            "backtest_avg": -0.0
-        },
         {
             "code": "KORU",
             "symbol": "KORUUSDT",
@@ -65,48 +12,32 @@
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI背離",
                 "MACD向上",
+                "RSI背離",
                 "RSI超賣"
             ],
-            "current_price": 7.724,
-            "change_24h": 5.23,
-            "volume_24h": 24235160,
+            "current_price": 7.66,
+            "change_24h": 4.93,
+            "volume_24h": 24221600,
             "backtest_avg": 1.41
         },
         {
-            "code": "DOGE",
-            "symbol": "DOGEUSDT",
+            "code": "ZETA",
+            "symbol": "ZETAUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
+            "score_1h": 6,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
                 "MACD向上",
-                "KD金叉"
+                "MACD翻正",
+                "RSI超賣"
             ],
-            "current_price": 0.04881,
-            "change_24h": 0.95,
-            "volume_24h": 20981562,
-            "backtest_avg": 0.33
-        },
-        {
-            "code": "ADA",
-            "symbol": "ADAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 0.1302,
-            "change_24h": 2.36,
-            "volume_24h": 6344704,
-            "backtest_avg": 0.51
+            "current_price": 0.03289,
+            "change_24h": -50.96,
+            "volume_24h": 18185231,
+            "backtest_avg": 8.72
         }
     ]
 }
