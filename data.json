@@ -1,41 +1,127 @@
 {
-    "updated_at": "2026-12-10 19:50:50",
-    "total_count": 2,
+    "updated_at": "2026-12-10 20:01:08",
+    "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
+            "score": 4,
+            "score_1h": 7,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 2.69,
+            "change_24h": -3.27,
+            "volume_24h": 14105409,
+            "backtest_avg": 0.2
+        },
+        {
+            "code": "SAMSUNG",
+            "symbol": "SAMSUNGUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 137.28,
+            "change_24h": -3.88,
+            "volume_24h": 6042855,
+            "backtest_avg": 0.22
+        },
+        {
             "code": "EDEN",
             "symbol": "EDENUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.12301,
+            "change_24h": 12.04,
+            "volume_24h": 21618929,
+            "backtest_avg": -9.57
+        },
+        {
+            "code": "MUU",
+            "symbol": "MUUUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 12.69,
+            "change_24h": -5.09,
+            "volume_24h": 17372063,
+            "backtest_avg": 2.31
+        },
+        {
+            "code": "UMA",
+            "symbol": "UMAUSDT",
             "score": 3,
             "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI背離",
                 "MACD向上",
-                "RSI背離"
+                "KD金叉"
             ],
-            "current_price": 0.1227,
-            "change_24h": 12.14,
-            "volume_24h": 21686252,
-            "backtest_avg": -9.57
+            "current_price": 0.2578,
+            "change_24h": 34.83,
+            "volume_24h": 12808037,
+            "backtest_avg": -0.45
         },
         {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
+            "code": "SNXX",
+            "symbol": "SNXXUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 0.09758,
-            "change_24h": -0.65,
-            "volume_24h": 9781080,
-            "backtest_avg": 1.31
+            "current_price": 15.24,
+            "change_24h": -12.11,
+            "volume_24h": 11380989,
+            "backtest_avg": -9.47
+        },
+        {
+            "code": "SUI",
+            "symbol": "SUIUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 0.5869,
+            "change_24h": -0.98,
+            "volume_24h": 7766851,
+            "backtest_avg": -0.71
         }
     ]
 }
