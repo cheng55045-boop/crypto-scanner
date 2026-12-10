@@ -1,6 +1,24 @@
 {
-    "updated_at": "2026-12-10 13:01:13",
-    "total_count": 0,
+    "updated_at": "2026-12-10 13:10:55",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "ZETA",
+            "symbol": "ZETAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.03453,
+            "change_24h": 5.66,
+            "volume_24h": 7966703,
+            "backtest_avg": 11.21
+        }
+    ]
 }
