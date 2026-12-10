@@ -1,24 +1,24 @@
 {
-    "updated_at": "2026-12-10 17:50:50",
+    "updated_at": "2026-12-10 18:01:10",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "NEAR",
-            "symbol": "NEARUSDT",
+            "code": "EDEN",
+            "symbol": "EDENUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "MACD翻正"
+                "KD金叉",
+                "KD低檔"
             ],
-            "current_price": 2.694,
-            "change_24h": -4.67,
-            "volume_24h": 17362290,
-            "backtest_avg": 0.2
+            "current_price": 0.1244,
+            "change_24h": 13.76,
+            "volume_24h": 21952689,
+            "backtest_avg": -11.02
         },
         {
             "code": "ALLO",
@@ -28,12 +28,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 0.131,
-            "change_24h": -27.09,
-            "volume_24h": 6854284,
+            "current_price": 0.1296,
+            "change_24h": -28.55,
+            "volume_24h": 6729710,
             "backtest_avg": -3.86
         }
     ]
