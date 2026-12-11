@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-11 10:30:56",
-    "total_count": 2,
+    "updated_at": "2026-12-11 10:40:52",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,31 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI背離",
-                "KD低檔",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 0.09484,
-            "change_24h": -4.08,
-            "volume_24h": 10446452,
+            "current_price": 0.09513,
+            "change_24h": -3.58,
+            "volume_24h": 10365608,
             "backtest_avg": 2.59
+        },
+        {
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.003622,
+            "change_24h": 0.82,
+            "volume_24h": 10251118,
+            "backtest_avg": -0.49
         },
         {
             "code": "CRCL",
@@ -28,14 +45,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "MACD向上",
                 "RSI背離",
-                "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 45.49,
-            "change_24h": -4.05,
-            "volume_24h": 7445281,
+            "current_price": 45.45,
+            "change_24h": -4.15,
+            "volume_24h": 7422002,
             "backtest_avg": -0.36
         }
     ]
