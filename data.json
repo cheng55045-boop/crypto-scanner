@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-11 19:20:50",
-    "total_count": 7,
+    "updated_at": "2026-12-11 19:31:04",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -14,9 +14,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 2.536,
-            "change_24h": -5.86,
-            "volume_24h": 13807610,
+            "current_price": 2.541,
+            "change_24h": -5.99,
+            "volume_24h": 13969378,
             "backtest_avg": 1.87
         },
         {
@@ -27,12 +27,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "MACD向上"
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 695.82,
-            "change_24h": -8.63,
-            "volume_24h": 72284376,
+            "current_price": 697.45,
+            "change_24h": -8.9,
+            "volume_24h": 72140448,
             "backtest_avg": 1.1
         },
         {
@@ -44,12 +44,12 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "KD金叉"
+                "KD金叉",
+                "KD低檔"
             ],
-            "current_price": 6.676,
-            "change_24h": -2.57,
-            "volume_24h": 22485333,
+            "current_price": 6.686,
+            "change_24h": -3.26,
+            "volume_24h": 22451901,
             "backtest_avg": 0.93
         },
         {
@@ -63,43 +63,10 @@
                 "RSI背離",
                 "KD低檔"
             ],
-            "current_price": 0.09169,
-            "change_24h": -24.77,
-            "volume_24h": 10097013,
+            "current_price": 0.09122,
+            "change_24h": -25.63,
+            "volume_24h": 10079275,
             "backtest_avg": -2.0
-        },
-        {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.09504,
-            "change_24h": -2.13,
-            "volume_24h": 8983524,
-            "backtest_avg": 2.65
-        },
-        {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 0.10098,
-            "change_24h": 3.31,
-            "volume_24h": 6190322,
-            "backtest_avg": -1.11
         },
         {
             "code": "CRCL",
@@ -109,13 +76,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
                 "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "MACD翻正"
             ],
-            "current_price": 44.74,
-            "change_24h": -2.31,
-            "volume_24h": 6161892,
+            "current_price": 44.64,
+            "change_24h": -2.66,
+            "volume_24h": 6162639,
             "backtest_avg": -1.04
         }
     ]
