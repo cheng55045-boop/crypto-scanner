@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-11 08:31:00",
+    "updated_at": "2026-12-11 08:41:00",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -12,13 +12,13 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.003623,
-            "change_24h": 0.53,
-            "volume_24h": 10167120,
+            "current_price": 0.003619,
+            "change_24h": 0.64,
+            "volume_24h": 10200668,
             "backtest_avg": -0.49
         },
         {
@@ -30,12 +30,12 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.11607,
-            "change_24h": -18.8,
-            "volume_24h": 17043643,
+            "current_price": 0.10707,
+            "change_24h": -26.88,
+            "volume_24h": 16508184,
             "backtest_avg": -12.23
         },
         {
@@ -47,12 +47,12 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "MACD向上",
-                "KD低檔"
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 0.09324,
-            "change_24h": -6.68,
-            "volume_24h": 10788814,
+            "current_price": 0.09423,
+            "change_24h": -5.66,
+            "volume_24h": 11090131,
             "backtest_avg": 2.59
         },
         {
@@ -67,9 +67,9 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 88.11,
-            "change_24h": -5.27,
-            "volume_24h": 7662045,
+            "current_price": 88.18,
+            "change_24h": -4.86,
+            "volume_24h": 7697299,
             "backtest_avg": -2.79
         }
     ]
