@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-11 09:33:52",
+    "updated_at": "2026-12-11 09:40:55",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -15,9 +15,9 @@
                 "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 2.584,
-            "change_24h": -6.27,
-            "volume_24h": 13300636,
+            "current_price": 2.587,
+            "change_24h": -6.17,
+            "volume_24h": 13270656,
             "backtest_avg": 1.64
         },
         {
@@ -28,13 +28,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 0.09359,
-            "change_24h": -4.59,
-            "volume_24h": 10924222,
+            "current_price": 0.09348,
+            "change_24h": -5.17,
+            "volume_24h": 10744700,
             "backtest_avg": 2.59
         },
         {
@@ -45,13 +45,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 88.18,
-            "change_24h": -3.9,
-            "volume_24h": 7421093,
+            "current_price": 88.17,
+            "change_24h": -4.04,
+            "volume_24h": 7336104,
             "backtest_avg": -1.97
         },
         {
@@ -62,14 +62,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
+                "KD金叉",
                 "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 44.99,
-            "change_24h": -4.5,
-            "volume_24h": 7311674,
+            "current_price": 45.04,
+            "change_24h": -4.62,
+            "volume_24h": 7307189,
             "backtest_avg": -0.15
         }
     ]
