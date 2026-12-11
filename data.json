@@ -1,8 +1,73 @@
 {
-    "updated_at": "2026-12-11 18:50:52",
-    "total_count": 1,
+    "updated_at": "2026-12-11 19:01:13",
+    "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 2.557,
+            "change_24h": -4.77,
+            "volume_24h": 13778037,
+            "backtest_avg": 1.87
+        },
+        {
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 701.08,
+            "change_24h": -7.08,
+            "volume_24h": 72287021,
+            "backtest_avg": 1.1
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 6.74,
+            "change_24h": -1.99,
+            "volume_24h": 22549678,
+            "backtest_avg": 0.93
+        },
+        {
+            "code": "EDEN",
+            "symbol": "EDENUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 0.09185,
+            "change_24h": -24.64,
+            "volume_24h": 10042988,
+            "backtest_avg": -2.0
+        },
         {
             "code": "ENA",
             "symbol": "ENAUSDT",
@@ -11,14 +76,47 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.09546,
-            "change_24h": -1.99,
-            "volume_24h": 9265061,
+            "current_price": 0.09564,
+            "change_24h": -1.48,
+            "volume_24h": 9247527,
             "backtest_avg": 2.65
+        },
+        {
+            "code": "ALGO",
+            "symbol": "ALGOUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.1008,
+            "change_24h": 3.26,
+            "volume_24h": 6325127,
+            "backtest_avg": -1.11
+        },
+        {
+            "code": "CRCL",
+            "symbol": "CRCLUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 45.04,
+            "change_24h": -2.09,
+            "volume_24h": 6205237,
+            "backtest_avg": -1.04
         }
     ]
 }
