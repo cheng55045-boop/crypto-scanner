@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-11 15:10:49",
-    "total_count": 2,
+    "updated_at": "2026-12-11 15:20:53",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,31 +11,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.08755,
-            "change_24h": -27.36,
-            "volume_24h": 10734158,
+            "current_price": 0.08924,
+            "change_24h": -28.26,
+            "volume_24h": 10667252,
             "backtest_avg": -4.51
-        },
-        {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 0.09502,
-            "change_24h": -3.99,
-            "volume_24h": 10344439,
-            "backtest_avg": 2.65
         }
     ]
 }
