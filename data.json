@@ -1,59 +1,42 @@
 {
-    "updated_at": "2026-12-11 10:50:50",
-    "total_count": 3,
+    "updated_at": "2026-12-11 11:01:12",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ENA",
             "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 6,
+            "score": 4,
+            "score_1h": 7,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
+                "RSI超賣",
                 "KD低檔",
-                "MACD向上",
-                "RSI背離"
+                "MACD向上"
             ],
-            "current_price": 0.0959,
-            "change_24h": -2.71,
-            "volume_24h": 10438186,
+            "current_price": 0.09561,
+            "change_24h": -3.39,
+            "volume_24h": 10450659,
             "backtest_avg": 2.59
         },
         {
-            "code": "1000PEPE",
-            "symbol": "1000PEPEUSDT",
+            "code": "SHELL",
+            "symbol": "SHELLUSDT",
             "score": 3,
             "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 0.003615,
-            "change_24h": 0.94,
-            "volume_24h": 10248903,
-            "backtest_avg": -0.49
-        },
-        {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
+                "RSI超賣",
                 "KD金叉",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 45.67,
-            "change_24h": -3.57,
-            "volume_24h": 7433813,
-            "backtest_avg": -0.36
+            "current_price": 0.0291,
+            "change_24h": 9.48,
+            "volume_24h": 9143674,
+            "backtest_avg": -0.67
         }
     ]
 }
