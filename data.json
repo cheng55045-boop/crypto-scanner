@@ -1,26 +1,8 @@
 {
-    "updated_at": "2026-12-12 18:50:49",
-    "total_count": 2,
+    "updated_at": "2026-12-12 19:01:10",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD金叉",
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 4.4549,
-            "change_24h": 6.98,
-            "volume_24h": 29884273,
-            "backtest_avg": -3.28
-        },
         {
             "code": "KITE",
             "symbol": "KITEUSDT",
@@ -29,15 +11,15 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD金叉",
+                "MACD向上",
                 "KD低檔",
-                "MACD向上"
+                "KD金叉",
+                "RSI超賣"
             ],
-            "current_price": 0.07702,
-            "change_24h": -17.32,
-            "volume_24h": 6560068,
-            "backtest_avg": 0.92
+            "current_price": 0.07685,
+            "change_24h": -17.08,
+            "volume_24h": 6562544,
+            "backtest_avg": 1.87
         }
     ]
 }
