@@ -1,8 +1,26 @@
 {
-    "updated_at": "2026-12-12 00:50:49",
-    "total_count": 1,
+    "updated_at": "2026-12-12 01:01:12",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "WOO",
+            "symbol": "WOOUSDT",
+            "score": 4,
+            "score_1h": 7,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.01244,
+            "change_24h": -7.92,
+            "volume_24h": 7358169,
+            "backtest_avg": -6.75
+        },
         {
             "code": "FIGHT",
             "symbol": "FIGHTUSDT",
@@ -11,15 +29,33 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "RSI超賣",
                 "KD低檔",
-                "MACD向上"
+                "RSI超賣",
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.031571,
-            "change_24h": -1.07,
-            "volume_24h": 5760632,
+            "current_price": 0.031556,
+            "change_24h": -1.2,
+            "volume_24h": 5753841,
             "backtest_avg": -6.45
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI背離",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 121.36,
+            "change_24h": 6.07,
+            "volume_24h": 32719662,
+            "backtest_avg": -0.25
         }
     ]
 }
