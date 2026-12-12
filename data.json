@@ -1,73 +1,74 @@
 {
-    "updated_at": "2026-12-12 06:50:58",
+    "updated_at": "2026-12-12 07:01:07",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "KITE",
-            "symbol": "KITEUSDT",
-            "score": 4,
-            "score_1h": 8,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "KD金叉",
-                "KD低檔"
-            ],
-            "current_price": 0.07174,
-            "change_24h": -38.91,
-            "volume_24h": 6364610,
-            "backtest_avg": -1.96
-        },
-        {
             "code": "ZEC",
             "symbol": "ZECUSDT",
             "score": 3,
-            "score_1h": 3,
+            "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "MACD翻正",
                 "MACD向上"
             ],
-            "current_price": 745.44,
-            "change_24h": 1.71,
-            "volume_24h": 68162141,
+            "current_price": 747.25,
+            "change_24h": 2.14,
+            "volume_24h": 68218675,
             "backtest_avg": 1.43
         },
         {
             "code": "HYPE",
             "symbol": "HYPEUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 60.05,
-            "change_24h": 1.58,
-            "volume_24h": 23356913,
+            "current_price": 60.182,
+            "change_24h": 1.85,
+            "volume_24h": 23361372,
             "backtest_avg": 0.74
         },
         {
             "code": "MSTR",
             "symbol": "MSTRUSDT",
             "score": 3,
-            "score_1h": 6,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 62.37,
-            "change_24h": -2.35,
-            "volume_24h": 10831048,
+            "current_price": 62.39,
+            "change_24h": -2.15,
+            "volume_24h": 10819109,
             "backtest_avg": 0.57
+        },
+        {
+            "code": "KITE",
+            "symbol": "KITEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.07442,
+            "change_24h": -36.78,
+            "volume_24h": 6735754,
+            "backtest_avg": -1.96
         }
     ]
 }
