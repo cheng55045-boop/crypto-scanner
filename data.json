@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-12 04:10:53",
-    "total_count": 3,
+    "updated_at": "2026-12-12 04:20:55",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,13 +11,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
+                "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 0.08385,
-            "change_24h": -15.05,
-            "volume_24h": 8348685,
+            "current_price": 0.085,
+            "change_24h": -18.18,
+            "volume_24h": 8358459,
             "backtest_avg": -5.04
         },
         {
@@ -28,31 +28,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.030714,
-            "change_24h": -1.73,
-            "volume_24h": 5574180,
-            "backtest_avg": -4.17
-        },
-        {
-            "code": "WOO",
-            "symbol": "WOOUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
                 "RSI超賣",
-                "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 0.01216,
-            "change_24h": -19.36,
-            "volume_24h": 5396376,
-            "backtest_avg": -7.2
+            "current_price": 0.030662,
+            "change_24h": -3.16,
+            "volume_24h": 5558601,
+            "backtest_avg": -4.17
         }
     ]
 }
