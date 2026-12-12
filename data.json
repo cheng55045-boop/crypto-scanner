@@ -1,24 +1,58 @@
 {
-    "updated_at": "2026-12-12 20:50:47",
-    "total_count": 1,
+    "updated_at": "2026-12-12 21:01:07",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
-            "score": 4,
-            "score_1h": 4,
+            "score": 5,
+            "score_1h": 6,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "MACD向上",
-                "RSI超賣",
-                "RSI背離"
+                "KD金叉",
+                "RSI超賣"
             ],
-            "current_price": 4.4887,
-            "change_24h": 0.06,
-            "volume_24h": 29394552,
+            "current_price": 4.3832,
+            "change_24h": -2.71,
+            "volume_24h": 29215944,
             "backtest_avg": -3.28
+        },
+        {
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 725.26,
+            "change_24h": 3.12,
+            "volume_24h": 45721293,
+            "backtest_avg": 1.08
+        },
+        {
+            "code": "KITE",
+            "symbol": "KITEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 0.07468,
+            "change_24h": -19.0,
+            "volume_24h": 6649773,
+            "backtest_avg": 1.87
         }
     ]
 }
