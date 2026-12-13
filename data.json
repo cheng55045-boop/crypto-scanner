@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-13 17:50:51",
-    "total_count": 4,
+    "updated_at": "2026-12-13 18:01:08",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "RSI背離",
                 "MACD向上",
-                "RSI超賣",
-                "RSI背離"
+                "MACD翻正",
+                "RSI超賣"
             ],
-            "current_price": 0.11978,
-            "change_24h": 3.93,
-            "volume_24h": 14804723,
+            "current_price": 0.12109,
+            "change_24h": 4.83,
+            "volume_24h": 14828221,
             "backtest_avg": -15.07
         },
         {
@@ -29,51 +29,34 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "MACD向上",
                 "RSI超賣",
+                "MACD向上",
+                "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 4.3116,
-            "change_24h": -2.22,
-            "volume_24h": 13926365,
+            "current_price": 4.3365,
+            "change_24h": -2.37,
+            "volume_24h": 13916043,
             "backtest_avg": -2.47
         },
         {
             "code": "PIEVERSE",
             "symbol": "PIEVERSEUSDT",
-            "score": 4,
-            "score_1h": 2,
+            "score": 3,
+            "score_1h": 0,
             "score_4h": 8,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "MACD向上",
-                "RSI背離",
                 "RSI超賣",
-                "MACD翻正",
-                "KD低檔",
-                "KD金叉"
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 4.989,
-            "change_24h": 14.24,
-            "volume_24h": 4221578,
+            "current_price": 5.0078,
+            "change_24h": 14.67,
+            "volume_24h": 4242885,
             "backtest_avg": -1.43
-        },
-        {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 0.625,
-            "change_24h": -8.92,
-            "volume_24h": 15462589,
-            "backtest_avg": -8.38
         }
     ]
 }
