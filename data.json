@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-13 16:20:50",
+    "updated_at": "2026-12-13 16:31:00",
     "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,14 +11,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "KD低檔",
                 "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "KD金叉",
+                "KD低檔"
             ],
-            "current_price": 4.3845,
-            "change_24h": 1.41,
-            "volume_24h": 14519559,
+            "current_price": 4.3767,
+            "change_24h": 0.88,
+            "volume_24h": 14478252,
             "backtest_avg": -2.47
         },
         {
@@ -29,15 +29,34 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "MACD向上",
                 "RSI超賣",
-                "MACD翻正"
+                "MACD翻正",
+                "RSI背離"
             ],
-            "current_price": 0.11458,
-            "change_24h": -0.22,
-            "volume_24h": 14309257,
+            "current_price": 0.11591,
+            "change_24h": 1.38,
+            "volume_24h": 14331051,
             "backtest_avg": -13.45
+        },
+        {
+            "code": "PIEVERSE",
+            "symbol": "PIEVERSEUSDT",
+            "score": 4,
+            "score_1h": 2,
+            "score_4h": 9,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "KD金叉",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 4.7792,
+            "change_24h": 9.76,
+            "volume_24h": 4248225,
+            "backtest_avg": -1.54
         },
         {
             "code": "EVAA",
@@ -47,12 +66,12 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 0.6087,
-            "change_24h": -12.39,
-            "volume_24h": 15607173,
+            "current_price": 0.6064,
+            "change_24h": -12.24,
+            "volume_24h": 15544932,
             "backtest_avg": -8.38
         },
         {
@@ -63,13 +82,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "KD金叉",
-                "KD低檔",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 39.79,
-            "change_24h": 1.17,
-            "volume_24h": 6554089,
+            "current_price": 39.67,
+            "change_24h": 0.33,
+            "volume_24h": 6502031,
             "backtest_avg": -0.73
         },
         {
@@ -81,33 +100,14 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI背離",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.03796,
-            "change_24h": -0.37,
-            "volume_24h": 5190580,
-            "backtest_avg": 0.29
-        },
-        {
-            "code": "PIEVERSE",
-            "symbol": "PIEVERSEUSDT",
-            "score": 3,
-            "score_1h": 1,
-            "score_4h": 8,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "KD金叉",
                 "RSI超賣",
-                "RSI背離",
-                "MACD向上"
+                "KD低檔",
+                "RSI背離"
             ],
-            "current_price": 4.7842,
-            "change_24h": 14.67,
-            "volume_24h": 4290134,
-            "backtest_avg": -1.54
+            "current_price": 0.03762,
+            "change_24h": -0.9,
+            "volume_24h": 5216955,
+            "backtest_avg": 0.29
         }
     ]
 }
