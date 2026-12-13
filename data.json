@@ -1,44 +1,28 @@
 {
-    "updated_at": "2026-12-13 14:50:50",
-    "total_count": 3,
+    "updated_at": "2026-12-13 15:01:05",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "POWER",
-            "symbol": "POWERUSDT",
+            "code": "ALGO",
+            "symbol": "ALGOUSDT",
             "score": 4,
-            "score_1h": 6,
+            "score_1h": 5,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "RSI超賣",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 0.11664,
-            "change_24h": 7.15,
-            "volume_24h": 14194125,
-            "backtest_avg": -12.33
+            "current_price": 0.09245,
+            "change_24h": -4.81,
+            "volume_24h": 3113733,
+            "backtest_avg": -1.34
         },
         {
-            "code": "STRK",
-            "symbol": "STRKUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.03796,
-            "change_24h": -0.6,
-            "volume_24h": 5441137,
-            "backtest_avg": 0.29
-        },
-        {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
+            "code": "POWER",
+            "symbol": "POWERUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 3,
@@ -47,10 +31,10 @@
                 "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 0.09229,
-            "change_24h": -5.16,
-            "volume_24h": 3119260,
-            "backtest_avg": -1.34
+            "current_price": 0.11786,
+            "change_24h": 7.79,
+            "volume_24h": 14247591,
+            "backtest_avg": -13.45
         }
     ]
 }
