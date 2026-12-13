@@ -1,23 +1,23 @@
 {
-    "updated_at": "2026-12-13 14:01:08",
+    "updated_at": "2026-12-13 14:10:48",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "POWER",
             "symbol": "POWERUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
+            "score": 4,
+            "score_1h": 6,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "MACD向上",
                 "RSI超賣",
-                "MACD向上"
+                "RSI背離"
             ],
-            "current_price": 0.12489,
-            "change_24h": 13.79,
-            "volume_24h": 13798995,
+            "current_price": 0.12211,
+            "change_24h": 9.73,
+            "volume_24h": 13846819,
             "backtest_avg": -12.33
         },
         {
@@ -28,12 +28,12 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣"
             ],
-            "current_price": 0.03891,
-            "change_24h": 1.12,
-            "volume_24h": 5324747,
+            "current_price": 0.03892,
+            "change_24h": 1.17,
+            "volume_24h": 5360708,
             "backtest_avg": 0.29
         }
     ]
