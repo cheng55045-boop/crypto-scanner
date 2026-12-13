@@ -1,125 +1,40 @@
 {
-    "updated_at": "2026-12-13 07:50:50",
-    "total_count": 7,
+    "updated_at": "2026-12-13 08:01:00",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
+            "code": "RIVER",
+            "symbol": "RIVERUSDT",
             "score": 3,
-            "score_1h": 2,
-            "score_4h": 5,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 4.1111,
-            "change_24h": 20.86,
-            "volume_24h": 17922988,
-            "backtest_avg": -6.66
-        },
-        {
-            "code": "HYPE",
-            "symbol": "HYPEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
                 "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 62.054,
-            "change_24h": 3.05,
-            "volume_24h": 13937443,
-            "backtest_avg": 0.68
+            "current_price": 1.0776,
+            "change_24h": 2.3,
+            "volume_24h": 21916868,
+            "backtest_avg": 0.12
         },
         {
-            "code": "DOGE",
-            "symbol": "DOGEUSDT",
+            "code": "STRK",
+            "symbol": "STRKUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
+            "score_1h": 2,
+            "score_4h": 6,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "KD金叉",
+                "RSI超賣",
+                "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 0.04895,
-            "change_24h": 2.79,
-            "volume_24h": 8063039,
-            "backtest_avg": -0.22
-        },
-        {
-            "code": "LINK",
-            "symbol": "LINKUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 7.262,
-            "change_24h": 0.04,
-            "volume_24h": 4845895,
-            "backtest_avg": -0.31
-        },
-        {
-            "code": "AAVE",
-            "symbol": "AAVEUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 91.1,
-            "change_24h": 4.95,
-            "volume_24h": 4555385,
-            "backtest_avg": -0.33
-        },
-        {
-            "code": "PIEVERSE",
-            "symbol": "PIEVERSEUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 4.6074,
-            "change_24h": -3.03,
-            "volume_24h": 3952219,
-            "backtest_avg": -0.95
-        },
-        {
-            "code": "FIGHT",
-            "symbol": "FIGHTUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "RSI背離"
-            ],
-            "current_price": 0.034564,
-            "change_24h": 9.97,
-            "volume_24h": 3676586,
-            "backtest_avg": -2.35
+            "current_price": 0.03834,
+            "change_24h": -2.96,
+            "volume_24h": 5651059,
+            "backtest_avg": 0.56
         }
     ]
 }
