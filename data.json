@@ -1,57 +1,58 @@
 {
-    "updated_at": "2026-12-13 11:50:53",
+    "updated_at": "2026-12-13 12:01:06",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "STRK",
-            "symbol": "STRKUSDT",
+            "code": "FIGHT",
+            "symbol": "FIGHTUSDT",
             "score": 4,
-            "score_1h": 3,
-            "score_4h": 6,
+            "score_1h": 8,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
-                "RSI背離"
+                "MACD向上",
+                "KD金叉",
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 0.03785,
-            "change_24h": 0.5,
-            "volume_24h": 5378882,
-            "backtest_avg": 0.29
+            "current_price": 0.034311,
+            "change_24h": 21.7,
+            "volume_24h": 4398289,
+            "backtest_avg": -2.61
         },
         {
             "code": "POWER",
             "symbol": "POWERUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 0.12618,
-            "change_24h": 3.31,
-            "volume_24h": 14531345,
-            "backtest_avg": -12.33
-        },
-        {
-            "code": "PIEVERSE",
-            "symbol": "PIEVERSEUSDT",
-            "score": 3,
-            "score_1h": 3,
+            "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD翻正",
                 "MACD向上"
             ],
-            "current_price": 4.618,
-            "change_24h": 3.46,
-            "volume_24h": 3777233,
-            "backtest_avg": -2.49
+            "current_price": 0.12654,
+            "change_24h": 6.59,
+            "volume_24h": 14410736,
+            "backtest_avg": -12.33
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 0.03794,
+            "change_24h": 0.66,
+            "volume_24h": 5370903,
+            "backtest_avg": 0.29
         }
     ]
 }
