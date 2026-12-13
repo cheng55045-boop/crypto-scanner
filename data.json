@@ -1,24 +1,25 @@
 {
-    "updated_at": "2026-12-13 04:50:50",
-    "total_count": 3,
+    "updated_at": "2026-12-13 05:01:05",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
-            "score": 5,
-            "score_1h": 5,
+            "score": 4,
+            "score_1h": 4,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 4.3835,
-            "change_24h": 39.64,
-            "volume_24h": 21571490,
-            "backtest_avg": -2.16
+            "current_price": 4.3148,
+            "change_24h": 42.42,
+            "volume_24h": 21333339,
+            "backtest_avg": -6.66
         },
         {
             "code": "EDEN",
@@ -32,26 +33,10 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.07514,
-            "change_24h": -24.66,
-            "volume_24h": 11214295,
-            "backtest_avg": 3.01
-        },
-        {
-            "code": "PIEVERSE",
-            "symbol": "PIEVERSEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 4.6584,
-            "change_24h": -1.07,
-            "volume_24h": 4138783,
-            "backtest_avg": -1.0
+            "current_price": 0.08083,
+            "change_24h": -21.87,
+            "volume_24h": 11111281,
+            "backtest_avg": 1.06
         }
     ]
 }
