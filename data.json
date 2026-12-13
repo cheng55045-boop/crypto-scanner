@@ -1,8 +1,24 @@
 {
-    "updated_at": "2026-12-13 13:20:46",
+    "updated_at": "2026-12-13 13:31:02",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "POWER",
+            "symbol": "POWERUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.12496,
+            "change_24h": 9.77,
+            "volume_24h": 13901835,
+            "backtest_avg": -12.33
+        },
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
@@ -11,30 +27,14 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI背離",
-                "KD低檔",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 4.2629,
-            "change_24h": -3.16,
-            "volume_24h": 14706863,
+            "current_price": 4.2849,
+            "change_24h": -2.22,
+            "volume_24h": 14673785,
             "backtest_avg": -2.47
-        },
-        {
-            "code": "POWER",
-            "symbol": "POWERUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上"
-            ],
-            "current_price": 0.12658,
-            "change_24h": 11.85,
-            "volume_24h": 13892630,
-            "backtest_avg": -12.33
         },
         {
             "code": "STRK",
@@ -47,9 +47,9 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.03825,
-            "change_24h": 0.76,
-            "volume_24h": 5329214,
+            "current_price": 0.03832,
+            "change_24h": 0.92,
+            "volume_24h": 5321983,
             "backtest_avg": 0.29
         }
     ]
