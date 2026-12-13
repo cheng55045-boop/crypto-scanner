@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-13 06:10:52",
+    "updated_at": "2026-12-13 06:20:48",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,14 +11,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
+                "RSI超賣",
                 "KD金叉"
             ],
-            "current_price": 4.2106,
-            "change_24h": 24.88,
-            "volume_24h": 19282346,
+            "current_price": 4.2058,
+            "change_24h": 24.14,
+            "volume_24h": 19052055,
             "backtest_avg": -6.66
         },
         {
@@ -29,31 +29,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.09118,
-            "change_24h": -23.24,
-            "volume_24h": 10235846,
+            "current_price": 0.09334,
+            "change_24h": -16.91,
+            "volume_24h": 10117940,
             "backtest_avg": 1.06
-        },
-        {
-            "code": "KITE",
-            "symbol": "KITEUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.07352,
-            "change_24h": -0.57,
-            "volume_24h": 3505905,
-            "backtest_avg": 3.53
         },
         {
             "code": "FIGHT",
@@ -63,15 +46,32 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "RSI背離",
                 "MACD向上",
+                "RSI背離",
+                "RSI超賣",
                 "KD金叉"
             ],
-            "current_price": 0.034236,
-            "change_24h": 13.64,
-            "volume_24h": 3485852,
+            "current_price": 0.034611,
+            "change_24h": 13.76,
+            "volume_24h": 3481680,
             "backtest_avg": -2.35
+        },
+        {
+            "code": "KITE",
+            "symbol": "KITEUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 0.07384,
+            "change_24h": 0.41,
+            "volume_24h": 3426979,
+            "backtest_avg": 3.53
         }
     ]
 }
