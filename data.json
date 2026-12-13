@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-13 11:30:58",
-    "total_count": 2,
+    "updated_at": "2026-12-13 11:40:48",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -15,10 +15,26 @@
                 "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 0.03772,
-            "change_24h": -0.21,
-            "volume_24h": 5532564,
+            "current_price": 0.03794,
+            "change_24h": 1.77,
+            "volume_24h": 5414372,
             "backtest_avg": 0.29
+        },
+        {
+            "code": "POWER",
+            "symbol": "POWERUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 0.12819,
+            "change_24h": 5.95,
+            "volume_24h": 14509345,
+            "backtest_avg": -12.33
         },
         {
             "code": "PIEVERSE",
@@ -32,9 +48,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 4.6434,
-            "change_24h": 3.41,
-            "volume_24h": 3779859,
+            "current_price": 4.6092,
+            "change_24h": 3.23,
+            "volume_24h": 3781841,
             "backtest_avg": -2.49
         }
     ]
