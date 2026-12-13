@@ -1,39 +1,23 @@
 {
-    "updated_at": "2026-12-13 13:50:53",
-    "total_count": 3,
+    "updated_at": "2026-12-13 14:01:08",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI背離"
-            ],
-            "current_price": 4.3044,
-            "change_24h": -3.44,
-            "volume_24h": 14403237,
-            "backtest_avg": -2.47
-        },
         {
             "code": "POWER",
             "symbol": "POWERUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離"
+                "RSI背離",
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.12466,
-            "change_24h": 12.29,
-            "volume_24h": 13820555,
+            "current_price": 0.12489,
+            "change_24h": 13.79,
+            "volume_24h": 13798995,
             "backtest_avg": -12.33
         },
         {
@@ -44,12 +28,12 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.0381,
-            "change_24h": -0.42,
-            "volume_24h": 5305711,
+            "current_price": 0.03891,
+            "change_24h": 1.12,
+            "volume_24h": 5324747,
             "backtest_avg": 0.29
         }
     ]
