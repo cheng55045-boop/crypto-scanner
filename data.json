@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-13 10:50:49",
+    "updated_at": "2026-12-13 11:01:08",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -12,13 +12,13 @@
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離"
             ],
-            "current_price": 0.03839,
-            "change_24h": 0.97,
-            "volume_24h": 5486242,
-            "backtest_avg": 0.56
+            "current_price": 0.03838,
+            "change_24h": 0.73,
+            "volume_24h": 5528774,
+            "backtest_avg": 0.29
         },
         {
             "code": "PIEVERSE",
@@ -28,12 +28,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "MACD翻正",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 4.6144,
-            "change_24h": 0.48,
-            "volume_24h": 3770464,
-            "backtest_avg": -0.95
+            "current_price": 4.6324,
+            "change_24h": 0.81,
+            "volume_24h": 3774967,
+            "backtest_avg": -2.49
         }
     ]
 }
