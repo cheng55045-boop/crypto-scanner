@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-13 06:58:32",
-    "total_count": 4,
+    "updated_at": "2026-12-13 07:01:10",
+    "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,67 +11,115 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣",
                 "KD金叉",
-                "KD低檔"
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 4.4121,
-            "change_24h": 45.51,
-            "volume_24h": 18253219,
+            "current_price": 4.3668,
+            "change_24h": 44.68,
+            "volume_24h": 18243508,
             "backtest_avg": -6.66
         },
         {
-            "code": "EDEN",
-            "symbol": "EDENUSDT",
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
+            "score_1h": 4,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 0.09868,
-            "change_24h": -13.39,
-            "volume_24h": 10188988,
-            "backtest_avg": 1.06
-        },
-        {
-            "code": "FIGHT",
-            "symbol": "FIGHTUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
                 "RSI背離",
-                "RSI超賣",
+                "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.034898,
-            "change_24h": 14.17,
-            "volume_24h": 3624416,
-            "backtest_avg": -2.35
+            "current_price": 61.779,
+            "change_24h": 2.76,
+            "volume_24h": 14076241,
+            "backtest_avg": 0.68
         },
         {
-            "code": "KITE",
-            "symbol": "KITEUSDT",
+            "code": "DOGE",
+            "symbol": "DOGEUSDT",
             "score": 3,
-            "score_1h": 6,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 0.04865,
+            "change_24h": 1.86,
+            "volume_24h": 8104653,
+            "backtest_avg": -0.22
+        },
+        {
+            "code": "LINK",
+            "symbol": "LINKUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 7.234,
+            "change_24h": -0.55,
+            "volume_24h": 4930857,
+            "backtest_avg": -0.31
+        },
+        {
+            "code": "AAVE",
+            "symbol": "AAVEUSDT",
+            "score": 3,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI背離",
-                "KD低檔"
+                "KD金叉"
             ],
-            "current_price": 0.07398,
-            "change_24h": 1.9,
-            "volume_24h": 3235003,
-            "backtest_avg": 3.53
+            "current_price": 91.72,
+            "change_24h": 5.46,
+            "volume_24h": 4496230,
+            "backtest_avg": -0.33
+        },
+        {
+            "code": "PIEVERSE",
+            "symbol": "PIEVERSEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 4.5974,
+            "change_24h": -5.22,
+            "volume_24h": 3989615,
+            "backtest_avg": -0.95
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 6.904,
+            "change_24h": 2.62,
+            "volume_24h": 3132226,
+            "backtest_avg": -0.05
         }
     ]
 }
