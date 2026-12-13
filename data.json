@@ -1,80 +1,77 @@
 {
-    "updated_at": "2026-12-13 19:50:50",
+    "updated_at": "2026-12-13 20:01:06",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "POWER",
-            "symbol": "POWERUSDT",
-            "score": 7,
-            "score_1h": 7,
-            "score_4h": 7,
-            "status": "蓄勢待發",
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
+            "score": 4,
+            "score_1h": 8,
+            "score_4h": 0,
+            "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "KD金叉",
-                "RSI背離",
                 "KD低檔",
+                "KD金叉",
                 "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD翻正"
             ],
-            "current_price": 0.11666,
-            "change_24h": 1.98,
-            "volume_24h": 14186489,
-            "backtest_avg": -15.07
+            "current_price": 0.6307,
+            "change_24h": -15.23,
+            "volume_24h": 14882248,
+            "backtest_avg": -8.38
         },
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
-            "score": 5,
-            "score_1h": 7,
+            "score": 4,
+            "score_1h": 6,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "RSI超賣",
-                "RSI背離",
-                "MACD向上",
-                "KD低檔"
+                "MACD翻正",
+                "MACD向上"
             ],
-            "current_price": 4.5249,
-            "change_24h": 0.41,
-            "volume_24h": 13466851,
-            "backtest_avg": -2.14
+            "current_price": 4.5154,
+            "change_24h": -0.1,
+            "volume_24h": 13482697,
+            "backtest_avg": -0.99
         },
         {
-            "code": "PIEVERSE",
-            "symbol": "PIEVERSEUSDT",
-            "score": 4,
-            "score_1h": 2,
-            "score_4h": 8,
+            "code": "POWER",
+            "symbol": "POWERUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "RSI背離",
                 "KD低檔",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 4.9292,
-            "change_24h": 13.76,
-            "volume_24h": 4436324,
-            "backtest_avg": -2.29
+            "current_price": 0.11632,
+            "change_24h": 3.24,
+            "volume_24h": 14129519,
+            "backtest_avg": -15.07
         },
         {
             "code": "LTC",
             "symbol": "LTCUSDT",
             "score": 3,
-            "score_1h": 5,
+            "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔"
+                "RSI背離",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 40.56,
-            "change_24h": 1.96,
-            "volume_24h": 6029129,
+            "current_price": 40.43,
+            "change_24h": 1.74,
+            "volume_24h": 6036956,
             "backtest_avg": -0.82
         }
     ]
