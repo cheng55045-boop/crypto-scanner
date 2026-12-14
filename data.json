@@ -1,25 +1,8 @@
 {
-    "updated_at": "2026-12-14 21:20:52",
+    "updated_at": "2026-12-14 21:31:05",
     "total_count": 8,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BNB",
-            "symbol": "BNBUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 439.78,
-            "change_24h": -2.48,
-            "volume_24h": 12988089,
-            "backtest_avg": -0.15
-        },
         {
             "code": "INIT",
             "symbol": "INITUSDT",
@@ -32,9 +15,9 @@
                 "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 0.16539,
-            "change_24h": -4.04,
-            "volume_24h": 10318708,
+            "current_price": 0.16461,
+            "change_24h": -4.1,
+            "volume_24h": 10210949,
             "backtest_avg": -5.09
         },
         {
@@ -45,12 +28,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 56.42,
-            "change_24h": -2.64,
-            "volume_24h": 151171481,
+            "current_price": 56.49,
+            "change_24h": -2.32,
+            "volume_24h": 151771973,
             "backtest_avg": -0.06
         },
         {
@@ -64,10 +47,26 @@
                 "KD金叉",
                 "RSI背離"
             ],
-            "current_price": 0.7566,
-            "change_24h": -4.46,
-            "volume_24h": 50292765,
+            "current_price": 0.757,
+            "change_24h": -4.18,
+            "volume_24h": 50365305,
             "backtest_avg": -0.38
+        },
+        {
+            "code": "BNB",
+            "symbol": "BNBUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI背離"
+            ],
+            "current_price": 440.57,
+            "change_24h": -2.29,
+            "volume_24h": 13046497,
+            "backtest_avg": -0.15
         },
         {
             "code": "DOGE",
@@ -77,12 +76,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.04647,
-            "change_24h": -3.45,
-            "volume_24h": 12246144,
+            "current_price": 0.04651,
+            "change_24h": -3.04,
+            "volume_24h": 12210106,
             "backtest_avg": -0.48
         },
         {
@@ -93,13 +92,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
+                "MACD向上",
                 "KD金叉",
-                "MACD向上"
+                "MACD翻正"
             ],
             "current_price": 59.34,
-            "change_24h": -5.24,
-            "volume_24h": 9749898,
+            "change_24h": -5.15,
+            "volume_24h": 9813292,
             "backtest_avg": 0.09
         },
         {
@@ -110,13 +109,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
+                "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 146.62,
-            "change_24h": -1.5,
-            "volume_24h": 8320962,
+            "current_price": 147.02,
+            "change_24h": -1.11,
+            "volume_24h": 8373690,
             "backtest_avg": -0.53
         },
         {
@@ -127,14 +126,14 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
+                "MACD向上",
                 "KD低檔",
                 "KD金叉"
             ],
-            "current_price": 0.003552,
-            "change_24h": -2.39,
-            "volume_24h": 8111011,
+            "current_price": 0.003556,
+            "change_24h": -1.99,
+            "volume_24h": 8113315,
             "backtest_avg": -0.78
         }
     ]
