@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-14 18:40:51",
+    "updated_at": "2026-12-14 18:50:53",
     "total_count": 9,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,13 +11,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "MACD向上",
-                "KD低檔",
-                "KD金叉"
+                "KD低檔"
             ],
-            "current_price": 0.17428,
-            "change_24h": -5.85,
-            "volume_24h": 12509398,
+            "current_price": 0.17011,
+            "change_24h": -3.17,
+            "volume_24h": 12339863,
             "backtest_avg": -5.09
         },
         {
@@ -30,13 +30,13 @@
             "indicators": [
                 "KD低檔",
                 "RSI背離",
-                "RSI超賣",
                 "KD金叉",
-                "MACD翻正"
+                "MACD翻正",
+                "RSI超賣"
             ],
-            "current_price": 14.34,
-            "change_24h": 0.84,
-            "volume_24h": 6842034,
+            "current_price": 14.41,
+            "change_24h": 1.62,
+            "volume_24h": 6849979,
             "backtest_avg": -0.91
         },
         {
@@ -50,9 +50,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 62.35,
-            "change_24h": 1.1,
-            "volume_24h": 35346625,
+            "current_price": 62.238,
+            "change_24h": 1.12,
+            "volume_24h": 35458170,
             "backtest_avg": -0.58
         },
         {
@@ -66,9 +66,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 7.128,
-            "change_24h": -1.49,
-            "volume_24h": 17398796,
+            "current_price": 7.11,
+            "change_24h": -1.82,
+            "volume_24h": 17767324,
             "backtest_avg": -0.29
         },
         {
@@ -82,9 +82,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 444.74,
-            "change_24h": -1.48,
-            "volume_24h": 12281994,
+            "current_price": 444.49,
+            "change_24h": -1.47,
+            "volume_24h": 12311954,
             "backtest_avg": -0.13
         },
         {
@@ -98,9 +98,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 0.003573,
-            "change_24h": -1.9,
-            "volume_24h": 7715321,
+            "current_price": 0.003576,
+            "change_24h": -1.74,
+            "volume_24h": 7727029,
             "backtest_avg": -0.84
         },
         {
@@ -114,9 +114,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 149.4,
-            "change_24h": 0.27,
-            "volume_24h": 7612099,
+            "current_price": 149.21,
+            "change_24h": 0.25,
+            "volume_24h": 7626280,
             "backtest_avg": -0.53
         },
         {
@@ -127,13 +127,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD金叉",
+                "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 128.29,
-            "change_24h": -1.25,
-            "volume_24h": 6286430,
+            "current_price": 128.67,
+            "change_24h": -0.9,
+            "volume_24h": 6307307,
             "backtest_avg": 0.07
         },
         {
@@ -144,14 +144,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
                 "RSI超賣",
-                "KD金叉"
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 0.9247,
-            "change_24h": 56.81,
-            "volume_24h": 5900135,
+            "current_price": 0.9267,
+            "change_24h": 57.68,
+            "volume_24h": 5959718,
             "backtest_avg": -2.64
         }
     ]
