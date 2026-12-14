@@ -1,31 +1,13 @@
 {
-    "updated_at": "2026-12-14 00:50:48",
-    "total_count": 5,
+    "updated_at": "2026-12-14 01:01:04",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "BTW",
-            "symbol": "BTWUSDT",
-            "score": 5,
-            "score_1h": 7,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 4.2657,
-            "change_24h": 1.85,
-            "volume_24h": 12831862,
-            "backtest_avg": -0.99
-        },
-        {
             "code": "PIEVERSE",
             "symbol": "PIEVERSEUSDT",
-            "score": 4,
-            "score_1h": 5,
+            "score": 5,
+            "score_1h": 6,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
@@ -34,43 +16,26 @@
                 "RSI背離",
                 "KD低檔"
             ],
-            "current_price": 4.9002,
-            "change_24h": -1.53,
-            "volume_24h": 3974376,
+            "current_price": 4.9058,
+            "change_24h": -1.08,
+            "volume_24h": 3886423,
             "backtest_avg": -2.79
-        },
-        {
-            "code": "AT",
-            "symbol": "ATUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "MACD翻正",
-                "RSI超賣"
-            ],
-            "current_price": 0.06241,
-            "change_24h": -58.43,
-            "volume_24h": 15008982,
-            "backtest_avg": -4.71
         },
         {
             "code": "EVAA",
             "symbol": "EVAAUSDT",
             "score": 3,
-            "score_1h": 5,
+            "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
+                "RSI背離",
                 "KD低檔"
             ],
-            "current_price": 0.5758,
-            "change_24h": -20.62,
-            "volume_24h": 14430358,
+            "current_price": 0.5755,
+            "change_24h": -19.63,
+            "volume_24h": 14424383,
             "backtest_avg": -6.97
         },
         {
@@ -82,13 +47,30 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "KD金叉",
+                "RSI超賣"
             ],
-            "current_price": 0.10808,
-            "change_24h": -2.34,
-            "volume_24h": 13790137,
+            "current_price": 0.10823,
+            "change_24h": -3.03,
+            "volume_24h": 13783340,
             "backtest_avg": -7.71
+        },
+        {
+            "code": "BTW",
+            "symbol": "BTWUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 4.2462,
+            "change_24h": 1.8,
+            "volume_24h": 12785877,
+            "backtest_avg": -0.99
         }
     ]
 }
