@@ -1,8 +1,26 @@
 {
-    "updated_at": "2026-12-14 07:50:47",
-    "total_count": 4,
+    "updated_at": "2026-12-14 08:01:11",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "RIVER",
+            "symbol": "RIVERUSDT",
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.8891,
+            "change_24h": -17.58,
+            "volume_24h": 6249136,
+            "backtest_avg": 1.03
+        },
         {
             "code": "AT",
             "symbol": "ATUSDT",
@@ -11,66 +29,62 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "KD低檔",
-                "MACD向上",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.05779,
-            "change_24h": -61.89,
-            "volume_24h": 14616324,
-            "backtest_avg": -4.26
+            "current_price": 0.05758,
+            "change_24h": -52.56,
+            "volume_24h": 13488535,
+            "backtest_avg": -4.71
         },
         {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
+            "code": "KORU",
+            "symbol": "KORUUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上"
+            ],
+            "current_price": 6.622,
+            "change_24h": -4.33,
+            "volume_24h": 8195710,
+            "backtest_avg": -2.14
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "KD金叉",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.5525,
-            "change_24h": -14.55,
-            "volume_24h": 14046417,
-            "backtest_avg": -6.97
-        },
-        {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 0.8703,
-            "change_24h": -20.77,
-            "volume_24h": 6275697,
-            "backtest_avg": 1.1
-        },
-        {
-            "code": "FIGHT",
-            "symbol": "FIGHTUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 0.037387,
-            "change_24h": 7.98,
-            "volume_24h": 5221449,
-            "backtest_avg": -3.19
+            "current_price": 39.28,
+            "change_24h": -2.12,
+            "volume_24h": 4642589,
+            "backtest_avg": -0.8
+        },
+        {
+            "code": "EWY",
+            "symbol": "EWYUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上"
+            ],
+            "current_price": 142.19,
+            "change_24h": -1.56,
+            "volume_24h": 4571441,
+            "backtest_avg": -0.85
         }
     ]
 }
