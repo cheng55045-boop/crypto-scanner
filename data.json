@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-14 08:40:52",
+    "updated_at": "2026-12-14 08:50:55",
     "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,14 +11,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI超賣",
                 "KD金叉",
                 "KD低檔",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.8474,
-            "change_24h": -25.46,
-            "volume_24h": 6173092,
+            "current_price": 0.8528,
+            "change_24h": -23.47,
+            "volume_24h": 6112720,
             "backtest_avg": 1.03
         },
         {
@@ -29,13 +29,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI超賣",
                 "KD低檔",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.05667,
-            "change_24h": -27.37,
-            "volume_24h": 9275168,
+            "current_price": 0.05673,
+            "change_24h": -26.6,
+            "volume_24h": 9189976,
             "backtest_avg": -4.71
         },
         {
@@ -49,26 +49,10 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 6.573,
-            "change_24h": -5.12,
-            "volume_24h": 8399401,
+            "current_price": 6.578,
+            "change_24h": -5.24,
+            "volume_24h": 8457867,
             "backtest_avg": -2.14
-        },
-        {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 39.22,
-            "change_24h": -3.21,
-            "volume_24h": 4759276,
-            "backtest_avg": -0.8
         },
         {
             "code": "EWY",
@@ -81,10 +65,26 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 141.86,
-            "change_24h": -1.82,
-            "volume_24h": 4705184,
+            "current_price": 141.89,
+            "change_24h": -1.87,
+            "volume_24h": 4764939,
             "backtest_avg": -0.85
+        },
+        {
+            "code": "LTC",
+            "symbol": "LTCUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 39.31,
+            "change_24h": -3.39,
+            "volume_24h": 4700295,
+            "backtest_avg": -0.8
         },
         {
             "code": "MUU",
@@ -97,9 +97,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 13.6,
-            "change_24h": -5.16,
-            "volume_24h": 4005870,
+            "current_price": 13.62,
+            "change_24h": -5.02,
+            "volume_24h": 4032269,
             "backtest_avg": -1.4
         },
         {
@@ -113,9 +113,9 @@
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 61.16,
-            "change_24h": -3.32,
-            "volume_24h": 3972520,
+            "current_price": 61.27,
+            "change_24h": -3.05,
+            "volume_24h": 3995118,
             "backtest_avg": -0.28
         }
     ]
