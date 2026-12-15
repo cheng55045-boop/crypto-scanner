@@ -1,62 +1,8 @@
 {
-    "updated_at": "2026-12-15 17:50:50",
-    "total_count": 6,
+    "updated_at": "2026-12-15 18:01:10",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "EDEN",
-            "symbol": "EDENUSDT",
-            "score": 4,
-            "score_1h": 2,
-            "score_4h": 7,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔",
-                "RSI背離"
-            ],
-            "current_price": 0.06403,
-            "change_24h": -61.45,
-            "volume_24h": 28871720,
-            "backtest_avg": -7.5
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔",
-                "RSI背離"
-            ],
-            "current_price": 14.12,
-            "change_24h": -9.89,
-            "volume_24h": 9743659,
-            "backtest_avg": 1.41
-        },
-        {
-            "code": "MSTR",
-            "symbol": "MSTRUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD低檔",
-                "RSI背離"
-            ],
-            "current_price": 57.38,
-            "change_24h": -4.68,
-            "volume_24h": 13398490,
-            "backtest_avg": 0.29
-        },
         {
             "code": "LTC",
             "symbol": "LTCUSDT",
@@ -65,48 +11,47 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 39.54,
-            "change_24h": -0.4,
-            "volume_24h": 9907570,
-            "backtest_avg": -0.87
+            "current_price": 39.45,
+            "change_24h": -0.6,
+            "volume_24h": 9941684,
+            "backtest_avg": -0.63
         },
         {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
+            "code": "EWY",
+            "symbol": "EWYUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
+            "score_1h": 6,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 40.56,
-            "change_24h": -6.84,
-            "volume_24h": 7598608,
-            "backtest_avg": 0.12
+            "current_price": 120.31,
+            "change_24h": -14.42,
+            "volume_24h": 8717711,
+            "backtest_avg": 0.44
         },
         {
-            "code": "MANTRA",
-            "symbol": "MANTRAUSDT",
+            "code": "UNI",
+            "symbol": "UNIUSDT",
             "score": 3,
             "score_1h": 4,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "KD低檔"
+                "MACD翻正",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 0.001302,
-            "change_24h": -5.58,
-            "volume_24h": 6474750,
-            "backtest_avg": 1.69
+            "current_price": 3.849,
+            "change_24h": -1.81,
+            "volume_24h": 6829232,
+            "backtest_avg": -0.24
         }
     ]
 }
