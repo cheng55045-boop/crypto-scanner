@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-15 14:50:51",
-    "total_count": 7,
+    "updated_at": "2026-12-15 15:01:07",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,120 +11,87 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上",
+                "KD低檔",
                 "MACD翻正",
+                "RSI超賣",
+                "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 14.59,
-            "change_24h": -14.28,
-            "volume_24h": 11214215,
-            "backtest_avg": 1.48
+            "current_price": 14.54,
+            "change_24h": -14.32,
+            "volume_24h": 11141288,
+            "backtest_avg": 1.41
+        },
+        {
+            "code": "UNI",
+            "symbol": "UNIUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 3.852,
+            "change_24h": -3.94,
+            "volume_24h": 7177905,
+            "backtest_avg": -0.15
         },
         {
             "code": "LTC",
             "symbol": "LTCUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 39.57,
-            "change_24h": -0.88,
-            "volume_24h": 10326949,
-            "backtest_avg": -1.22
-        },
-        {
-            "code": "SUI",
-            "symbol": "SUIUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "KD金叉",
-                "MACD翻正",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.5442,
-            "change_24h": -5.99,
-            "volume_24h": 7543455,
-            "backtest_avg": 0.18
-        },
-        {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 5.768,
-            "change_24h": -15.6,
-            "volume_24h": 25442459,
-            "backtest_avg": 1.64
-        },
-        {
-            "code": "EWY",
-            "symbol": "EWYUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上",
-                "RSI背離"
-            ],
-            "current_price": 120.16,
-            "change_24h": -16.53,
-            "volume_24h": 9810241,
-            "backtest_avg": 0.44
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
             "score": 3,
             "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI超賣",
-                "MACD向上",
-                "MACD翻正"
+                "RSI超賣"
             ],
-            "current_price": 147.12,
-            "change_24h": -6.74,
-            "volume_24h": 9219043,
-            "backtest_avg": 0.38
+            "current_price": 39.48,
+            "change_24h": -1.25,
+            "volume_24h": 10180700,
+            "backtest_avg": -1.22
         },
         {
-            "code": "SKHY",
-            "symbol": "SKHYUSDT",
+            "code": "BR",
+            "symbol": "BRUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
+            "score_1h": 3,
+            "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "KD金叉",
+                "RSI超賣",
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 122.81,
-            "change_24h": -7.06,
-            "volume_24h": 8397458,
-            "backtest_avg": 0.25
+            "current_price": 0.3801,
+            "change_24h": 41.67,
+            "volume_24h": 9704746,
+            "backtest_avg": -0.98
+        },
+        {
+            "code": "TAO",
+            "symbol": "TAOUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 146.76,
+            "change_24h": -7.2,
+            "volume_24h": 9221382,
+            "backtest_avg": 0.24
         }
     ]
 }
