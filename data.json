@@ -1,61 +1,42 @@
 {
-    "updated_at": "2026-12-15 08:50:56",
-    "total_count": 9,
+    "updated_at": "2026-12-15 09:01:11",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 5,
+            "score_1h": 5,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "KD金叉"
+            ],
+            "current_price": 57.28,
+            "change_24h": -6.59,
+            "volume_24h": 12049391,
+            "backtest_avg": 0.01
+        },
         {
             "code": "XRP",
             "symbol": "XRPUSDT",
             "score": 4,
-            "score_1h": 3,
+            "score_1h": 2,
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "KD金叉",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.738,
-            "change_24h": -5.13,
-            "volume_24h": 54074249,
-            "backtest_avg": 0.05
-        },
-        {
-            "code": "BNB",
-            "symbol": "BNBUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "KD低檔",
                 "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 423.89,
-            "change_24h": -4.85,
-            "volume_24h": 16159037,
-            "backtest_avg": 0.1
-        },
-        {
-            "code": "MANTRA",
-            "symbol": "MANTRAUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
                 "KD低檔",
-                "KD金叉",
-                "MACD翻正",
-                "MACD向上"
+                "KD金叉"
             ],
-            "current_price": 0.001348,
-            "change_24h": 4.66,
-            "volume_24h": 6537751,
-            "backtest_avg": 2.74
+            "current_price": 0.7398,
+            "change_24h": -4.85,
+            "volume_24h": 53934702,
+            "backtest_avg": 0.1
         },
         {
             "code": "EDEN",
@@ -65,47 +46,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "MACD向上",
                 "RSI超賣",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 0.11955,
-            "change_24h": -1.26,
-            "volume_24h": 30602350,
+            "current_price": 0.11359,
+            "change_24h": -11.33,
+            "volume_24h": 30703268,
             "backtest_avg": -7.35
-        },
-        {
-            "code": "DOGE",
-            "symbol": "DOGEUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.04454,
-            "change_24h": -6.23,
-            "volume_24h": 16938592,
-            "backtest_avg": -0.3
-        },
-        {
-            "code": "MSTR",
-            "symbol": "MSTRUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 57.18,
-            "change_24h": -6.58,
-            "volume_24h": 11984421,
-            "backtest_avg": 0.01
         },
         {
             "code": "LTC",
@@ -115,48 +63,32 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 38.78,
-            "change_24h": -1.27,
-            "volume_24h": 9705086,
-            "backtest_avg": -1.08
+            "current_price": 38.74,
+            "change_24h": -1.17,
+            "volume_24h": 9693682,
+            "backtest_avg": -1.41
         },
         {
-            "code": "SUI",
-            "symbol": "SUIUSDT",
+            "code": "INIT",
+            "symbol": "INITUSDT",
             "score": 3,
             "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI背離",
                 "KD低檔",
-                "RSI超賣"
+                "MACD翻正"
             ],
-            "current_price": 0.5368,
-            "change_24h": -6.87,
-            "volume_24h": 6674024,
-            "backtest_avg": -0.02
-        },
-        {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 42.31,
-            "change_24h": -5.77,
-            "volume_24h": 6307445,
-            "backtest_avg": 0.38
+            "current_price": 0.16056,
+            "change_24h": 21.21,
+            "volume_24h": 7794669,
+            "backtest_avg": -1.31
         }
     ]
 }
