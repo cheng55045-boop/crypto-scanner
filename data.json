@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-15 00:40:51",
+    "updated_at": "2026-12-15 00:50:51",
     "total_count": 10,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,15 +11,32 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣",
                 "MACD翻正"
             ],
-            "current_price": 629.24,
-            "change_24h": -12.86,
-            "volume_24h": 87143718,
+            "current_price": 628.82,
+            "change_24h": -13.15,
+            "volume_24h": 87241205,
             "backtest_avg": -0.2
+        },
+        {
+            "code": "EDEN",
+            "symbol": "EDENUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "MACD翻正"
+            ],
+            "current_price": 0.14709,
+            "change_24h": 9.4,
+            "volume_24h": 28978952,
+            "backtest_avg": -6.49
         },
         {
             "code": "ENA",
@@ -29,13 +46,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.09914,
-            "change_24h": -2.33,
-            "volume_24h": 8225663,
+            "current_price": 0.09918,
+            "change_24h": -2.41,
+            "volume_24h": 8229084,
             "backtest_avg": -0.44
         },
         {
@@ -49,9 +66,9 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 55.71,
-            "change_24h": -3.06,
-            "volume_24h": 165579166,
+            "current_price": 55.74,
+            "change_24h": -3.18,
+            "volume_24h": 165320212,
             "backtest_avg": -0.06
         },
         {
@@ -62,13 +79,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.7464,
-            "change_24h": -5.18,
-            "volume_24h": 53780292,
+            "current_price": 0.7477,
+            "change_24h": -5.19,
+            "volume_24h": 53799401,
             "backtest_avg": -0.38
         },
         {
@@ -83,27 +100,10 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 60.142,
-            "change_24h": -1.83,
-            "volume_24h": 40997019,
+            "current_price": 60.37,
+            "change_24h": -1.64,
+            "volume_24h": 40966547,
             "backtest_avg": -0.58
-        },
-        {
-            "code": "EDEN",
-            "symbol": "EDENUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "MACD翻正"
-            ],
-            "current_price": 0.15301,
-            "change_24h": 14.21,
-            "volume_24h": 28830988,
-            "backtest_avg": -6.49
         },
         {
             "code": "BNB",
@@ -117,9 +117,9 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 435.7,
-            "change_24h": -3.26,
-            "volume_24h": 15004650,
+            "current_price": 436.08,
+            "change_24h": -3.37,
+            "volume_24h": 15019898,
             "backtest_avg": -0.07
         },
         {
@@ -132,9 +132,9 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 58.63,
-            "change_24h": -5.5,
-            "volume_24h": 10717333,
+            "current_price": 58.54,
+            "change_24h": -5.88,
+            "volume_24h": 10741275,
             "backtest_avg": -0.61
         },
         {
@@ -149,9 +149,9 @@
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 0.16237,
-            "change_24h": 5.73,
-            "volume_24h": 9275192,
+            "current_price": 0.16215,
+            "change_24h": 6.54,
+            "volume_24h": 9263083,
             "backtest_avg": -5.09
         },
         {
@@ -164,9 +164,9 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 3.781,
-            "change_24h": -4.71,
-            "volume_24h": 5722413,
+            "current_price": 3.784,
+            "change_24h": -4.73,
+            "volume_24h": 5727756,
             "backtest_avg": -0.15
         }
     ]
