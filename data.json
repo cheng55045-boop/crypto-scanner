@@ -1,48 +1,32 @@
 {
-    "updated_at": "2026-12-15 05:50:51",
-    "total_count": 12,
+    "updated_at": "2026-12-15 06:01:12",
+    "total_count": 9,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "SOL",
-            "symbol": "SOLUSDT",
-            "score": 4,
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
+            "score": 5,
             "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 54.96,
-            "change_24h": -4.77,
-            "volume_24h": 160566327,
-            "backtest_avg": -0.15
-        },
-        {
-            "code": "XRP",
-            "symbol": "XRPUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
+            "score_4h": 7,
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "RSI超賣",
                 "KD低檔",
-                "MACD向上"
+                "KD金叉",
+                "MACD向上",
+                "RSI超賣"
             ],
-            "current_price": 0.739,
-            "change_24h": -5.75,
-            "volume_24h": 54682815,
-            "backtest_avg": -0.38
+            "current_price": 0.003414,
+            "change_24h": -6.78,
+            "volume_24h": 9258947,
+            "backtest_avg": -0.17
         },
         {
             "code": "EDEN",
             "symbol": "EDENUSDT",
             "score": 4,
-            "score_1h": 5,
+            "score_1h": 4,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
@@ -50,118 +34,63 @@
                 "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 0.1514,
-            "change_24h": 6.42,
-            "volume_24h": 28327382,
+            "current_price": 0.13837,
+            "change_24h": -3.05,
+            "volume_24h": 28593940,
             "backtest_avg": -7.35
+        },
+        {
+            "code": "SOL",
+            "symbol": "SOLUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 55.02,
+            "change_24h": -5.01,
+            "volume_24h": 160467323,
+            "backtest_avg": -0.05
+        },
+        {
+            "code": "XRP",
+            "symbol": "XRPUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 0.7369,
+            "change_24h": -6.18,
+            "volume_24h": 54744785,
+            "backtest_avg": -0.38
         },
         {
             "code": "DOGE",
             "symbol": "DOGEUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD金叉",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.04476,
-            "change_24h": -6.92,
-            "volume_24h": 15245885,
-            "backtest_avg": -0.31
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD金叉",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 144.18,
-            "change_24h": -2.87,
-            "volume_24h": 9786304,
-            "backtest_avg": -0.32
-        },
-        {
-            "code": "1000PEPE",
-            "symbol": "1000PEPEUSDT",
-            "score": 4,
-            "score_1h": 2,
-            "score_4h": 7,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD金叉",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.003413,
-            "change_24h": -6.53,
-            "volume_24h": 9299792,
-            "backtest_avg": -0.17
-        },
-        {
-            "code": "INIT",
-            "symbol": "INITUSDT",
-            "score": 4,
-            "score_1h": 6,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 0.16121,
-            "change_24h": 42.34,
-            "volume_24h": 8240353,
-            "backtest_avg": -5.48
-        },
-        {
-            "code": "SUI",
-            "symbol": "SUIUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "KD金叉",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.5398,
-            "change_24h": -6.71,
-            "volume_24h": 6073732,
-            "backtest_avg": -0.04
-        },
-        {
-            "code": "ZEC",
-            "symbol": "ZECUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
+            "score_1h": 3,
+            "score_4h": 5,
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI超賣",
                 "KD金叉",
+                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 629.04,
-            "change_24h": -11.68,
-            "volume_24h": 85618366,
-            "backtest_avg": -0.2
+            "current_price": 0.0448,
+            "change_24h": -7.07,
+            "volume_24h": 15726664,
+            "backtest_avg": -0.31
         },
         {
             "code": "BNB",
@@ -171,14 +100,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD金叉",
                 "KD低檔",
+                "KD金叉",
+                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 426.72,
-            "change_24h": -4.34,
-            "volume_24h": 14446146,
+            "current_price": 423.9,
+            "change_24h": -5.23,
+            "volume_24h": 14842461,
             "backtest_avg": 0.05
         },
         {
@@ -189,31 +118,49 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 56.69,
-            "change_24h": -7.99,
-            "volume_24h": 11196739,
+            "current_price": 56.72,
+            "change_24h": -8.26,
+            "volume_24h": 11219729,
             "backtest_avg": -0.17
         },
         {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
+            "code": "TAO",
+            "symbol": "TAOUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
+            "score_1h": 3,
+            "score_4h": 5,
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "KD低檔",
+                "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.10042,
-            "change_24h": -2.5,
-            "volume_24h": 8151570,
-            "backtest_avg": -0.4
+            "current_price": 144.13,
+            "change_24h": -3.22,
+            "volume_24h": 9815720,
+            "backtest_avg": -0.32
+        },
+        {
+            "code": "SUI",
+            "symbol": "SUIUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 0.5399,
+            "change_24h": -6.96,
+            "volume_24h": 6140893,
+            "backtest_avg": -0.02
         }
     ]
 }
