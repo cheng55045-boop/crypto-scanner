@@ -1,25 +1,59 @@
 {
-    "updated_at": "2026-12-16 06:50:53",
-    "total_count": 1,
+    "updated_at": "2026-12-16 07:01:08",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "EDEN",
             "symbol": "EDENUSDT",
-            "score": 4,
-            "score_1h": 4,
+            "score": 5,
+            "score_1h": 5,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
+                "RSI背離",
                 "RSI超賣"
             ],
-            "current_price": 0.06199,
-            "change_24h": -59.6,
-            "volume_24h": 19114635,
-            "backtest_avg": -2.56
+            "current_price": 0.06595,
+            "change_24h": -57.41,
+            "volume_24h": 19077981,
+            "backtest_avg": -9.17
+        },
+        {
+            "code": "SNXX",
+            "symbol": "SNXXUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 14.13,
+            "change_24h": -7.95,
+            "volume_24h": 9328574,
+            "backtest_avg": 2.41
+        },
+        {
+            "code": "BCH",
+            "symbol": "BCHUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI背離",
+                "RSI超賣"
+            ],
+            "current_price": 180.51,
+            "change_24h": 1.63,
+            "volume_24h": 6631202,
+            "backtest_avg": 0.11
         }
     ]
 }
