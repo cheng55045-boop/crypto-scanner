@@ -1,29 +1,29 @@
 {
-    "updated_at": "2026-12-16 09:50:50",
-    "total_count": 4,
+    "updated_at": "2026-12-16 10:01:18",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "EDEN",
             "symbol": "EDENUSDT",
-            "score": 4,
-            "score_1h": 3,
+            "score": 5,
+            "score_1h": 4,
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD金叉",
+                "MACD向上",
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 0.06452,
-            "change_24h": -20.23,
-            "volume_24h": 16293650,
+            "current_price": 0.06535,
+            "change_24h": -20.34,
+            "volume_24h": 16145502,
             "backtest_avg": -6.09
         },
         {
-            "code": "XRP",
-            "symbol": "XRPUSDT",
+            "code": "LTC",
+            "symbol": "LTCUSDT",
             "score": 3,
             "score_1h": 3,
             "score_4h": 3,
@@ -33,43 +33,10 @@
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 0.7358,
-            "change_24h": -0.73,
-            "volume_24h": 41757751,
-            "backtest_avg": -0.81
-        },
-        {
-            "code": "STRK",
-            "symbol": "STRKUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.04116,
-            "change_24h": 1.38,
-            "volume_24h": 19954385,
-            "backtest_avg": -2.16
-        },
-        {
-            "code": "1000PEPE",
-            "symbol": "1000PEPEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.003508,
-            "change_24h": 0.48,
-            "volume_24h": 9764548,
-            "backtest_avg": -0.08
+            "current_price": 41.18,
+            "change_24h": 6.79,
+            "volume_24h": 11442807,
+            "backtest_avg": -0.25
         }
     ]
 }
