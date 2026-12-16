@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-16 19:31:05",
-    "total_count": 4,
+    "updated_at": "2026-12-16 19:41:13",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,13 +11,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
+                "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 0.10065,
-            "change_24h": -0.94,
-            "volume_24h": 9940243,
+            "current_price": 0.10014,
+            "change_24h": -1.32,
+            "volume_24h": 10056004,
             "backtest_avg": -0.18
         },
         {
@@ -29,30 +29,13 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "MACD翻正",
-                "RSI背離"
+                "RSI背離",
+                "MACD翻正"
             ],
-            "current_price": 40.86,
-            "change_24h": 2.2,
-            "volume_24h": 10880787,
+            "current_price": 40.84,
+            "change_24h": 2.23,
+            "volume_24h": 10869110,
             "backtest_avg": -0.26
-        },
-        {
-            "code": "EDEN",
-            "symbol": "EDENUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 0.05815,
-            "change_24h": 3.88,
-            "volume_24h": 8414941,
-            "backtest_avg": -2.7
         },
         {
             "code": "EVAA",
@@ -66,9 +49,9 @@
                 "KD金叉",
                 "MACD翻正"
             ],
-            "current_price": 0.4854,
-            "change_24h": -7.21,
-            "volume_24h": 5291972,
+            "current_price": 0.4841,
+            "change_24h": -7.46,
+            "volume_24h": 5291909,
             "backtest_avg": 0.78
         }
     ]
