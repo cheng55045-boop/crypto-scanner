@@ -1,75 +1,41 @@
 {
-    "updated_at": "2026-12-16 19:50:52",
-    "total_count": 4,
+    "updated_at": "2026-12-16 20:01:12",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ENA",
             "symbol": "ENAUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 4,
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
-            "current_price": 0.10072,
-            "change_24h": -0.53,
-            "volume_24h": 10096974,
+            "current_price": 0.10116,
+            "change_24h": -0.84,
+            "volume_24h": 10089240,
             "backtest_avg": -0.18
         },
         {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
+            "code": "TRUMP",
+            "symbol": "TRUMPUSDT",
             "score": 3,
-            "score_1h": 3,
+            "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "MACD翻正",
                 "MACD向上",
+                "KD低檔",
                 "RSI背離"
             ],
-            "current_price": 40.84,
-            "change_24h": 2.02,
-            "volume_24h": 10970480,
-            "backtest_avg": -0.26
-        },
-        {
-            "code": "EDEN",
-            "symbol": "EDENUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.06119,
-            "change_24h": 6.25,
-            "volume_24h": 8504505,
-            "backtest_avg": -2.7
-        },
-        {
-            "code": "EVAA",
-            "symbol": "EVAAUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 0.4846,
-            "change_24h": -8.1,
-            "volume_24h": 5261812,
-            "backtest_avg": 0.78
+            "current_price": 0.7858,
+            "change_24h": 2.58,
+            "volume_24h": 6022992,
+            "backtest_avg": -1.8
         }
     ]
 }
