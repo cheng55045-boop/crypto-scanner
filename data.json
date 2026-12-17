@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-17 13:50:50",
-    "total_count": 5,
+    "updated_at": "2026-12-17 14:01:07",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,72 +11,52 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI背離",
-                "RSI超賣",
                 "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "RSI超賣",
+                "KD低檔",
+                "RSI背離"
             ],
-            "current_price": 0.7922,
-            "change_24h": -24.22,
-            "volume_24h": 8964942,
+            "current_price": 0.7802,
+            "change_24h": -20.45,
+            "volume_24h": 8896984,
             "backtest_avg": -2.48
         },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
-            "score": 4,
-            "score_1h": 5,
+            "score": 3,
+            "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 134.94,
-            "change_24h": 0.63,
-            "volume_24h": 50767498,
-            "backtest_avg": -1.33
+            "current_price": 134.74,
+            "change_24h": 0.57,
+            "volume_24h": 50415655,
+            "backtest_avg": -1.38
         },
         {
-            "code": "HYPE",
-            "symbol": "HYPEUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 65.339,
-            "change_24h": 5.41,
-            "volume_24h": 50334398,
-            "backtest_avg": -0.71
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
+            "code": "LTC",
+            "symbol": "LTCUSDT",
             "score": 3,
             "score_1h": 5,
-            "score_4h": 2,
+            "score_4h": 1,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
-                "KD低檔",
-                "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 17.74,
-            "change_24h": 21.84,
-            "volume_24h": 17688380,
-            "backtest_avg": -3.45
+            "current_price": 40.78,
+            "change_24h": -0.44,
+            "volume_24h": 7971428,
+            "backtest_avg": 0.31
         },
         {
-            "code": "CRCL",
-            "symbol": "CRCLUSDT",
+            "code": "AVAX",
+            "symbol": "AVAXUSDT",
             "score": 3,
             "score_1h": 2,
             "score_4h": 5,
@@ -85,10 +65,10 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 42.56,
-            "change_24h": 5.5,
-            "volume_24h": 6411244,
-            "backtest_avg": -0.14
+            "current_price": 5.949,
+            "change_24h": 6.16,
+            "volume_24h": 6827139,
+            "backtest_avg": -0.5
         }
     ]
 }
