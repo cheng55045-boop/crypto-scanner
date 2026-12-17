@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-17 08:11:07",
-    "total_count": 1,
+    "updated_at": "2026-12-17 08:21:00",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,15 +11,33 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "MACD向上",
                 "RSI背離",
-                "MACD向上"
+                "RSI超賣"
             ],
-            "current_price": 0.05712,
-            "change_24h": -5.62,
-            "volume_24h": 5718931,
+            "current_price": 0.05611,
+            "change_24h": -11.01,
+            "volume_24h": 5605050,
             "backtest_avg": -1.04
+        },
+        {
+            "code": "TAO",
+            "symbol": "TAOUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 158.66,
+            "change_24h": 5.28,
+            "volume_24h": 5782676,
+            "backtest_avg": 1.22
         }
     ]
 }
