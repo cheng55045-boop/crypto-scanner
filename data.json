@@ -1,6 +1,24 @@
 {
-    "updated_at": "2026-12-17 19:50:34",
-    "total_count": 0,
+    "updated_at": "2026-12-17 20:01:15",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "O",
+            "symbol": "OUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 1.0018,
+            "change_24h": -5.44,
+            "volume_24h": 8364074,
+            "backtest_avg": -0.18
+        }
+    ]
 }
