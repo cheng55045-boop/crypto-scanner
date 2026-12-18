@@ -1,43 +1,40 @@
 {
-    "updated_at": "2026-12-18 14:51:02",
+    "updated_at": "2026-12-18 15:01:12",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "FRAX",
-            "symbol": "FRAXUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 0.3342,
-            "change_24h": -7.98,
-            "volume_24h": 6449799,
-            "backtest_avg": -7.92
-        },
-        {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
                 "MACD向上",
-                "MACD翻正",
                 "KD低檔"
             ],
-            "current_price": 140.5,
-            "change_24h": 5.62,
-            "volume_24h": 53585637,
-            "backtest_avg": -1.45
+            "current_price": 140.0,
+            "change_24h": 4.68,
+            "volume_24h": 54490354,
+            "backtest_avg": -1.42
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.04167,
+            "change_24h": 0.51,
+            "volume_24h": 6601532,
+            "backtest_avg": -2.48
         }
     ]
 }
