@@ -1,6 +1,25 @@
 {
-    "updated_at": "2026-12-18 16:50:59",
-    "total_count": 0,
+    "updated_at": "2026-12-18 17:01:12",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 4,
+            "score_1h": 7,
+            "score_4h": 1,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 143.8,
+            "change_24h": 6.93,
+            "volume_24h": 60822005,
+            "backtest_avg": -1.42
+        }
+    ]
 }
