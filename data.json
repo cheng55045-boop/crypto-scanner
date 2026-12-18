@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-18 20:40:58",
+    "updated_at": "2026-12-18 20:51:00",
     "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "RIVER",
+            "symbol": "RIVERUSDT",
+            "score": 4,
+            "score_1h": 2,
+            "score_4h": 7,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 1.1708,
+            "change_24h": 6.48,
+            "volume_24h": 6517627,
+            "backtest_avg": -2.12
+        },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
@@ -11,13 +28,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "RSI背離",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 149.0,
-            "change_24h": 7.23,
-            "volume_24h": 70747679,
+            "current_price": 148.2,
+            "change_24h": 6.73,
+            "volume_24h": 73152760,
             "backtest_avg": -1.45
         },
         {
@@ -28,14 +45,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離",
                 "KD低檔",
+                "RSI背離",
+                "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 6.552,
-            "change_24h": -6.0,
-            "volume_24h": 22558946,
+            "current_price": 6.49,
+            "change_24h": -6.54,
+            "volume_24h": 22681596,
             "backtest_avg": 2.3
         },
         {
@@ -46,31 +63,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "RSI背離",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.25488,
-            "change_24h": 3.83,
-            "volume_24h": 13114294,
+            "current_price": 0.25593,
+            "change_24h": 4.99,
+            "volume_24h": 12985698,
             "backtest_avg": -5.69
-        },
-        {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 3,
-            "score_1h": 1,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "KD金叉"
-            ],
-            "current_price": 1.1908,
-            "change_24h": 10.34,
-            "volume_24h": 6525704,
-            "backtest_avg": -2.12
         },
         {
             "code": "STRK",
@@ -80,13 +80,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "MACD翻正",
+                "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.0435,
-            "change_24h": 1.73,
-            "volume_24h": 6034885,
+            "current_price": 0.0437,
+            "change_24h": 2.56,
+            "volume_24h": 6058667,
             "backtest_avg": -0.95
         }
     ]
