@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-18 13:31:26",
-    "total_count": 5,
+    "updated_at": "2026-12-18 13:40:53",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
+                "RSI超賣",
                 "KD金叉"
             ],
-            "current_price": 64.113,
-            "change_24h": -1.43,
-            "volume_24h": 30296792,
+            "current_price": 63.514,
+            "change_24h": -2.35,
+            "volume_24h": 30518341,
             "backtest_avg": 0.71
         },
         {
@@ -30,12 +30,12 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "RSI背離"
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 139.67,
-            "change_24h": 3.41,
-            "volume_24h": 48082005,
+            "current_price": 139.04,
+            "change_24h": 3.09,
+            "volume_24h": 47974330,
             "backtest_avg": -1.21
         },
         {
@@ -50,9 +50,9 @@
                 "KD低檔",
                 "KD金叉"
             ],
-            "current_price": 15.3,
-            "change_24h": -2.86,
-            "volume_24h": 10937879,
+            "current_price": 15.25,
+            "change_24h": -1.17,
+            "volume_24h": 10705915,
             "backtest_avg": -1.42
         },
         {
@@ -63,29 +63,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI超賣",
-                "KD低檔",
-                "MACD向上"
+                "KD低檔"
             ],
-            "current_price": 0.3196,
-            "change_24h": -5.83,
-            "volume_24h": 7089786,
+            "current_price": 0.3226,
+            "change_24h": -8.01,
+            "volume_24h": 7018682,
             "backtest_avg": -7.92
-        },
-        {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上"
-            ],
-            "current_price": 40.24,
-            "change_24h": -1.52,
-            "volume_24h": 6308909,
-            "backtest_avg": -0.71
         }
     ]
 }
