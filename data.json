@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-18 14:40:49",
-    "total_count": 3,
+    "updated_at": "2026-12-18 14:51:02",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI超賣",
                 "RSI背離",
-                "KD低檔"
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.3268,
-            "change_24h": -8.49,
-            "volume_24h": 6494262,
+            "current_price": 0.3342,
+            "change_24h": -7.98,
+            "volume_24h": 6449799,
             "backtest_avg": -7.92
         },
         {
@@ -29,30 +29,15 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "MACD向上",
-                "KD低檔",
                 "MACD翻正",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 138.76,
-            "change_24h": 3.73,
-            "volume_24h": 51271289,
+            "current_price": 140.5,
+            "change_24h": 5.62,
+            "volume_24h": 53585637,
             "backtest_avg": -1.45
-        },
-        {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上"
-            ],
-            "current_price": 40.63,
-            "change_24h": -0.54,
-            "volume_24h": 6064249,
-            "backtest_avg": -0.38
         }
     ]
 }
