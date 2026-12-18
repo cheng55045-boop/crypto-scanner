@@ -1,76 +1,43 @@
 {
-    "updated_at": "2026-12-18 13:50:57",
-    "total_count": 4,
+    "updated_at": "2026-12-18 14:01:21",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "HYPE",
-            "symbol": "HYPEUSDT",
-            "score": 5,
+            "code": "FRAX",
+            "symbol": "FRAXUSDT",
+            "score": 4,
             "score_1h": 7,
-            "score_4h": 2,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "KD金叉",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 63.318,
-            "change_24h": -3.09,
-            "volume_24h": 30436747,
-            "backtest_avg": 0.71
+            "current_price": 0.3244,
+            "change_24h": -10.88,
+            "volume_24h": 6730730,
+            "backtest_avg": -7.92
         },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
-            "score": 4,
-            "score_1h": 5,
+            "score": 3,
+            "score_1h": 4,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 138.13,
-            "change_24h": 2.29,
-            "volume_24h": 48613817,
-            "backtest_avg": -1.21
-        },
-        {
-            "code": "MUU",
-            "symbol": "MUUUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 15.11,
-            "change_24h": -2.7,
-            "volume_24h": 10629815,
-            "backtest_avg": -1.42
-        },
-        {
-            "code": "FRAX",
-            "symbol": "FRAXUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
+                "MACD翻正",
                 "MACD向上",
-                "RSI超賣"
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 0.3272,
-            "change_24h": -11.16,
-            "volume_24h": 6801343,
-            "backtest_avg": -7.92
+            "current_price": 137.95,
+            "change_24h": 2.25,
+            "volume_24h": 49467141,
+            "backtest_avg": -1.45
         }
     ]
 }
