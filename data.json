@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-19 15:21:09",
+    "updated_at": "2026-12-19 15:31:02",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,23 +11,23 @@
             "score_4h": 4,
             "status": "蓄勢待發",
             "indicators": [
-                "RSI超賣",
-                "KD低檔",
                 "MACD向上",
                 "KD金叉",
+                "KD低檔",
+                "RSI超賣",
                 "RSI背離"
             ],
-            "current_price": 1.133,
-            "change_24h": 5.45,
-            "volume_24h": 10922437,
+            "current_price": 1.1332,
+            "change_24h": 3.58,
+            "volume_24h": 10845547,
             "backtest_avg": -6.73
         },
         {
             "code": "1000PEPE",
             "symbol": "1000PEPEUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
+            "score": 4,
+            "score_1h": 6,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
@@ -35,9 +35,9 @@
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 0.004142,
-            "change_24h": 10.19,
-            "volume_24h": 15052706,
+            "current_price": 0.004141,
+            "change_24h": 9.69,
+            "volume_24h": 14990966,
             "backtest_avg": -2.4
         }
     ]
