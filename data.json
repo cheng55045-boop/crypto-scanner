@@ -1,6 +1,24 @@
 {
-    "updated_at": "2026-12-19 00:10:49",
-    "total_count": 0,
+    "updated_at": "2026-12-19 00:20:57",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "MMT",
+            "symbol": "MMTUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 0.1489,
+            "change_24h": 9.97,
+            "volume_24h": 8362370,
+            "backtest_avg": -3.31
+        }
+    ]
 }
