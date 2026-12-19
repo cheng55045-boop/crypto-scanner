@@ -1,44 +1,60 @@
 {
-    "updated_at": "2026-12-19 15:51:06",
-    "total_count": 2,
+    "updated_at": "2026-12-19 16:01:11",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "RIVER",
             "symbol": "RIVERUSDT",
-            "score": 6,
-            "score_1h": 8,
-            "score_4h": 4,
-            "status": "蓄勢待發",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 5,
+            "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
+                "MACD向上",
                 "RSI背離",
-                "KD金叉",
                 "RSI超賣"
             ],
-            "current_price": 1.1228,
-            "change_24h": 2.07,
-            "volume_24h": 10842192,
+            "current_price": 1.1274,
+            "change_24h": 1.22,
+            "volume_24h": 10814059,
             "backtest_avg": -6.73
         },
         {
-            "code": "1000PEPE",
-            "symbol": "1000PEPEUSDT",
+            "code": "EVAA",
+            "symbol": "EVAAUSDT",
             "score": 4,
-            "score_1h": 6,
-            "score_4h": 2,
+            "score_1h": 2,
+            "score_4h": 7,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "KD低檔",
                 "MACD向上",
                 "KD金叉",
-                "MACD翻正"
+                "RSI超賣"
             ],
-            "current_price": 0.004135,
-            "change_24h": 9.27,
-            "volume_24h": 14970295,
-            "backtest_avg": -2.4
+            "current_price": 0.5566,
+            "change_24h": 2.2,
+            "volume_24h": 8396233,
+            "backtest_avg": -1.7
+        },
+        {
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離",
+                "RSI超賣"
+            ],
+            "current_price": 666.64,
+            "change_24h": 1.48,
+            "volume_24h": 57472888,
+            "backtest_avg": -1.5
         }
     ]
 }
