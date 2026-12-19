@@ -1,25 +1,25 @@
 {
-    "updated_at": "2026-12-19 16:50:52",
-    "total_count": 3,
+    "updated_at": "2026-12-19 17:01:06",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "RIVER",
             "symbol": "RIVERUSDT",
-            "score": 4,
-            "score_1h": 4,
+            "score": 5,
+            "score_1h": 5,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
                 "RSI超賣",
-                "RSI背離"
+                "MACD向上",
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 1.1437,
-            "change_24h": -1.52,
-            "volume_24h": 10232193,
-            "backtest_avg": -6.73
+            "current_price": 1.152,
+            "change_24h": 0.93,
+            "volume_24h": 10172833,
+            "backtest_avg": -5.45
         },
         {
             "code": "EVAA",
@@ -29,32 +29,80 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "KD金叉",
                 "KD低檔",
-                "RSI超賣"
+                "KD金叉"
             ],
-            "current_price": 0.5397,
-            "change_24h": -1.37,
-            "volume_24h": 8730938,
+            "current_price": 0.5414,
+            "change_24h": -1.64,
+            "volume_24h": 8746138,
             "backtest_avg": -1.7
         },
         {
-            "code": "ZEC",
-            "symbol": "ZECUSDT",
+            "code": "BNB",
+            "symbol": "BNBUSDT",
             "score": 3,
-            "score_1h": 6,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 456.04,
+            "change_24h": 3.18,
+            "volume_24h": 17575858,
+            "backtest_avg": -0.08
+        },
+        {
+            "code": "DOGE",
+            "symbol": "DOGEUSDT",
+            "score": 3,
+            "score_1h": 5,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
                 "RSI背離"
             ],
-            "current_price": 664.9,
-            "change_24h": -0.95,
-            "volume_24h": 50942648,
-            "backtest_avg": -1.5
+            "current_price": 0.05017,
+            "change_24h": 6.68,
+            "volume_24h": 17525222,
+            "backtest_avg": -1.06
+        },
+        {
+            "code": "LISTA",
+            "symbol": "LISTAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "KD金叉"
+            ],
+            "current_price": 0.10757,
+            "change_24h": -17.82,
+            "volume_24h": 9187107,
+            "backtest_avg": -0.61
+        },
+        {
+            "code": "AAVE",
+            "symbol": "AAVEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 95.97,
+            "change_24h": 0.81,
+            "volume_24h": 6183346,
+            "backtest_avg": -0.42
         }
     ]
 }
