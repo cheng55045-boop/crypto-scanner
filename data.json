@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-20 18:20:53",
+    "updated_at": "2026-12-20 18:40:56",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -12,32 +12,14 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
                 "KD金叉",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 0.1332,
-            "change_24h": -28.5,
-            "volume_24h": 11349520,
+            "current_price": 0.1322,
+            "change_24h": -30.31,
+            "volume_24h": 10898259,
             "backtest_avg": 0.19
-        },
-        {
-            "code": "ENA",
-            "symbol": "ENAUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "KD低檔",
-                "KD金叉",
-                "RSI超賣"
-            ],
-            "current_price": 0.12689,
-            "change_24h": 1.32,
-            "volume_24h": 18533524,
-            "backtest_avg": -2.37
         },
         {
             "code": "BTW",
@@ -48,14 +30,32 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔",
                 "MACD翻正"
             ],
-            "current_price": 1.9016,
-            "change_24h": -44.29,
-            "volume_24h": 18521727,
+            "current_price": 2.045,
+            "change_24h": -39.57,
+            "volume_24h": 18855861,
             "backtest_avg": 0.51
+        },
+        {
+            "code": "ENA",
+            "symbol": "ENAUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔",
+                "MACD翻正"
+            ],
+            "current_price": 0.12672,
+            "change_24h": 0.57,
+            "volume_24h": 18546774,
+            "backtest_avg": -2.37
         },
         {
             "code": "RIVER",
@@ -65,12 +65,12 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 1.2222,
-            "change_24h": 5.82,
-            "volume_24h": 5626527,
+            "current_price": 1.2191,
+            "change_24h": 4.83,
+            "volume_24h": 5625453,
             "backtest_avg": -4.35
         }
     ]
