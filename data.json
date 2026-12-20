@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-20 17:20:52",
+    "updated_at": "2026-12-20 17:30:59",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,33 +11,15 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "MACD翻正",
                 "KD低檔",
-                "RSI超賣",
                 "KD金叉",
-                "MACD翻正"
+                "RSI超賣"
             ],
-            "current_price": 0.12667,
-            "change_24h": 1.1,
-            "volume_24h": 18695237,
+            "current_price": 0.12692,
+            "change_24h": 1.33,
+            "volume_24h": 18502400,
             "backtest_avg": -3.21
-        },
-        {
-            "code": "INIT",
-            "symbol": "INITUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "RSI超賣",
-                "KD金叉"
-            ],
-            "current_price": 0.33083,
-            "change_24h": 31.67,
-            "volume_24h": 17473979,
-            "backtest_avg": -7.44
         },
         {
             "code": "BTW",
@@ -47,15 +29,33 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "MACD向上",
+                "KD低檔",
                 "KD金叉",
                 "RSI超賣"
             ],
-            "current_price": 1.4488,
-            "change_24h": -57.78,
-            "volume_24h": 16957031,
+            "current_price": 1.4451,
+            "change_24h": -58.1,
+            "volume_24h": 17031286,
             "backtest_avg": 0.51
+        },
+        {
+            "code": "INIT",
+            "symbol": "INITUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 0.32962,
+            "change_24h": 23.21,
+            "volume_24h": 16735516,
+            "backtest_avg": -7.44
         },
         {
             "code": "RIVER",
@@ -68,9 +68,9 @@
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 1.2356,
-            "change_24h": 6.43,
-            "volume_24h": 5604758,
+            "current_price": 1.2385,
+            "change_24h": 5.39,
+            "volume_24h": 5571066,
             "backtest_avg": -4.35
         }
     ]
