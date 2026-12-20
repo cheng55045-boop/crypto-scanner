@@ -1,8 +1,26 @@
 {
-    "updated_at": "2026-12-20 17:50:54",
+    "updated_at": "2026-12-20 18:01:17",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "MMT",
+            "symbol": "MMTUSDT",
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.1357,
+            "change_24h": -25.48,
+            "volume_24h": 11671199,
+            "backtest_avg": 0.19
+        },
         {
             "code": "ENA",
             "symbol": "ENAUSDT",
@@ -11,51 +29,33 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "RSI超賣",
-                "MACD翻正",
-                "KD低檔"
+                "KD金叉",
+                "KD低檔",
+                "MACD翻正"
             ],
-            "current_price": 0.12689,
-            "change_24h": 1.67,
-            "volume_24h": 18406707,
-            "backtest_avg": -3.21
+            "current_price": 0.1274,
+            "change_24h": 1.82,
+            "volume_24h": 18526860,
+            "backtest_avg": -2.37
         },
         {
             "code": "BTW",
             "symbol": "BTWUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上",
                 "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 1.8355,
-            "change_24h": -46.38,
-            "volume_24h": 17606702,
+            "current_price": 1.8948,
+            "change_24h": -44.65,
+            "volume_24h": 17965070,
             "backtest_avg": 0.51
-        },
-        {
-            "code": "INIT",
-            "symbol": "INITUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD向上",
-                "RSI超賣",
-                "KD低檔"
-            ],
-            "current_price": 0.32964,
-            "change_24h": 30.02,
-            "volume_24h": 15979190,
-            "backtest_avg": -7.44
         },
         {
             "code": "RIVER",
@@ -68,9 +68,9 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 1.2578,
-            "change_24h": 9.31,
-            "volume_24h": 5564236,
+            "current_price": 1.2475,
+            "change_24h": 7.49,
+            "volume_24h": 5576989,
             "backtest_avg": -4.35
         }
     ]
