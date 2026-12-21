@@ -1,25 +1,8 @@
 {
-    "updated_at": "2026-12-21 04:50:51",
-    "total_count": 5,
+    "updated_at": "2026-12-21 05:01:13",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "JELLYJELLY",
-            "symbol": "JELLYJELLYUSDT",
-            "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 0.02666,
-            "change_24h": 0.91,
-            "volume_24h": 6009370,
-            "backtest_avg": 1.87
-        },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
@@ -31,27 +14,45 @@
                 "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 149.97,
-            "change_24h": -2.16,
-            "volume_24h": 18455792,
-            "backtest_avg": -1.49
+            "current_price": 149.96,
+            "change_24h": -2.1,
+            "volume_24h": 18629833,
+            "backtest_avg": -1.79
         },
         {
             "code": "INIT",
             "symbol": "INITUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
+            "score_1h": 2,
+            "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 0.31586,
+            "change_24h": 9.86,
+            "volume_24h": 6958880,
+            "backtest_avg": -8.2
+        },
+        {
+            "code": "JELLYJELLY",
+            "symbol": "JELLYJELLYUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
                 "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 0.32038,
-            "change_24h": 11.12,
-            "volume_24h": 7003352,
-            "backtest_avg": -6.89
+            "current_price": 0.02622,
+            "change_24h": 1.94,
+            "volume_24h": 6004505,
+            "backtest_avg": 1.48
         },
         {
             "code": "UNI",
@@ -62,31 +63,14 @@
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "RSI背離",
+                "MACD向上",
                 "KD低檔",
-                "MACD向上"
+                "RSI背離"
             ],
-            "current_price": 4.408,
-            "change_24h": -1.39,
-            "volume_24h": 5405862,
+            "current_price": 4.416,
+            "change_24h": -1.23,
+            "volume_24h": 5414474,
             "backtest_avg": -1.32
-        },
-        {
-            "code": "WLD",
-            "symbol": "WLDUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 0.2423,
-            "change_24h": -4.98,
-            "volume_24h": 4665126,
-            "backtest_avg": -0.59
         }
     ]
 }
