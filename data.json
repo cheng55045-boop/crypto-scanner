@@ -1,59 +1,75 @@
 {
-    "updated_at": "2026-12-21 05:50:57",
-    "total_count": 3,
+    "updated_at": "2026-12-21 06:01:12",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "INIT",
+            "symbol": "INITUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.3144,
+            "change_24h": 9.33,
+            "volume_24h": 6928937,
+            "backtest_avg": -7.61
+        },
+        {
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 67.13,
+            "change_24h": 1.81,
+            "volume_24h": 23497046,
+            "backtest_avg": -0.76
+        },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
             "score": 3,
-            "score_1h": 4,
+            "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "RSI背離"
             ],
-            "current_price": 150.24,
-            "change_24h": -1.79,
-            "volume_24h": 19010614,
+            "current_price": 149.98,
+            "change_24h": -1.83,
+            "volume_24h": 19094108,
             "backtest_avg": -1.79
         },
         {
             "code": "JELLYJELLY",
             "symbol": "JELLYJELLYUSDT",
             "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "MACD翻正",
-                "KD金叉",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.02625,
-            "change_24h": 0.11,
-            "volume_24h": 5713695,
-            "backtest_avg": 1.48
-        },
-        {
-            "code": "UNI",
-            "symbol": "UNIUSDT",
-            "score": 3,
             "score_1h": 2,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "KD金叉",
                 "MACD向上",
-                "RSI背離",
-                "RSI超賣"
+                "MACD翻正"
             ],
-            "current_price": 4.436,
-            "change_24h": -0.36,
-            "volume_24h": 5416943,
-            "backtest_avg": -1.32
+            "current_price": 0.02644,
+            "change_24h": 1.69,
+            "volume_24h": 5696393,
+            "backtest_avg": 1.48
         }
     ]
 }
