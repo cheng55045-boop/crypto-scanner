@@ -1,8 +1,25 @@
 {
-    "updated_at": "2026-12-21 03:50:47",
-    "total_count": 1,
+    "updated_at": "2026-12-21 04:01:14",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "JELLYJELLY",
+            "symbol": "JELLYJELLYUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 0.0265,
+            "change_24h": -2.75,
+            "volume_24h": 5825470,
+            "backtest_avg": 1.87
+        },
         {
             "code": "ANTHROPIC",
             "symbol": "ANTHROPICUSDT",
@@ -11,14 +28,48 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 150.97,
-            "change_24h": -1.56,
-            "volume_24h": 17514831,
+            "current_price": 150.98,
+            "change_24h": -1.51,
+            "volume_24h": 17548181,
             "backtest_avg": -1.49
+        },
+        {
+            "code": "INIT",
+            "symbol": "INITUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 0.32032,
+            "change_24h": 12.76,
+            "volume_24h": 7165584,
+            "backtest_avg": -6.89
+        },
+        {
+            "code": "UNI",
+            "symbol": "UNIUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "MACD向上",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 4.386,
+            "change_24h": -1.9,
+            "volume_24h": 5393811,
+            "backtest_avg": -1.32
         }
     ]
 }
