@@ -1,25 +1,58 @@
 {
-    "updated_at": "2026-12-22 15:50:57",
-    "total_count": 1,
+    "updated_at": "2026-12-22 16:01:20",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "ENA",
             "symbol": "ENAUSDT",
-            "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
                 "KD金叉",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.11665,
-            "change_24h": -3.7,
-            "volume_24h": 5075333,
+            "current_price": 0.11678,
+            "change_24h": -3.42,
+            "volume_24h": 5043615,
             "backtest_avg": -0.76
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上"
+            ],
+            "current_price": 139.3,
+            "change_24h": -0.9,
+            "volume_24h": 70416689,
+            "backtest_avg": -1.14
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 0,
+            "score_4h": 8,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上",
+                "RSI背離"
+            ],
+            "current_price": 0.05052,
+            "change_24h": 3.38,
+            "volume_24h": 7442225,
+            "backtest_avg": -0.96
         }
     ]
 }
