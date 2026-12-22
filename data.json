@@ -1,14 +1,14 @@
 {
-    "updated_at": "2026-12-22 09:20:55",
+    "updated_at": "2026-12-22 09:31:01",
     "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "SKYAI",
             "symbol": "SKYAIUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 3,
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
@@ -16,9 +16,9 @@
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 0.09539,
-            "change_24h": 17.75,
-            "volume_24h": 20777632,
+            "current_price": 0.08783,
+            "change_24h": 9.58,
+            "volume_24h": 20984592,
             "backtest_avg": 4.96
         },
         {
@@ -31,9 +31,9 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 0.1186,
-            "change_24h": -4.37,
-            "volume_24h": 5732178,
+            "current_price": 0.11854,
+            "change_24h": -3.84,
+            "volume_24h": 5722092,
             "backtest_avg": -1.17
         }
     ]
