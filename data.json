@@ -1,59 +1,59 @@
 {
-    "updated_at": "2026-12-23 10:50:59",
+    "updated_at": "2026-12-23 11:01:16",
     "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 4,
+            "score_1h": 2,
+            "score_4h": 7,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 141.28,
+            "change_24h": -2.61,
+            "volume_24h": 62093702,
+            "backtest_avg": -0.79
+        },
+        {
             "code": "SKYAI",
             "symbol": "SKYAIUSDT",
-            "score": 3,
-            "score_1h": 5,
+            "score": 4,
+            "score_1h": 7,
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.10688,
-            "change_24h": 3.88,
-            "volume_24h": 41726941,
+            "current_price": 0.11047,
+            "change_24h": 7.56,
+            "volume_24h": 41801869,
             "backtest_avg": -5.57
         },
         {
-            "code": "INIT",
-            "symbol": "INITUSDT",
+            "code": "AVAX",
+            "symbol": "AVAXUSDT",
             "score": 3,
-            "score_1h": 6,
-            "score_4h": 0,
+            "score_1h": 4,
+            "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣",
                 "MACD向上",
                 "KD金叉"
             ],
-            "current_price": 0.17528,
-            "change_24h": 51.06,
-            "volume_24h": 16776309,
-            "backtest_avg": -2.23
-        },
-        {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI背離",
-                "KD低檔"
-            ],
-            "current_price": 0.10738,
-            "change_24h": 5.95,
-            "volume_24h": 5661177,
-            "backtest_avg": -1.46
+            "current_price": 5.672,
+            "change_24h": -0.82,
+            "volume_24h": 7426252,
+            "backtest_avg": -0.03
         }
     ]
 }
