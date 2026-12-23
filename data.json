@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-23 14:31:06",
-    "total_count": 2,
+    "updated_at": "2026-12-23 14:40:56",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,32 +11,15 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI超賣",
-                "KD低檔",
-                "RSI背離"
-            ],
-            "current_price": 0.14538,
-            "change_24h": -3.07,
-            "volume_24h": 5911331,
-            "backtest_avg": -4.3
-        },
-        {
-            "code": "SNXX",
-            "symbol": "SNXXUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "MACD翻正"
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 14.13,
-            "change_24h": -0.21,
-            "volume_24h": 5776286,
-            "backtest_avg": 1.14
+            "current_price": 0.14603,
+            "change_24h": -2.76,
+            "volume_24h": 5911215,
+            "backtest_avg": -4.3
         }
     ]
 }
