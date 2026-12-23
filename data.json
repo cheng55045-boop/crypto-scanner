@@ -1,25 +1,25 @@
 {
-    "updated_at": "2026-12-23 06:10:59",
+    "updated_at": "2026-12-23 06:20:57",
     "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "STRK",
             "symbol": "STRKUSDT",
-            "score": 6,
-            "score_1h": 7,
-            "score_4h": 6,
-            "status": "蓄勢待發",
+            "score": 5,
+            "score_1h": 6,
+            "score_4h": 5,
+            "status": "觀察中",
             "indicators": [
                 "RSI背離",
                 "MACD向上",
-                "RSI超賣",
+                "KD低檔",
                 "KD金叉",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.05338,
-            "change_24h": 7.84,
-            "volume_24h": 13310626,
+            "current_price": 0.05414,
+            "change_24h": 10.18,
+            "volume_24h": 13321964,
             "backtest_avg": -0.57
         }
     ]
