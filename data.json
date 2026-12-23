@@ -1,42 +1,60 @@
 {
-    "updated_at": "2026-12-23 07:50:49",
-    "total_count": 3,
+    "updated_at": "2026-12-23 08:01:13",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "STRK",
-            "symbol": "STRKUSDT",
+            "code": "INIT",
+            "symbol": "INITUSDT",
             "score": 4,
-            "score_1h": 4,
-            "score_4h": 5,
+            "score_1h": 7,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "RSI超賣",
-                "KD低檔",
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 0.05678,
-            "change_24h": 17.53,
-            "volume_24h": 13111876,
-            "backtest_avg": -0.57
+            "current_price": 0.17457,
+            "change_24h": -5.24,
+            "volume_24h": 22256332,
+            "backtest_avg": -2.23
         },
         {
-            "code": "INIT",
-            "symbol": "INITUSDT",
+            "code": "SKYAI",
+            "symbol": "SKYAIUSDT",
             "score": 3,
             "score_1h": 6,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "MACD向上",
                 "RSI超賣",
-                "KD金叉",
-                "MACD向上"
+                "KD低檔",
+                "KD金叉"
             ],
-            "current_price": 0.17163,
-            "change_24h": -11.19,
-            "volume_24h": 22465159,
-            "backtest_avg": -2.23
+            "current_price": 0.11861,
+            "change_24h": 32.45,
+            "volume_24h": 39875818,
+            "backtest_avg": -5.57
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 0.05604,
+            "change_24h": 16.31,
+            "volume_24h": 13177285,
+            "backtest_avg": -0.57
         },
         {
             "code": "ALGO",
@@ -46,13 +64,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "RSI背離",
+                "KD低檔"
             ],
-            "current_price": 0.10682,
-            "change_24h": 11.31,
-            "volume_24h": 5952036,
+            "current_price": 0.10721,
+            "change_24h": 11.61,
+            "volume_24h": 5965215,
             "backtest_avg": -1.46
         }
     ]
