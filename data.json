@@ -1,26 +1,59 @@
 {
-    "updated_at": "2026-12-23 06:51:16",
-    "total_count": 1,
+    "updated_at": "2026-12-23 07:01:12",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "STRK",
             "symbol": "STRKUSDT",
-            "score": 5,
-            "score_1h": 6,
+            "score": 4,
+            "score_1h": 4,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "KD金叉",
-                "RSI背離",
-                "MACD向上",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔",
+                "MACD向上"
             ],
-            "current_price": 0.05464,
-            "change_24h": 14.74,
-            "volume_24h": 12761746,
+            "current_price": 0.05437,
+            "change_24h": 13.27,
+            "volume_24h": 12787774,
             "backtest_avg": -0.57
+        },
+        {
+            "code": "INIT",
+            "symbol": "INITUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "MACD向上"
+            ],
+            "current_price": 0.15945,
+            "change_24h": 30.0,
+            "volume_24h": 23609518,
+            "backtest_avg": -2.23
+        },
+        {
+            "code": "ALGO",
+            "symbol": "ALGOUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.10664,
+            "change_24h": 11.23,
+            "volume_24h": 5923353,
+            "backtest_avg": -1.46
         }
     ]
 }
