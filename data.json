@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-23 22:11:11",
-    "total_count": 1,
+    "updated_at": "2026-12-23 22:21:08",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -12,13 +12,30 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 6.809,
-            "change_24h": 5.66,
-            "volume_24h": 16707462,
+            "current_price": 6.806,
+            "change_24h": 5.55,
+            "volume_24h": 16695867,
             "backtest_avg": -2.06
+        },
+        {
+            "code": "SAMSUNG",
+            "symbol": "SAMSUNGUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 138.32,
+            "change_24h": 2.37,
+            "volume_24h": 4521332,
+            "backtest_avg": -0.84
         }
     ]
 }
