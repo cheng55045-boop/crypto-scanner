@@ -1,24 +1,42 @@
 {
-    "updated_at": "2026-12-23 09:50:56",
-    "total_count": 1,
+    "updated_at": "2026-12-23 10:01:09",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "INIT",
             "symbol": "INITUSDT",
-            "score": 3,
-            "score_1h": 5,
+            "score": 4,
+            "score_1h": 7,
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI超賣",
                 "KD低檔",
-                "RSI超賣"
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 0.18115,
-            "change_24h": -9.42,
-            "volume_24h": 18511703,
+            "current_price": 0.18386,
+            "change_24h": 0.35,
+            "volume_24h": 18356657,
             "backtest_avg": -2.23
+        },
+        {
+            "code": "ALGO",
+            "symbol": "ALGOUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 1,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.10732,
+            "change_24h": 7.03,
+            "volume_24h": 5701248,
+            "backtest_avg": -1.46
         }
     ]
 }
