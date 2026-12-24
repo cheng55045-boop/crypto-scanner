@@ -1,8 +1,41 @@
 {
-    "updated_at": "2026-12-24 16:51:02",
-    "total_count": 1,
+    "updated_at": "2026-12-24 17:01:25",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 4,
+            "score_1h": 4,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 66.07,
+            "change_24h": 9.86,
+            "volume_24h": 15623207,
+            "backtest_avg": -3.04
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正",
+                "KD金叉"
+            ],
+            "current_price": 159.53,
+            "change_24h": 5.66,
+            "volume_24h": 89266127,
+            "backtest_avg": -2.59
+        },
         {
             "code": "ADA",
             "symbol": "ADAUSDT",
@@ -11,13 +44,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
-                "MACD翻正"
+                "MACD翻正",
+                "KD金叉"
             ],
-            "current_price": 0.1327,
-            "change_24h": 5.99,
-            "volume_24h": 7999788,
+            "current_price": 0.1323,
+            "change_24h": 5.84,
+            "volume_24h": 8004799,
             "backtest_avg": -0.39
         }
     ]
