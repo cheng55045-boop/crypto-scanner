@@ -1,6 +1,24 @@
 {
-    "updated_at": "2026-12-24 10:31:10",
-    "total_count": 0,
+    "updated_at": "2026-12-24 10:40:53",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "HOME",
+            "symbol": "HOMEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.008038,
+            "change_24h": 9.9,
+            "volume_24h": 18469799,
+            "backtest_avg": 2.87
+        }
+    ]
 }
