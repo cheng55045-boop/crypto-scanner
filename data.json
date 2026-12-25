@@ -1,24 +1,42 @@
 {
-    "updated_at": "2026-12-25 04:50:57",
-    "total_count": 1,
+    "updated_at": "2026-12-25 05:01:30",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "WLD",
-            "symbol": "WLDUSDT",
-            "score": 3,
-            "score_1h": 3,
+            "code": "SKYAI",
+            "symbol": "SKYAIUSDT",
+            "score": 4,
+            "score_1h": 7,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "RSI超賣",
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 0.08179,
+            "change_24h": -18.79,
+            "volume_24h": 26374078,
+            "backtest_avg": -8.38
+        },
+        {
+            "code": "ZIL",
+            "symbol": "ZILUSDT",
+            "score": 4,
+            "score_1h": 4,
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "RSI超賣",
-                "MACD向上",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 0.2598,
-            "change_24h": 0.81,
-            "volume_24h": 6958445,
-            "backtest_avg": 0.31
+            "current_price": 0.001067,
+            "change_24h": 1.64,
+            "volume_24h": 9214847,
+            "backtest_avg": -2.21
         }
     ]
 }
