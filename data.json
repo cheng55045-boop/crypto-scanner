@@ -1,8 +1,44 @@
 {
-    "updated_at": "2026-12-25 09:50:58",
-    "total_count": 4,
+    "updated_at": "2026-12-25 10:01:17",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "ZIL",
+            "symbol": "ZILUSDT",
+            "score": 5,
+            "score_1h": 5,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD金叉",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 0.00102,
+            "change_24h": -9.68,
+            "volume_24h": 8115385,
+            "backtest_avg": -5.6
+        },
+        {
+            "code": "1000PEPE",
+            "symbol": "1000PEPEUSDT",
+            "score": 4,
+            "score_1h": 2,
+            "score_4h": 7,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "KD金叉",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 0.003962,
+            "change_24h": 0.99,
+            "volume_24h": 9011598,
+            "backtest_avg": 0.29
+        },
         {
             "code": "SKYAI",
             "symbol": "SKYAIUSDT",
@@ -11,32 +47,31 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
+                "KD低檔",
                 "RSI超賣",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 0.07422,
-            "change_24h": -18.12,
-            "volume_24h": 27168015,
+            "current_price": 0.07517,
+            "change_24h": -16.71,
+            "volume_24h": 27126127,
             "backtest_avg": -5.82
         },
         {
-            "code": "LTC",
-            "symbol": "LTCUSDT",
+            "code": "ENA",
+            "symbol": "ENAUSDT",
             "score": 3,
-            "score_1h": 4,
-            "score_4h": 3,
+            "score_1h": 2,
+            "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "MACD向上",
                 "MACD翻正",
-                "KD低檔"
+                "MACD向上",
+                "RSI超賣"
             ],
-            "current_price": 42.52,
-            "change_24h": -0.19,
-            "volume_24h": 5041023,
-            "backtest_avg": -0.25
+            "current_price": 0.13362,
+            "change_24h": 2.67,
+            "volume_24h": 10167976,
+            "backtest_avg": 1.89
         },
         {
             "code": "INIT",
@@ -46,33 +81,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 0.17275,
-            "change_24h": 7.21,
-            "volume_24h": 4919027,
-            "backtest_avg": -6.63
-        },
-        {
-            "code": "BIRB",
-            "symbol": "BIRBUSDT",
-            "score": 3,
-            "score_1h": 2,
-            "score_4h": 6,
-            "status": "觀察中",
-            "indicators": [
-                "KD金叉",
-                "MACD翻正",
-                "RSI超賣",
-                "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.10509,
-            "change_24h": 4.27,
-            "volume_24h": 4904088,
-            "backtest_avg": -3.73
+            "current_price": 0.17423,
+            "change_24h": 6.42,
+            "volume_24h": 4891439,
+            "backtest_avg": -6.01
         }
     ]
 }
