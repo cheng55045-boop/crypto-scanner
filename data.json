@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-26 23:01:12",
+    "updated_at": "2026-12-26 23:10:56",
     "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,14 +11,31 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "KD金叉",
                 "RSI超賣",
-                "KD低檔",
-                "KD金叉"
+                "KD低檔"
             ],
-            "current_price": 0.805,
-            "change_24h": -1.43,
-            "volume_24h": 25555810,
+            "current_price": 0.8042,
+            "change_24h": -1.81,
+            "volume_24h": 25766544,
             "backtest_avg": -0.21
+        },
+        {
+            "code": "ME",
+            "symbol": "MEUSDT",
+            "score": 4,
+            "score_1h": 5,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 0.03185,
+            "change_24h": 9.98,
+            "volume_24h": 4331038,
+            "backtest_avg": -0.39
         },
         {
             "code": "ADA",
@@ -28,14 +45,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
-                "KD低檔",
+                "KD金叉",
                 "RSI背離",
-                "KD金叉"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 0.1272,
-            "change_24h": -1.78,
-            "volume_24h": 3981428,
+            "current_price": 0.127,
+            "change_24h": -2.23,
+            "volume_24h": 3962365,
             "backtest_avg": 0.61
         },
         {
@@ -49,9 +66,9 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 0.12975,
-            "change_24h": 0.47,
-            "volume_24h": 7363006,
+            "current_price": 0.12962,
+            "change_24h": -0.11,
+            "volume_24h": 7376878,
             "backtest_avg": 2.81
         },
         {
@@ -65,9 +82,9 @@
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 0.04891,
-            "change_24h": -2.53,
-            "volume_24h": 7048294,
+            "current_price": 0.04889,
+            "change_24h": -2.92,
+            "volume_24h": 7087360,
             "backtest_avg": 0.44
         },
         {
@@ -78,31 +95,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "RSI超賣",
-                "KD低檔",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 466.74,
-            "change_24h": -0.28,
-            "volume_24h": 6014786,
+            "current_price": 467.05,
+            "change_24h": -0.33,
+            "volume_24h": 6000004,
             "backtest_avg": 0.66
-        },
-        {
-            "code": "ME",
-            "symbol": "MEUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI超賣",
-                "KD低檔",
-                "MACD向上"
-            ],
-            "current_price": 0.032,
-            "change_24h": 10.57,
-            "volume_24h": 4319151,
-            "backtest_avg": -0.39
         },
         {
             "code": "WLD",
@@ -112,13 +112,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "RSI超賣",
-                "KD低檔",
-                "RSI背離"
+                "KD低檔"
             ],
-            "current_price": 0.2561,
-            "change_24h": -0.54,
-            "volume_24h": 3951940,
+            "current_price": 0.2555,
+            "change_24h": -1.12,
+            "volume_24h": 3952333,
             "backtest_avg": -0.29
         }
     ]
