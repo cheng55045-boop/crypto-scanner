@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-27 01:01:15",
+    "updated_at": "2026-12-27 01:10:52",
     "total_count": 8,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,15 +11,15 @@
             "score_4h": 7,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
+                "KD金叉",
                 "KD低檔",
                 "MACD翻正",
-                "MACD向上",
-                "KD金叉",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 4.48,
-            "change_24h": -0.4,
-            "volume_24h": 4082880,
+            "current_price": 4.481,
+            "change_24h": -0.2,
+            "volume_24h": 4106470,
             "backtest_avg": 0.31
         },
         {
@@ -30,14 +30,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "MACD向上",
+                "KD金叉",
                 "RSI超賣",
-                "KD金叉"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 5.718,
-            "change_24h": -3.41,
-            "volume_24h": 3567387,
+            "current_price": 5.715,
+            "change_24h": -3.36,
+            "volume_24h": 3575007,
             "backtest_avg": -0.03
         },
         {
@@ -48,13 +48,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "KD金叉",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 0.04861,
-            "change_24h": -3.19,
-            "volume_24h": 7012711,
+            "current_price": 0.0485,
+            "change_24h": -3.25,
+            "volume_24h": 7074622,
             "backtest_avg": 0.81
         },
         {
@@ -65,13 +65,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "KD金叉",
                 "RSI超賣",
-                "KD金叉"
+                "MACD向上"
             ],
-            "current_price": 7.776,
-            "change_24h": -2.32,
-            "volume_24h": 5343295,
+            "current_price": 7.772,
+            "change_24h": -2.34,
+            "volume_24h": 5344734,
             "backtest_avg": -0.46
         },
         {
@@ -82,13 +82,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "RSI背離",
-                "RSI超賣"
+                "RSI超賣",
+                "MACD向上"
             ],
             "current_price": 0.1259,
-            "change_24h": -3.45,
-            "volume_24h": 4017767,
+            "change_24h": -3.23,
+            "volume_24h": 4047176,
             "backtest_avg": 1.0
         },
         {
@@ -99,33 +99,16 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
+                "KD金叉",
                 "KD低檔",
                 "MACD翻正",
-                "MACD向上",
-                "KD金叉",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.2517,
-            "change_24h": -4.59,
-            "volume_24h": 3886401,
+            "current_price": 0.2519,
+            "change_24h": -4.47,
+            "volume_24h": 3913128,
             "backtest_avg": -0.29
-        },
-        {
-            "code": "CATI",
-            "symbol": "CATIUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 4,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 0.04371,
-            "change_24h": -17.5,
-            "volume_24h": 5281445,
-            "backtest_avg": -2.66
         },
         {
             "code": "SUI",
@@ -135,14 +118,31 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI背離",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 0.5636,
-            "change_24h": -4.23,
-            "volume_24h": 5157979,
+            "current_price": 0.5628,
+            "change_24h": -4.19,
+            "volume_24h": 5311239,
             "backtest_avg": 0.52
+        },
+        {
+            "code": "CATI",
+            "symbol": "CATIUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.04371,
+            "change_24h": -17.81,
+            "volume_24h": 5258549,
+            "backtest_avg": -2.66
         }
     ]
 }
