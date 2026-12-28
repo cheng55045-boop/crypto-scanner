@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-28 11:50:53",
-    "total_count": 1,
+    "updated_at": "2026-12-28 12:01:26",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,48 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI超賣",
                 "KD低檔",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 0.07336,
-            "change_24h": -33.84,
-            "volume_24h": 24090882,
+            "current_price": 0.07311,
+            "change_24h": -33.72,
+            "volume_24h": 23706936,
             "backtest_avg": 0.52
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 153.34,
+            "change_24h": -2.78,
+            "volume_24h": 21126019,
+            "backtest_avg": -0.19
+        },
+        {
+            "code": "HOME",
+            "symbol": "HOMEUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.011922,
+            "change_24h": 54.79,
+            "volume_24h": 19153537,
+            "backtest_avg": -2.34
         }
     ]
 }
