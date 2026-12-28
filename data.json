@@ -1,42 +1,76 @@
 {
-    "updated_at": "2026-12-28 22:50:56",
-    "total_count": 2,
+    "updated_at": "2026-12-28 23:01:20",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "SKYAI",
             "symbol": "SKYAIUSDT",
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 0.06273,
+            "change_24h": -35.64,
+            "volume_24h": 18908708,
+            "backtest_avg": 2.87
+        },
+        {
+            "code": "HOME",
+            "symbol": "HOMEUSDT",
             "score": 3,
             "score_1h": 3,
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上",
-                "MACD翻正"
-            ],
-            "current_price": 0.0635,
-            "change_24h": -35.1,
-            "volume_24h": 18801807,
-            "backtest_avg": 1.87
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 1,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
+                "RSI背離",
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 175.76,
-            "change_24h": -3.44,
-            "volume_24h": 7995350,
-            "backtest_avg": -0.06
+            "current_price": 0.014401,
+            "change_24h": 56.09,
+            "volume_24h": 33261822,
+            "backtest_avg": -0.98
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.05311,
+            "change_24h": -11.19,
+            "volume_24h": 7864757,
+            "backtest_avg": 0.11
+        },
+        {
+            "code": "ENA",
+            "symbol": "ENAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 0.12172,
+            "change_24h": -4.42,
+            "volume_24h": 6401156,
+            "backtest_avg": 0.32
         }
     ]
 }
