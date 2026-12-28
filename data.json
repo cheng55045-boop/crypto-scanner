@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-28 20:20:55",
+    "updated_at": "2026-12-28 20:31:07",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,13 +11,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
                 "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 68.121,
-            "change_24h": -3.18,
-            "volume_24h": 20536633,
+            "current_price": 68.201,
+            "change_24h": -3.2,
+            "volume_24h": 20419799,
             "backtest_avg": 0.89
         },
         {
@@ -28,14 +28,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
-                "RSI超賣",
                 "KD金叉",
-                "MACD向上"
+                "RSI超賣",
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 6.111,
-            "change_24h": -6.84,
-            "volume_24h": 13907872,
+            "current_price": 6.116,
+            "change_24h": -6.74,
+            "volume_24h": 13959312,
             "backtest_avg": 0.73
         },
         {
@@ -49,9 +49,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 0.00322,
-            "change_24h": -4.22,
-            "volume_24h": 6640647,
+            "current_price": 0.003241,
+            "change_24h": -3.94,
+            "volume_24h": 6644502,
             "backtest_avg": 0.31
         },
         {
@@ -62,13 +62,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
                 "RSI超賣",
-                "MACD向上"
+                "MACD向上",
+                "MACD翻正"
             ],
-            "current_price": 135.96,
-            "change_24h": -1.44,
-            "volume_24h": 6039033,
+            "current_price": 136.02,
+            "change_24h": -1.38,
+            "volume_24h": 6045317,
             "backtest_avg": 0.28
         }
     ]
