@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-29 16:20:58",
+    "updated_at": "2026-12-29 16:31:16",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,13 +11,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "KD低檔",
                 "MACD向上",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 0.02502,
-            "change_24h": -63.88,
-            "volume_24h": 18618118,
+            "current_price": 0.0262,
+            "change_24h": -60.99,
+            "volume_24h": 18590921,
             "backtest_avg": 5.53
         },
         {
@@ -28,14 +28,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "KD低檔",
                 "MACD向上",
                 "KD金叉",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 6.128,
-            "change_24h": 1.14,
-            "volume_24h": 16043721,
+            "current_price": 6.122,
+            "change_24h": 1.19,
+            "volume_24h": 16023980,
             "backtest_avg": -0.56
         },
         {
@@ -46,12 +46,12 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
-                "KD金叉"
+                "KD金叉",
+                "RSI背離"
             ],
-            "current_price": 62.07,
-            "change_24h": -0.61,
-            "volume_24h": 7927399,
+            "current_price": 62.05,
+            "change_24h": -0.7,
+            "volume_24h": 7937784,
             "backtest_avg": 0.82
         },
         {
@@ -62,14 +62,14 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "KD低檔",
                 "MACD向上",
                 "KD金叉",
-                "KD低檔"
+                "RSI背離"
             ],
-            "current_price": 132.59,
-            "change_24h": -1.46,
-            "volume_24h": 5696382,
+            "current_price": 132.66,
+            "change_24h": -1.4,
+            "volume_24h": 5769007,
             "backtest_avg": -0.11
         }
     ]
