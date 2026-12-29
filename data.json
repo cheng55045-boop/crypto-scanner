@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-29 15:31:08",
-    "total_count": 4,
+    "updated_at": "2026-12-29 15:40:56",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -15,9 +15,9 @@
                 "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 6.166,
-            "change_24h": 0.13,
-            "volume_24h": 16315992,
+            "current_price": 6.148,
+            "change_24h": 0.42,
+            "volume_24h": 16316768,
             "backtest_avg": -0.56
         },
         {
@@ -28,14 +28,14 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "KD低檔",
-                "KD金叉",
                 "MACD向上",
-                "RSI超賣"
+                "KD金叉"
             ],
-            "current_price": 4.618,
-            "change_24h": 2.58,
-            "volume_24h": 6839397,
+            "current_price": 4.634,
+            "change_24h": 3.12,
+            "volume_24h": 6786424,
             "backtest_avg": -0.51
         },
         {
@@ -46,13 +46,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
+                "RSI超賣",
                 "RSI背離",
-                "KD低檔",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.02476,
-            "change_24h": -66.03,
-            "volume_24h": 18906526,
+            "current_price": 0.02508,
+            "change_24h": -64.63,
+            "volume_24h": 18979739,
             "backtest_avg": 4.09
         },
         {
@@ -63,13 +63,30 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.04613,
-            "change_24h": -2.41,
-            "volume_24h": 10008974,
+            "current_price": 0.04614,
+            "change_24h": -2.16,
+            "volume_24h": 10017515,
             "backtest_avg": -0.05
+        },
+        {
+            "code": "VVV",
+            "symbol": "VVVUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 36.883,
+            "change_24h": 9.52,
+            "volume_24h": 5722129,
+            "backtest_avg": -2.48
         }
     ]
 }
