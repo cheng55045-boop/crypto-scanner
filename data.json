@@ -1,43 +1,8 @@
 {
-    "updated_at": "2026-12-29 13:51:14",
-    "total_count": 5,
+    "updated_at": "2026-12-29 14:01:21",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "UNI",
-            "symbol": "UNIUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上",
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 4.64,
-            "change_24h": 4.13,
-            "volume_24h": 6574188,
-            "backtest_avg": -0.61
-        },
-        {
-            "code": "HYPE",
-            "symbol": "HYPEUSDT",
-            "score": 3,
-            "score_1h": 5,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "RSI背離",
-                "MACD向上",
-                "KD金叉"
-            ],
-            "current_price": 67.539,
-            "change_24h": -1.77,
-            "volume_24h": 18950979,
-            "backtest_avg": 0.08
-        },
         {
             "code": "SKYAI",
             "symbol": "SKYAIUSDT",
@@ -46,13 +11,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.03126,
-            "change_24h": -56.21,
-            "volume_24h": 18948775,
+            "current_price": 0.0305,
+            "change_24h": -56.97,
+            "volume_24h": 18699043,
             "backtest_avg": 4.09
         },
         {
@@ -66,9 +31,9 @@
                 "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 6.23,
-            "change_24h": 5.88,
-            "volume_24h": 17657741,
+            "current_price": 6.234,
+            "change_24h": 4.51,
+            "volume_24h": 17326179,
             "backtest_avg": -0.56
         },
         {
@@ -80,13 +45,30 @@
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
-                "KD低檔",
-                "RSI超賣"
+                "RSI超賣",
+                "KD低檔"
             ],
-            "current_price": 176.2,
-            "change_24h": 0.01,
-            "volume_24h": 6776835,
+            "current_price": 175.48,
+            "change_24h": -0.65,
+            "volume_24h": 6780083,
             "backtest_avg": 0.44
+        },
+        {
+            "code": "UNI",
+            "symbol": "UNIUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 4.628,
+            "change_24h": 3.77,
+            "volume_24h": 6601949,
+            "backtest_avg": -0.51
         }
     ]
 }
