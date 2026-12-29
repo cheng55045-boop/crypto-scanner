@@ -1,6 +1,57 @@
 {
-    "updated_at": "2026-12-29 20:50:56",
-    "total_count": 0,
+    "updated_at": "2026-12-29 21:01:19",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
-    "stocks": []
+    "stocks": [
+        {
+            "code": "NEAR",
+            "symbol": "NEARUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 2.267,
+            "change_24h": 5.49,
+            "volume_24h": 12016684,
+            "backtest_avg": -0.39
+        },
+        {
+            "code": "BANK",
+            "symbol": "BANKUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 0.01969,
+            "change_24h": -3.29,
+            "volume_24h": 9406124,
+            "backtest_avg": -1.91
+        },
+        {
+            "code": "UNI",
+            "symbol": "UNIUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "RSI背離"
+            ],
+            "current_price": 4.513,
+            "change_24h": 0.94,
+            "volume_24h": 7363779,
+            "backtest_avg": -1.65
+        }
+    ]
 }
