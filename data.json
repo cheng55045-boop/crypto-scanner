@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-29 11:20:52",
+    "updated_at": "2026-12-29 11:31:16",
     "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
@@ -11,13 +11,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "RSI背離",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.03659,
-            "change_24h": -51.42,
-            "volume_24h": 19709652,
+            "current_price": 0.0337,
+            "change_24h": -54.36,
+            "volume_24h": 19921696,
             "backtest_avg": 4.09
         },
         {
@@ -28,30 +28,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "RSI背離"
+                "RSI背離",
+                "MACD向上"
             ],
-            "current_price": 6.274,
-            "change_24h": 3.79,
-            "volume_24h": 18497274,
+            "current_price": 6.282,
+            "change_24h": 4.01,
+            "volume_24h": 18484781,
             "backtest_avg": -0.69
-        },
-        {
-            "code": "TAO",
-            "symbol": "TAOUSDT",
-            "score": 3,
-            "score_1h": 6,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "KD金叉",
-                "KD低檔"
-            ],
-            "current_price": 174.52,
-            "change_24h": -1.73,
-            "volume_24h": 6976767,
-            "backtest_avg": 0.44
         },
         {
             "code": "UNI",
@@ -61,14 +44,31 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI超賣",
                 "RSI背離",
-                "RSI超賣"
+                "MACD向上"
             ],
-            "current_price": 4.642,
-            "change_24h": 4.62,
-            "volume_24h": 6894472,
+            "current_price": 4.661,
+            "change_24h": 5.31,
+            "volume_24h": 6870003,
             "backtest_avg": -0.61
+        },
+        {
+            "code": "TAO",
+            "symbol": "TAOUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上",
+                "KD低檔"
+            ],
+            "current_price": 175.2,
+            "change_24h": -0.95,
+            "volume_24h": 6811205,
+            "backtest_avg": 0.44
         }
     ]
 }
