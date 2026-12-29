@@ -1,23 +1,25 @@
 {
-    "updated_at": "2026-12-29 12:50:58",
-    "total_count": 3,
+    "updated_at": "2026-12-29 13:01:13",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "KORU",
-            "symbol": "KORUUSDT",
+            "code": "UNI",
+            "symbol": "UNIUSDT",
             "score": 4,
-            "score_1h": 5,
-            "score_4h": 3,
+            "score_1h": 7,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
+                "KD低檔",
+                "RSI超賣",
+                "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 6.26,
-            "change_24h": 4.42,
-            "volume_24h": 18429963,
-            "backtest_avg": -0.96
+            "current_price": 4.656,
+            "change_24h": 4.77,
+            "volume_24h": 6845308,
+            "backtest_avg": -0.61
         },
         {
             "code": "SKYAI",
@@ -28,13 +30,46 @@
             "status": "觀察中",
             "indicators": [
                 "KD低檔",
-                "RSI背離",
-                "RSI超賣"
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.03289,
+            "current_price": 0.03429,
             "change_24h": -57.26,
-            "volume_24h": 19814793,
+            "volume_24h": 19809345,
             "backtest_avg": 4.09
+        },
+        {
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI背離",
+                "MACD向上"
+            ],
+            "current_price": 67.341,
+            "change_24h": -1.6,
+            "volume_24h": 19212648,
+            "backtest_avg": 0.08
+        },
+        {
+            "code": "KORU",
+            "symbol": "KORUUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 6.264,
+            "change_24h": 3.78,
+            "volume_24h": 18146121,
+            "backtest_avg": -0.56
         },
         {
             "code": "TAO",
@@ -48,9 +83,9 @@
                 "RSI超賣",
                 "MACD向上"
             ],
-            "current_price": 175.56,
-            "change_24h": -0.37,
-            "volume_24h": 6856397,
+            "current_price": 175.75,
+            "change_24h": -0.45,
+            "volume_24h": 6849854,
             "backtest_avg": 0.44
         }
     ]
