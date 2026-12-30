@@ -1,23 +1,58 @@
 {
-    "updated_at": "2026-12-30 04:50:59",
-    "total_count": 1,
+    "updated_at": "2026-12-30 05:01:16",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "BNB",
             "symbol": "BNBUSDT",
-            "score": 3,
-            "score_1h": 3,
+            "score": 5,
+            "score_1h": 6,
             "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離",
+                "KD金叉"
+            ],
+            "current_price": 456.11,
+            "change_24h": -1.65,
+            "volume_24h": 14967046,
+            "backtest_avg": 0.07
+        },
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離"
+            ],
+            "current_price": 62.77,
+            "change_24h": -2.8,
+            "volume_24h": 7487552,
+            "backtest_avg": 0.93
+        },
+        {
+            "code": "PUMPFUN",
+            "symbol": "PUMPFUNUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
             "status": "觀察中",
             "indicators": [
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 455.57,
-            "change_24h": -1.87,
-            "volume_24h": 14956887,
-            "backtest_avg": 0.14
+            "current_price": 0.003391,
+            "change_24h": -3.22,
+            "volume_24h": 5792883,
+            "backtest_avg": 0.29
         }
     ]
 }
