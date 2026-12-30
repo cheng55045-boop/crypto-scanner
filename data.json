@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-30 14:41:09",
-    "total_count": 3,
+    "updated_at": "2026-12-30 14:51:01",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,30 +11,14 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.014739,
-            "change_24h": 3.34,
-            "volume_24h": 19911976,
+            "current_price": 0.014725,
+            "change_24h": 3.17,
+            "volume_24h": 19868042,
             "backtest_avg": -1.03
-        },
-        {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 3,
-            "score_1h": 4,
-            "score_4h": 2,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上",
-                "RSI超賣"
-            ],
-            "current_price": 1.6552,
-            "change_24h": 7.04,
-            "volume_24h": 6060608,
-            "backtest_avg": -4.26
         },
         {
             "code": "PUMPFUN",
@@ -44,13 +28,13 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "RSI超賣",
                 "MACD向上",
-                "RSI超賣"
+                "KD低檔"
             ],
-            "current_price": 0.003492,
-            "change_24h": 1.33,
-            "volume_24h": 5958514,
+            "current_price": 0.00349,
+            "change_24h": 1.57,
+            "volume_24h": 5952722,
             "backtest_avg": 0.26
         }
     ]
