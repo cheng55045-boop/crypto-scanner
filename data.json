@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-30 10:40:56",
-    "total_count": 3,
+    "updated_at": "2026-12-30 10:51:08",
+    "total_count": 2,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,31 +11,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI背離",
-                "MACD向上"
+                "MACD向上",
+                "KD低檔"
             ],
-            "current_price": 63.57,
-            "change_24h": 0.39,
-            "volume_24h": 7411196,
+            "current_price": 63.78,
+            "change_24h": 1.13,
+            "volume_24h": 7367017,
             "backtest_avg": 0.7
-        },
-        {
-            "code": "HOME",
-            "symbol": "HOMEUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "MACD向上"
-            ],
-            "current_price": 0.014884,
-            "change_24h": 8.41,
-            "volume_24h": 25326910,
-            "backtest_avg": -1.22
         },
         {
             "code": "TAO",
@@ -45,13 +28,13 @@
             "score_4h": 0,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
+                "KD金叉",
                 "MACD向上",
-                "KD金叉"
+                "KD低檔"
             ],
-            "current_price": 157.0,
-            "change_24h": -10.29,
-            "volume_24h": 17426870,
+            "current_price": 156.47,
+            "change_24h": -10.3,
+            "volume_24h": 17677827,
             "backtest_avg": 0.17
         }
     ]
