@@ -1,42 +1,43 @@
 {
-    "updated_at": "2026-12-31 06:51:02",
-    "total_count": 3,
+    "updated_at": "2026-12-31 07:01:31",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
             "code": "MAGMA",
             "symbol": "MAGMAUSDT",
-            "score": 3,
-            "score_1h": 5,
+            "score": 5,
+            "score_1h": 7,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD低檔",
                 "KD金叉",
+                "KD低檔",
+                "MACD向上",
                 "RSI超賣"
             ],
-            "current_price": 4.80576,
-            "change_24h": 9.97,
-            "volume_24h": 207162425,
-            "backtest_avg": -20.23
+            "current_price": 4.87757,
+            "change_24h": 4.53,
+            "volume_24h": 206849450,
+            "backtest_avg": -3.76
         },
         {
             "code": "HOME",
             "symbol": "HOMEUSDT",
-            "score": 3,
-            "score_1h": 5,
+            "score": 5,
+            "score_1h": 7,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
                 "KD低檔",
-                "RSI超賣"
+                "MACD向上",
+                "RSI超賣",
+                "RSI背離"
             ],
-            "current_price": 0.011982,
-            "change_24h": -22.38,
-            "volume_24h": 12366072,
-            "backtest_avg": -2.95
+            "current_price": 0.0119,
+            "change_24h": -23.0,
+            "volume_24h": 12342274,
+            "backtest_avg": -2.8
         },
         {
             "code": "RIVER",
@@ -49,10 +50,27 @@
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 1.4868,
-            "change_24h": -9.87,
-            "volume_24h": 5765132,
-            "backtest_avg": -3.88
+            "current_price": 1.4924,
+            "change_24h": -9.23,
+            "volume_24h": 5746484,
+            "backtest_avg": -4.49
+        },
+        {
+            "code": "WLD",
+            "symbol": "WLDUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 6,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 0.255,
+            "change_24h": 3.57,
+            "volume_24h": 5612988,
+            "backtest_avg": 0.47
         }
     ]
 }
