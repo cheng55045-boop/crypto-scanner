@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-31 11:20:59",
-    "total_count": 7,
+    "updated_at": "2026-12-31 11:31:11",
+    "total_count": 8,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "RSI超賣",
                 "MACD向上",
-                "KD低檔"
+                "KD金叉",
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.010134,
-            "change_24h": -29.68,
-            "volume_24h": 11227038,
+            "current_price": 0.010118,
+            "change_24h": -27.23,
+            "volume_24h": 10877679,
             "backtest_avg": -2.15
         },
         {
@@ -29,13 +29,13 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
+                "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 1.5098,
-            "change_24h": -7.86,
-            "volume_24h": 5004888,
+            "current_price": 1.51,
+            "change_24h": -6.09,
+            "volume_24h": 4981401,
             "backtest_avg": -4.49
         },
         {
@@ -46,13 +46,13 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD低檔",
+                "RSI超賣",
                 "RSI背離"
             ],
-            "current_price": 3.78178,
-            "change_24h": -5.49,
-            "volume_24h": 206628169,
+            "current_price": 3.77201,
+            "change_24h": -1.63,
+            "volume_24h": 206371776,
             "backtest_avg": -14.6
         },
         {
@@ -63,13 +63,29 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 60.99,
-            "change_24h": 0.99,
-            "volume_24h": 154145214,
+            "current_price": 61.04,
+            "change_24h": 0.79,
+            "volume_24h": 154300547,
             "backtest_avg": -0.03
+        },
+        {
+            "code": "HYPE",
+            "symbol": "HYPEUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 4,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "MACD翻正"
+            ],
+            "current_price": 71.673,
+            "change_24h": 9.78,
+            "volume_24h": 32242309,
+            "backtest_avg": 0.37
         },
         {
             "code": "BNB",
@@ -79,13 +95,13 @@
             "score_4h": 6,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
+                "KD金叉",
                 "KD低檔"
             ],
-            "current_price": 475.25,
-            "change_24h": 2.88,
-            "volume_24h": 16132284,
+            "current_price": 474.54,
+            "change_24h": 2.56,
+            "volume_24h": 15923145,
             "backtest_avg": 0.01
         },
         {
@@ -96,12 +112,12 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.04792,
-            "change_24h": 2.35,
-            "volume_24h": 12926838,
+            "current_price": 0.04781,
+            "change_24h": 1.62,
+            "volume_24h": 12899959,
             "backtest_avg": -0.02
         },
         {
@@ -116,9 +132,9 @@
                 "MACD向上",
                 "MACD翻正"
             ],
-            "current_price": 67.17,
-            "change_24h": 5.07,
-            "volume_24h": 9952660,
+            "current_price": 67.06,
+            "change_24h": 4.52,
+            "volume_24h": 9961584,
             "backtest_avg": 0.23
         }
     ]
