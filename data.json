@@ -1,8 +1,26 @@
 {
-    "updated_at": "2026-12-31 06:41:03",
-    "total_count": 2,
+    "updated_at": "2026-12-31 06:51:02",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
+        {
+            "code": "MAGMA",
+            "symbol": "MAGMAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "KD金叉",
+                "RSI超賣"
+            ],
+            "current_price": 4.80576,
+            "change_24h": 9.97,
+            "volume_24h": 207162425,
+            "backtest_avg": -20.23
+        },
         {
             "code": "HOME",
             "symbol": "HOMEUSDT",
@@ -15,9 +33,9 @@
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 0.011959,
-            "change_24h": -23.47,
-            "volume_24h": 12494404,
+            "current_price": 0.011982,
+            "change_24h": -22.38,
+            "volume_24h": 12366072,
             "backtest_avg": -2.95
         },
         {
@@ -31,9 +49,9 @@
                 "MACD向上",
                 "RSI背離"
             ],
-            "current_price": 1.4898,
-            "change_24h": -9.67,
-            "volume_24h": 5769829,
+            "current_price": 1.4868,
+            "change_24h": -9.87,
+            "volume_24h": 5765132,
             "backtest_avg": -3.88
         }
     ]
