@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-31 05:21:10",
-    "total_count": 4,
+    "updated_at": "2026-12-31 05:31:04",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,14 +11,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
+                "KD低檔",
                 "MACD翻正",
                 "MACD向上",
-                "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 0.012266,
-            "change_24h": -16.63,
-            "volume_24h": 12763446,
+            "current_price": 0.01229,
+            "change_24h": -18.4,
+            "volume_24h": 12604483,
             "backtest_avg": -2.95
         },
         {
@@ -29,12 +29,12 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
-                "KD金叉"
+                "KD金叉",
+                "MACD向上"
             ],
-            "current_price": 0.1293,
-            "change_24h": 3.86,
-            "volume_24h": 7366552,
+            "current_price": 0.129,
+            "change_24h": 3.61,
+            "volume_24h": 7328019,
             "backtest_avg": 0.05
         },
         {
@@ -47,25 +47,10 @@
             "indicators": [
                 "MACD向上"
             ],
-            "current_price": 1.5017,
-            "change_24h": -7.58,
-            "volume_24h": 5906987,
+            "current_price": 1.5216,
+            "change_24h": -5.93,
+            "volume_24h": 5902236,
             "backtest_avg": -3.88
-        },
-        {
-            "code": "ALGO",
-            "symbol": "ALGOUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "MACD向上"
-            ],
-            "current_price": 0.12104,
-            "change_24h": 5.31,
-            "volume_24h": 4950964,
-            "backtest_avg": -1.58
         }
     ]
 }
