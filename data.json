@@ -1,6 +1,6 @@
 {
-    "updated_at": "2027-01-01 07:31:04",
-    "total_count": 3,
+    "updated_at": "2027-01-01 07:40:51",
+    "total_count": 4,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -12,12 +12,12 @@
             "status": "觀察中",
             "indicators": [
                 "RSI背離",
-                "RSI超賣",
-                "KD低檔"
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.07876,
-            "change_24h": -4.83,
-            "volume_24h": 22377785,
+            "current_price": 0.07812,
+            "change_24h": -4.98,
+            "volume_24h": 22365019,
             "backtest_avg": -5.3
         },
         {
@@ -28,14 +28,14 @@
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "MACD翻正",
                 "MACD向上",
+                "KD低檔",
                 "RSI超賣",
-                "KD低檔"
+                "MACD翻正"
             ],
-            "current_price": 5.171,
-            "change_24h": 35.65,
-            "volume_24h": 9254719,
+            "current_price": 5.104,
+            "change_24h": 31.31,
+            "volume_24h": 9280495,
             "backtest_avg": -11.96
         },
         {
@@ -46,15 +46,32 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "KD金叉",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "KD金叉",
+                "KD低檔",
+                "RSI超賣"
             ],
-            "current_price": 0.01836,
-            "change_24h": -18.9,
-            "volume_24h": 6122919,
+            "current_price": 0.0184,
+            "change_24h": -20.62,
+            "volume_24h": 6040630,
             "backtest_avg": -6.9
+        },
+        {
+            "code": "RIVER",
+            "symbol": "RIVERUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 1.1632,
+            "change_24h": -22.94,
+            "volume_24h": 5013143,
+            "backtest_avg": 1.37
         }
     ]
 }
