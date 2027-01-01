@@ -1,6 +1,6 @@
 {
-    "updated_at": "2027-01-01 07:20:49",
-    "total_count": 4,
+    "updated_at": "2027-01-01 07:31:04",
+    "total_count": 3,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,13 +11,13 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "RSI背離",
+                "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 0.07852,
-            "change_24h": -5.84,
-            "volume_24h": 22429550,
+            "current_price": 0.07876,
+            "change_24h": -4.83,
+            "volume_24h": 22377785,
             "backtest_avg": -5.3
         },
         {
@@ -29,13 +29,13 @@
             "status": "觀察中",
             "indicators": [
                 "MACD翻正",
-                "RSI超賣",
                 "MACD向上",
+                "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 5.16,
-            "change_24h": 39.99,
-            "volume_24h": 9231093,
+            "current_price": 5.171,
+            "change_24h": 35.65,
+            "volume_24h": 9254719,
             "backtest_avg": -11.96
         },
         {
@@ -46,32 +46,15 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "RSI超賣",
                 "KD金叉",
                 "MACD向上",
-                "KD低檔"
-            ],
-            "current_price": 0.01839,
-            "change_24h": -18.99,
-            "volume_24h": 6255891,
-            "backtest_avg": -6.9
-        },
-        {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 5,
-            "status": "觀察中",
-            "indicators": [
                 "RSI超賣",
-                "MACD向上",
                 "KD低檔"
             ],
-            "current_price": 1.1766,
-            "change_24h": -21.02,
-            "volume_24h": 5048492,
-            "backtest_avg": 1.37
+            "current_price": 0.01836,
+            "change_24h": -18.9,
+            "volume_24h": 6122919,
+            "backtest_avg": -6.9
         }
     ]
 }
