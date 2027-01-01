@@ -1,6 +1,6 @@
 {
-    "updated_at": "2027-01-01 04:51:01",
-    "total_count": 4,
+    "updated_at": "2027-01-01 05:01:11",
+    "total_count": 6,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,32 +11,65 @@
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
+                "RSI背離",
                 "KD低檔",
-                "RSI超賣",
-                "RSI背離"
+                "RSI超賣"
             ],
-            "current_price": 0.08022,
-            "change_24h": -2.62,
-            "volume_24h": 23831093,
+            "current_price": 0.08015,
+            "change_24h": -2.66,
+            "volume_24h": 23696087,
             "backtest_avg": -5.3
         },
         {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 4,
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
             "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 1008.8,
+            "change_24h": -2.73,
+            "volume_24h": 130330656,
+            "backtest_avg": -3.34
+        },
+        {
+            "code": "ANTHROPIC",
+            "symbol": "ANTHROPICUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "RSI背離",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 143.9,
+            "change_24h": -7.42,
+            "volume_24h": 34368361,
+            "backtest_avg": 0.4
+        },
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 3,
+            "score_1h": 2,
             "score_4h": 5,
             "status": "觀察中",
             "indicators": [
-                "MACD向上",
+                "RSI背離",
                 "KD低檔",
-                "RSI超賣",
-                "RSI背離"
+                "RSI超賣"
             ],
-            "current_price": 1.2027,
-            "change_24h": -21.47,
-            "volume_24h": 4987321,
-            "backtest_avg": -2.69
+            "current_price": 64.1,
+            "change_24h": -5.11,
+            "volume_24h": 9348937,
+            "backtest_avg": 0.24
         },
         {
             "code": "BANANA",
@@ -50,9 +83,9 @@
                 "KD低檔",
                 "RSI超賣"
             ],
-            "current_price": 5.126,
-            "change_24h": 24.66,
-            "volume_24h": 8831584,
+            "current_price": 4.995,
+            "change_24h": 20.94,
+            "volume_24h": 8889708,
             "backtest_avg": -11.96
         },
         {
@@ -67,9 +100,9 @@
                 "KD低檔",
                 "KD金叉"
             ],
-            "current_price": 0.12102,
-            "change_24h": -6.58,
-            "volume_24h": 6998647,
+            "current_price": 0.12078,
+            "change_24h": -7.11,
+            "volume_24h": 6957414,
             "backtest_avg": 0.04
         }
     ]
