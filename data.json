@@ -1,6 +1,6 @@
 {
-    "updated_at": "2027-01-01 19:01:14",
-    "total_count": 2,
+    "updated_at": "2027-01-01 19:10:47",
+    "total_count": 1,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
@@ -11,30 +11,14 @@
             "score_4h": 1,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "RSI超賣",
+                "KD低檔",
                 "MACD向上"
             ],
-            "current_price": 2.669,
-            "change_24h": 5.79,
-            "volume_24h": 15734285,
+            "current_price": 2.664,
+            "change_24h": 5.67,
+            "volume_24h": 15828934,
             "backtest_avg": -1.81
-        },
-        {
-            "code": "RIVER",
-            "symbol": "RIVERUSDT",
-            "score": 3,
-            "score_1h": 3,
-            "score_4h": 3,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣"
-            ],
-            "current_price": 1.158,
-            "change_24h": 1.17,
-            "volume_24h": 3922961,
-            "backtest_avg": 1.97
         }
     ]
 }
