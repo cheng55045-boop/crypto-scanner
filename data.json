@@ -1,26 +1,8 @@
 {
-    "updated_at": "2027-01-01 22:31:14",
+    "updated_at": "2027-01-01 22:40:47",
     "total_count": 8,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
-        {
-            "code": "BANANA",
-            "symbol": "BANANAUSDT",
-            "score": 4,
-            "score_1h": 7,
-            "score_4h": 0,
-            "status": "觀察中",
-            "indicators": [
-                "KD低檔",
-                "RSI超賣",
-                "KD金叉",
-                "MACD向上"
-            ],
-            "current_price": 5.07,
-            "change_24h": 3.83,
-            "volume_24h": 15496917,
-            "backtest_avg": -11.82
-        },
         {
             "code": "BNB",
             "symbol": "BNBUSDT",
@@ -32,9 +14,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 453.69,
+            "current_price": 454.07,
             "change_24h": -2.31,
-            "volume_24h": 7806048,
+            "volume_24h": 7827999,
             "backtest_avg": -0.03
         },
         {
@@ -45,13 +27,13 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
                 "MACD翻正",
+                "RSI背離",
                 "MACD向上"
             ],
-            "current_price": 996.15,
-            "change_24h": -3.33,
-            "volume_24h": 84093797,
+            "current_price": 997.79,
+            "change_24h": -2.86,
+            "volume_24h": 84581110,
             "backtest_avg": -2.73
         },
         {
@@ -65,9 +47,9 @@
                 "MACD翻正",
                 "MACD向上"
             ],
-            "current_price": 0.7362,
-            "change_24h": -0.9,
-            "volume_24h": 49999989,
+            "current_price": 0.7356,
+            "change_24h": -0.98,
+            "volume_24h": 49917628,
             "backtest_avg": 0.9
         },
         {
@@ -78,15 +60,33 @@
             "score_4h": 3,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
-                "RSI背離",
                 "MACD翻正",
+                "RSI背離",
+                "KD低檔",
                 "KD金叉"
             ],
-            "current_price": 2.582,
-            "change_24h": 2.02,
-            "volume_24h": 17490192,
+            "current_price": 2.584,
+            "change_24h": 2.26,
+            "volume_24h": 17562292,
             "backtest_avg": -1.81
+        },
+        {
+            "code": "BANANA",
+            "symbol": "BANANAUSDT",
+            "score": 3,
+            "score_1h": 6,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "RSI超賣",
+                "KD低檔",
+                "MACD向上",
+                "KD金叉"
+            ],
+            "current_price": 5.195,
+            "change_24h": 11.27,
+            "volume_24h": 15521963,
+            "backtest_avg": -11.82
         },
         {
             "code": "1000PEPE",
@@ -97,12 +97,12 @@
             "status": "觀察中",
             "indicators": [
                 "MACD翻正",
-                "KD金叉",
-                "MACD向上"
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.003534,
-            "change_24h": -5.51,
-            "volume_24h": 7013561,
+            "current_price": 0.003533,
+            "change_24h": -5.72,
+            "volume_24h": 7043704,
             "backtest_avg": -0.3
         },
         {
@@ -113,14 +113,14 @@
             "score_4h": 4,
             "status": "觀察中",
             "indicators": [
-                "KD低檔",
                 "MACD翻正",
-                "KD金叉",
-                "MACD向上"
+                "KD低檔",
+                "MACD向上",
+                "KD金叉"
             ],
-            "current_price": 0.22,
+            "current_price": 0.2197,
             "change_24h": -2.74,
-            "volume_24h": 5396635,
+            "volume_24h": 5472235,
             "backtest_avg": 0.49
         },
         {
@@ -134,9 +134,9 @@
                 "KD金叉",
                 "MACD向上"
             ],
-            "current_price": 4.67,
-            "change_24h": -3.53,
-            "volume_24h": 4736571,
+            "current_price": 4.683,
+            "change_24h": -3.38,
+            "volume_24h": 4859321,
             "backtest_avg": -0.79
         }
     ]
