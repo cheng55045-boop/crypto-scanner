@@ -1,24 +1,126 @@
 {
-    "updated_at": "2027-01-01 19:51:05",
-    "total_count": 1,
+    "updated_at": "2027-01-01 20:01:09",
+    "total_count": 7,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
-            "code": "NEAR",
-            "symbol": "NEARUSDT",
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
             "score": 3,
-            "score_1h": 5,
-            "score_4h": 1,
+            "score_1h": 3,
+            "score_4h": 4,
             "status": "觀察中",
             "indicators": [
+                "MACD翻正",
+                "KD低檔",
                 "MACD向上",
-                "RSI超賣",
-                "KD低檔"
+                "RSI超賣"
             ],
-            "current_price": 2.69,
-            "change_24h": 7.3,
-            "volume_24h": 15898224,
-            "backtest_avg": -1.81
+            "current_price": 1032.6,
+            "change_24h": 0.34,
+            "volume_24h": 82456497,
+            "backtest_avg": -2.9
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD低檔",
+                "MACD向上",
+                "RSI超賣"
+            ],
+            "current_price": 0.08032,
+            "change_24h": 7.58,
+            "volume_24h": 18330706,
+            "backtest_avg": -6.17
+        },
+        {
+            "code": "BANANA",
+            "symbol": "BANANAUSDT",
+            "score": 3,
+            "score_1h": 5,
+            "score_4h": 0,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "MACD向上"
+            ],
+            "current_price": 5.163,
+            "change_24h": 27.99,
+            "volume_24h": 13122626,
+            "backtest_avg": -12.61
+        },
+        {
+            "code": "HOME",
+            "symbol": "HOMEUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "MACD翻正",
+                "KD低檔",
+                "RSI超賣"
+            ],
+            "current_price": 0.009412,
+            "change_24h": -10.16,
+            "volume_24h": 12802392,
+            "backtest_avg": -2.7
+        },
+        {
+            "code": "BNB",
+            "symbol": "BNBUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 464.2,
+            "change_24h": 0.41,
+            "volume_24h": 6246325,
+            "backtest_avg": -0.07
+        },
+        {
+            "code": "PUMPFUN",
+            "symbol": "PUMPFUNUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "KD低檔",
+                "RSI超賣",
+                "RSI背離"
+            ],
+            "current_price": 0.003822,
+            "change_24h": 4.8,
+            "volume_24h": 5972944,
+            "backtest_avg": -0.63
+        },
+        {
+            "code": "UNI",
+            "symbol": "UNIUSDT",
+            "score": 3,
+            "score_1h": 2,
+            "score_4h": 5,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "MACD向上"
+            ],
+            "current_price": 4.82,
+            "change_24h": 0.52,
+            "volume_24h": 3759129,
+            "backtest_avg": -0.79
         }
     ]
 }
