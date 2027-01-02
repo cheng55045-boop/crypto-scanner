@@ -1,24 +1,94 @@
 {
-    "updated_at": "2027-01-02 12:50:51",
-    "total_count": 1,
+    "updated_at": "2027-01-02 13:01:06",
+    "total_count": 5,
     "source": "Bitunix Futures (Multi-TF)",
     "stocks": [
         {
+            "code": "POPCAT",
+            "symbol": "POPCATUSDT",
+            "score": 5,
+            "score_1h": 7,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "RSI超賣",
+                "KD金叉",
+                "KD低檔"
+            ],
+            "current_price": 0.02854,
+            "change_24h": -5.99,
+            "volume_24h": 6055745,
+            "backtest_avg": 0.63
+        },
+        {
             "code": "UNI",
             "symbol": "UNIUSDT",
+            "score": 4,
+            "score_1h": 6,
+            "score_4h": 2,
+            "status": "觀察中",
+            "indicators": [
+                "MACD向上",
+                "KD金叉",
+                "KD低檔"
+            ],
+            "current_price": 4.441,
+            "change_24h": -9.11,
+            "volume_24h": 5656677,
+            "backtest_avg": -0.26
+        },
+        {
+            "code": "ZEC",
+            "symbol": "ZECUSDT",
+            "score": 3,
+            "score_1h": 3,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "KD低檔"
+            ],
+            "current_price": 907.34,
+            "change_24h": -11.31,
+            "volume_24h": 123384034,
+            "backtest_avg": 0.22
+        },
+        {
+            "code": "STRK",
+            "symbol": "STRKUSDT",
             "score": 3,
             "score_1h": 5,
             "score_4h": 2,
             "status": "觀察中",
             "indicators": [
-                "RSI背離",
+                "MACD向上",
                 "RSI超賣",
                 "KD低檔"
             ],
-            "current_price": 4.442,
-            "change_24h": -8.83,
-            "volume_24h": 5693737,
-            "backtest_avg": -0.26
+            "current_price": 0.07332,
+            "change_24h": -10.41,
+            "volume_24h": 18391378,
+            "backtest_avg": -3.87
+        },
+        {
+            "code": "MSTR",
+            "symbol": "MSTRUSDT",
+            "score": 3,
+            "score_1h": 4,
+            "score_4h": 3,
+            "status": "觀察中",
+            "indicators": [
+                "KD金叉",
+                "RSI超賣",
+                "RSI背離",
+                "KD低檔"
+            ],
+            "current_price": 60.5,
+            "change_24h": -6.56,
+            "volume_24h": 5649124,
+            "backtest_avg": 0.16
         }
     ]
 }
